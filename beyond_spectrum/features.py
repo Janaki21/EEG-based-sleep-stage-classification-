@@ -6,8 +6,8 @@ import numpy as np
 import pandas as pd
 from joblib import Parallel, delayed
 from scipy.signal import welch
-from data import FS, find_pairs, load_recording
-from surrogates import iaaft, spectrum_error
+from data import FS, find_pairs, find_pairs_hmc, load_hmc, load_recording
+from surrogates import iaaft, spectrum_error, welch_error, windowed_surrogate
 
 MAX_SPECTRUM_ERROR = 0.02                          # recordings above this are flagged
 BANDS = {"delta": (0.5, 4), "theta": (4, 8), "alpha": (8, 12), "sigma": (12, 16), "beta": (16, 30)}
@@ -54,6 +54,12 @@ def epoch_row(x, seed, n_surr):
     return row
 
 
+def epoch_row_windowed(x, seed):
+    """Complexity features of the windowed surrogate only; joined to the main features by epoch."""
+    s = windowed_surrogate(x, np.random.default_rng(seed + [5]))
+    return {f"wind__{k}": v for k, v in complexity(s).items()} | {"qc__spectrum_error": welch_error(x, s)}
+
+
 def save_atomic(df, dest):
     """Write then rename, so an interrupted run never leaves a partial file that looks finished."""
     tmp = dest.with_suffix(".tmp"); df.to_csv(tmp, index=False); os.replace(tmp, dest)
@@ -76,27 +82,32 @@ def main():
     p.add_argument("--data", required=True)
     p.add_argument("--out", default="results/features")
     p.add_argument("--surrogates", type=int, default=5)
-    p.add_argument("--channel", default="Fpz-Cz")
+    p.add_argument("--dataset", choices=["sleep-edf", "hmc"], default="sleep-edf")
+    p.add_argument("--channel", help="default: Fpz-Cz for sleep-edf, C4-M1 for hmc")
+    p.add_argument("--windowed", action="store_true", help="features of the windowed surrogate only")
     p.add_argument("--jobs", type=int, default=-1)
     a = p.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
-    pairs = find_pairs(a.data)
+    find, load, channel, width = ((find_pairs, load_recording, "Fpz-Cz", 7) if a.dataset == "sleep-edf"
+                                  else (find_pairs_hmc, load_hmc, "C4-M1", 5))
+    pairs = find(a.data)
     if not pairs:
         raise SystemExit(f"No recordings found in {a.data}")
     for psg, hyp in pairs:
-        dest = out / f"{psg.name[:7]}.csv"
+        dest = out / f"{psg.name[:width]}.csv"
         if dest.exists():                                        # safe to stop and resume
             continue
-        X, y, idx, subject, night = load_recording(psg, hyp, a.channel)
-        base = zlib.crc32(psg.name[:7].encode())
+        X, y, idx, subject, night = load(psg, hyp, a.channel or channel)
+        base = zlib.crc32(psg.name[:width].encode())
         rows = Parallel(n_jobs=a.jobs, batch_size=8)(
-            delayed(epoch_row)(x, [base, int(i)], a.surrogates) for x, i in zip(X, idx))
+            delayed(epoch_row_windowed)(x, [base, int(i)]) if a.windowed
+            else delayed(epoch_row)(x, [base, int(i)], a.surrogates) for x, i in zip(X, idx))
         df = pd.DataFrame(rows)
         df.insert(0, "stage", y); df.insert(0, "epoch", idx)
         df.insert(0, "night", night); df.insert(0, "subject", subject)
         save_atomic(df, dest)
         print(dest.name, len(df), "epochs, spectrum error %.4f" % df["qc__spectrum_error"].mean(), flush=True)
-    write_complete(out, [psg.name[:7] for psg, _ in pairs])
+    write_complete(out, [psg.name[:width] for psg, _ in pairs])
 
 
 if __name__ == "__main__":
