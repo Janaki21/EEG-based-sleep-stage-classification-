@@ -1,0 +1,17 @@
+model,metric,contrast,n_subjects,mean_diff,subjects_improved
+logreg,kappa,total gain,3,0.06679920546931666,3
+logreg,kappa,gain without nonlinearity,3,0.016492469193003106,3
+logreg,kappa,PRIMARY: beyond the spectrum,3,0.050306736276313546,3
+logreg,kappa,residual gain,3,0.032683530243687677,3
+logreg,macro_f1,total gain,3,0.063600363156054,3
+logreg,macro_f1,gain without nonlinearity,3,0.010806806864030608,3
+logreg,macro_f1,PRIMARY: beyond the spectrum,3,0.05279355629202339,3
+logreg,macro_f1,residual gain,3,0.02834402370815725,3
+boosting,kappa,total gain,3,0.09269333106615396,3
+boosting,kappa,gain without nonlinearity,3,0.04847277068836686,3
+boosting,kappa,PRIMARY: beyond the spectrum,3,0.0442205603777871,3
+boosting,kappa,residual gain,3,0.05017878507383463,3
+boosting,macro_f1,total gain,3,0.08657147362130095,3
+boosting,macro_f1,gain without nonlinearity,3,0.04794002545624879,3
+boosting,macro_f1,PRIMARY: beyond the spectrum,3,0.03863144816505215,2
+boosting,macro_f1,residual gain,3,0.04655618498353068,3

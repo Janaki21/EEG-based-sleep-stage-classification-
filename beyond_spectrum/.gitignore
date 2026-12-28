@@ -1,0 +1,7 @@
+!*.csv
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+results/features/
+results/full/features/

@@ -1,0 +1,81 @@
+"""Spectral features, and complexity features for real epochs and their surrogates."""
+import argparse, zlib
+from pathlib import Path
+import antropy as ant
+import numpy as np
+import pandas as pd
+from joblib import Parallel, delayed
+from scipy.signal import welch
+from data import FS, find_pairs, load_recording
+from surrogates import iaaft, spectrum_error
+
+BANDS = {"delta": (0.5, 4), "theta": (4, 8), "alpha": (8, 12), "sigma": (12, 16), "beta": (16, 30)}
+
+
+def spectral(x):
+    f, p = welch(x, FS, nperseg=4 * FS)
+    m = (f >= 0.5) & (f <= 30)
+    f, p = f[m], p[m] + 1e-12
+    power = {b: p[(f >= lo) & (f < hi)].sum() for b, (lo, hi) in BANDS.items()}
+    total = p.sum()
+    out = {f"log_{b}": np.log10(v) for b, v in power.items()}
+    out |= {f"rel_{b}": v / total for b, v in power.items()}
+    q, c = p / total, np.cumsum(p) / total
+    out["spec_entropy"] = -(q * np.log2(q)).sum()
+    out["sef50"], out["sef95"] = f[np.searchsorted(c, .5)], f[np.searchsorted(c, .95)]
+    fit = (f >= 2) & ~((f >= 7) & (f <= 16))        # leave out alpha and spindle peaks
+    slope, offset = np.polyfit(np.log10(f[fit]), np.log10(p[fit]), 1)
+    out["ap_exponent"], out["ap_offset"] = -slope, offset
+    return out
+
+
+def complexity(x):
+    return {"sampen": ant.sample_entropy(x), "apen": ant.app_entropy(x),
+            "permen": ant.perm_entropy(x, normalize=True), "higuchi": ant.higuchi_fd(x),
+            "lzc": ant.lziv_complexity((x > np.median(x)).astype(int), normalize=True)}
+
+
+def epoch_row(x, seed, n_surr):
+    rng = np.random.default_rng(seed)
+    real = complexity(x)
+    surr, err = [], []
+    for _ in range(n_surr):
+        s = iaaft(x, rng)
+        surr.append(complexity(s)); err.append(spectrum_error(x, s))
+    surr = pd.DataFrame(surr)
+    row = {f"spec__{k}": v for k, v in spectral(x).items()}
+    row |= {f"real__{k}": v for k, v in real.items()}
+    row |= {f"surr__{k}": surr[k].iloc[0] for k in real}          # ONE surrogate: same noise as real
+    row |= {f"resid__{k}": real[k] - surr[k].mean() for k in real} # part the spectrum cannot explain
+    row["qc__spectrum_error"] = np.mean(err)
+    return row
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--data", required=True)
+    p.add_argument("--out", default="results/features")
+    p.add_argument("--surrogates", type=int, default=5)
+    p.add_argument("--jobs", type=int, default=-1)
+    a = p.parse_args()
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    pairs = find_pairs(a.data)
+    if not pairs:
+        raise SystemExit(f"No recordings found in {a.data}")
+    for psg, hyp in pairs:
+        dest = out / f"{psg.name[:7]}.csv"
+        if dest.exists():                                        # safe to stop and resume
+            continue
+        X, y, idx, subject, night = load_recording(psg, hyp)
+        base = zlib.crc32(psg.name[:7].encode())
+        rows = Parallel(n_jobs=a.jobs, batch_size=8)(
+            delayed(epoch_row)(x, [base, int(i)], a.surrogates) for x, i in zip(X, idx))
+        df = pd.DataFrame(rows)
+        df.insert(0, "stage", y); df.insert(0, "epoch", idx)
+        df.insert(0, "night", night); df.insert(0, "subject", subject)
+        df.to_csv(dest, index=False)
+        print(dest.name, len(df), "epochs, spectrum error %.4f" % df["qc__spectrum_error"].mean(), flush=True)
+
+
+if __name__ == "__main__":
+    main()
