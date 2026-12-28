@@ -7,3 +7,4 @@ antropy
 joblib
 pooch
 pytest
+matplotlib

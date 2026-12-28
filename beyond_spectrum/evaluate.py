@@ -16,7 +16,7 @@ SETS = {"spectral": ["spec"], "complexity": ["real"], "surrogate_complexity": ["
         "spectral+complexity": ["spec", "real"], "spectral+surrogate": ["spec", "surr"],
         "spectral+residual": ["spec", "resid"]}
 CONTRASTS = [("total gain", "spectral+complexity", "spectral"),
-             ("gain without nonlinearity", "spectral+surrogate", "spectral"),
+             ("gain from spectrum-matched surrogate", "spectral+surrogate", "spectral"),
              ("PRIMARY: beyond the spectrum", "spectral+complexity", "spectral+surrogate"),
              ("residual gain", "spectral+residual", "spectral")]
 MIN_SUBJECTS = 10
@@ -35,14 +35,36 @@ def out_of_fold(X, y, groups, model):
     return pred
 
 
+def load_features(folder, exclude=()):
+    """Read a finished feature folder. Drops excluded people, then epochs with any invalid feature."""
+    folder = Path(folder)
+    if not (folder / "complete.csv").exists():
+        raise SystemExit(f"{folder}: features are not finished (no complete.csv)")
+    names = pd.read_csv(folder / "complete.csv").recording
+    files = {f.stem for f in folder.glob("*.csv")} - {"complete"}
+    if files != set(names):
+        raise SystemExit(f"{folder}: files differ from complete.csv: {sorted(files ^ set(names))}")
+    df = pd.concat([pd.read_csv(folder / f"{f}.csv", dtype={"subject": str, "night": str}).assign(recording=f)
+                    for f in sorted(names)], ignore_index=True)
+    unknown = set(exclude) - set(df.subject)
+    if unknown:
+        raise SystemExit(f"--exclude names people who are not in the data: {sorted(unknown)}")
+    df = df[~df.subject.isin(exclude)].reset_index(drop=True)
+    ok = np.isfinite(df[[c for c in df if "__" in c]].to_numpy(float)).all(axis=1)
+    dropped = df[~ok].groupby(["subject", "night"]).size().rename("invalid_epochs").reset_index()
+    return df[ok].reset_index(drop=True), dropped
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--features", default="results/features")
     p.add_argument("--out", default="results")
+    p.add_argument("--exclude", nargs="*", default=[], help="people to leave out, e.g. 00 01 02")
     a = p.parse_args()
-    out = Path(a.out)
-    df = pd.concat([pd.read_csv(f, dtype={"subject": str, "night": str})
-                    for f in sorted(Path(a.features).glob("SC4*.csv"))], ignore_index=True)
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    df, dropped = load_features(a.features, a.exclude)
+    dropped.to_csv(out / "invalid_epochs.csv", index=False)
+    pd.read_csv(Path(a.features) / "complete.csv").to_csv(out / "recordings.csv", index=False)
     y, g = df.stage.to_numpy(), df.subject.to_numpy()
     n = len(np.unique(g))
     pd.crosstab(df.subject, df.stage.map(dict(enumerate(NAMES)))).to_csv(out / "dataset.csv")

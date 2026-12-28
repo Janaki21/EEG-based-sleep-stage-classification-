@@ -1,5 +1,5 @@
 """Spectral features, and complexity features for real epochs and their surrogates."""
-import argparse, zlib
+import argparse, os, zlib
 from pathlib import Path
 import antropy as ant
 import numpy as np
@@ -9,6 +9,7 @@ from scipy.signal import welch
 from data import FS, find_pairs, load_recording
 from surrogates import iaaft, spectrum_error
 
+MAX_SPECTRUM_ERROR = 0.02                          # recordings above this are flagged
 BANDS = {"delta": (0.5, 4), "theta": (4, 8), "alpha": (8, 12), "sigma": (12, 16), "beta": (16, 30)}
 
 
@@ -46,9 +47,28 @@ def epoch_row(x, seed, n_surr):
     row = {f"spec__{k}": v for k, v in spectral(x).items()}
     row |= {f"real__{k}": v for k, v in real.items()}
     row |= {f"surr__{k}": surr[k].iloc[0] for k in real}          # ONE surrogate: same noise as real
+    for d in range(1, n_surr):                                     # further draws, for the seed check
+        row |= {f"surr{d + 1}__{k}": surr[k].iloc[d] for k in real}
     row |= {f"resid__{k}": real[k] - surr[k].mean() for k in real} # part the spectrum cannot explain
     row["qc__spectrum_error"] = np.mean(err)
     return row
+
+
+def save_atomic(df, dest):
+    """Write then rename, so an interrupted run never leaves a partial file that looks finished."""
+    tmp = dest.with_suffix(".tmp"); df.to_csv(tmp, index=False); os.replace(tmp, dest)
+
+
+def write_complete(out, names):
+    """List every finished recording with its spectrum error. evaluate.py requires this file."""
+    rows = []
+    for name in names:
+        d = pd.read_csv(out / f"{name}.csv")
+        e = d["qc__spectrum_error"].mean()
+        rows.append(dict(recording=name, epochs=len(d), mean_spectrum_error=e,
+                         flagged=bool(e >= MAX_SPECTRUM_ERROR)))
+    qc = pd.DataFrame(rows); save_atomic(qc, out / "complete.csv")
+    print(f"{len(qc)} recordings complete, {qc.flagged.sum()} flagged for spectrum error")
 
 
 def main():
@@ -56,6 +76,7 @@ def main():
     p.add_argument("--data", required=True)
     p.add_argument("--out", default="results/features")
     p.add_argument("--surrogates", type=int, default=5)
+    p.add_argument("--channel", default="Fpz-Cz")
     p.add_argument("--jobs", type=int, default=-1)
     a = p.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
@@ -66,15 +87,16 @@ def main():
         dest = out / f"{psg.name[:7]}.csv"
         if dest.exists():                                        # safe to stop and resume
             continue
-        X, y, idx, subject, night = load_recording(psg, hyp)
+        X, y, idx, subject, night = load_recording(psg, hyp, a.channel)
         base = zlib.crc32(psg.name[:7].encode())
         rows = Parallel(n_jobs=a.jobs, batch_size=8)(
             delayed(epoch_row)(x, [base, int(i)], a.surrogates) for x, i in zip(X, idx))
         df = pd.DataFrame(rows)
         df.insert(0, "stage", y); df.insert(0, "epoch", idx)
         df.insert(0, "night", night); df.insert(0, "subject", subject)
-        df.to_csv(dest, index=False)
+        save_atomic(df, dest)
         print(dest.name, len(df), "epochs, spectrum error %.4f" % df["qc__spectrum_error"].mean(), flush=True)
+    write_complete(out, [psg.name[:7] for psg, _ in pairs])
 
 
 if __name__ == "__main__":

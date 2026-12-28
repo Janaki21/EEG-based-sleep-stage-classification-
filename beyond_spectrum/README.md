@@ -34,9 +34,9 @@ complexity features in subject-independent staging. Recheck this before submissi
 
 ## Run
 ```bash
-./run_all.sh 20        # number of subjects; about 2 GB for 20
+./run_all.sh 78        # number of subjects; the full Cassette set is about 8 GB
 ```
-Interrupted runs resume. All reported numbers are written to `results/`.
+The confirmatory analysis and its exclusions are fixed in `PROTOCOL.md`. Interrupted runs resume. All reported numbers are written to `results/`.
 
 ## Limits
 - Surrogates also remove brief events (spindles, K-complexes) and within-epoch change, so a gain

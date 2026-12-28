@@ -1,4 +1,4 @@
-"""Load Sleep-EDF Cassette recordings as 30-s Fpz-Cz epochs, trimmed around sleep."""
+"""Load Sleep-EDF Cassette recordings as 30-s single-channel epochs (default Fpz-Cz), trimmed around sleep."""
 import argparse, re
 from pathlib import Path
 import numpy as np
@@ -18,10 +18,10 @@ def find_pairs(folder):
             if p.name[:7] in hyps]
 
 
-def load_recording(psg, hyp):
+def load_recording(psg, hyp, channel="Fpz-Cz"):
     """Return epochs in microvolts, labels, and epoch index, plus subject and night."""
     raw = mne.io.read_raw_edf(psg, preload=False, verbose=False)
-    ch = next(c for c in raw.ch_names if "Fpz-Cz" in c)
+    ch = next(c for c in raw.ch_names if channel in c)
     raw.pick([ch]).load_data(verbose=False)
     assert raw.info["sfreq"] == FS, f"unexpected sampling rate {raw.info['sfreq']}"
     raw.filter(0.5, 35.0, verbose=False)
