@@ -1,0 +1,2255 @@
+dataset,check,metric,subject,difference
+Sleep-EDF,All epochs,kappa,03,0.014321322985677787
+Sleep-EDF,All epochs,kappa,04,0.018269182505316173
+Sleep-EDF,All epochs,kappa,05,0.020697448376669314
+Sleep-EDF,All epochs,kappa,06,0.013447526254713349
+Sleep-EDF,All epochs,kappa,07,0.013906727999483337
+Sleep-EDF,All epochs,kappa,08,0.005023394623303035
+Sleep-EDF,All epochs,kappa,09,0.02683921022699365
+Sleep-EDF,All epochs,kappa,10,0.02715090304068346
+Sleep-EDF,All epochs,kappa,11,-0.0030840883368526972
+Sleep-EDF,All epochs,kappa,12,0.0053138786513495795
+Sleep-EDF,All epochs,kappa,13,0.019009908033175815
+Sleep-EDF,All epochs,kappa,14,-0.009239613910863698
+Sleep-EDF,All epochs,kappa,15,0.01335315292421868
+Sleep-EDF,All epochs,kappa,16,-0.008369136787770737
+Sleep-EDF,All epochs,kappa,17,-0.015173428378473353
+Sleep-EDF,All epochs,kappa,18,0.00705634844261227
+Sleep-EDF,All epochs,kappa,19,0.04041590349608404
+Sleep-EDF,All epochs,kappa,20,-0.08697218009628005
+Sleep-EDF,All epochs,kappa,21,0.012540486588296651
+Sleep-EDF,All epochs,kappa,22,-0.005220657200358247
+Sleep-EDF,All epochs,kappa,23,0.0013629593958599528
+Sleep-EDF,All epochs,kappa,24,0.03548505232094368
+Sleep-EDF,All epochs,kappa,25,0.012273013917056708
+Sleep-EDF,All epochs,kappa,26,0.008779218745603279
+Sleep-EDF,All epochs,kappa,27,-0.010940944122298735
+Sleep-EDF,All epochs,kappa,28,0.0017662268041546136
+Sleep-EDF,All epochs,kappa,29,0.04447486806972123
+Sleep-EDF,All epochs,kappa,30,-0.005623506923808197
+Sleep-EDF,All epochs,kappa,31,0.06109763484821662
+Sleep-EDF,All epochs,kappa,32,0.003921210571960709
+Sleep-EDF,All epochs,kappa,33,0.021016363892797152
+Sleep-EDF,All epochs,kappa,34,0.06264507953403475
+Sleep-EDF,All epochs,kappa,35,0.020939268262441968
+Sleep-EDF,All epochs,kappa,36,0.031265230312161774
+Sleep-EDF,All epochs,kappa,37,0.02323418644551667
+Sleep-EDF,All epochs,kappa,38,0.06540112258554032
+Sleep-EDF,All epochs,kappa,40,-0.0017712471728996704
+Sleep-EDF,All epochs,kappa,41,0.005310279099856707
+Sleep-EDF,All epochs,kappa,42,-0.014137565701253019
+Sleep-EDF,All epochs,kappa,43,-0.03582460397158005
+Sleep-EDF,All epochs,kappa,44,-0.009349628907635132
+Sleep-EDF,All epochs,kappa,45,-0.01127460190405194
+Sleep-EDF,All epochs,kappa,46,0.03319682550922465
+Sleep-EDF,All epochs,kappa,47,-0.010217481450820687
+Sleep-EDF,All epochs,kappa,48,0.021474603580350693
+Sleep-EDF,All epochs,kappa,49,-0.011309852540047793
+Sleep-EDF,All epochs,kappa,50,-0.0015108947118720462
+Sleep-EDF,All epochs,kappa,51,0.012093691249135063
+Sleep-EDF,All epochs,kappa,52,0.0020423200863315394
+Sleep-EDF,All epochs,kappa,53,0.02023791938612607
+Sleep-EDF,All epochs,kappa,54,0.022355027132669236
+Sleep-EDF,All epochs,kappa,55,0.02012148787205803
+Sleep-EDF,All epochs,kappa,56,0.002167277256769351
+Sleep-EDF,All epochs,kappa,57,0.0186389534827881
+Sleep-EDF,All epochs,kappa,58,-5.7609042102613195e-05
+Sleep-EDF,All epochs,kappa,59,0.032264848073015884
+Sleep-EDF,All epochs,kappa,60,0.011918685255134953
+Sleep-EDF,All epochs,kappa,61,0.004797860440948543
+Sleep-EDF,All epochs,kappa,62,0.024889917869815092
+Sleep-EDF,All epochs,kappa,63,0.020789855693108428
+Sleep-EDF,All epochs,kappa,64,0.06490945938412296
+Sleep-EDF,All epochs,kappa,65,0.03475194765248513
+Sleep-EDF,All epochs,kappa,66,0.04779845960484286
+Sleep-EDF,All epochs,kappa,67,-0.02153846262542447
+Sleep-EDF,All epochs,kappa,70,0.03733281260419774
+Sleep-EDF,All epochs,kappa,71,0.014412685365606248
+Sleep-EDF,All epochs,kappa,72,-0.02590968868889698
+Sleep-EDF,All epochs,kappa,73,0.026209273904863828
+Sleep-EDF,All epochs,kappa,74,-0.015290208578944364
+Sleep-EDF,All epochs,kappa,75,0.020092027133469803
+Sleep-EDF,All epochs,kappa,76,0.001855393184821974
+Sleep-EDF,All epochs,kappa,77,0.013052607130574323
+Sleep-EDF,All epochs,kappa,80,-0.007503614256704427
+Sleep-EDF,All epochs,kappa,81,0.007392817676053154
+Sleep-EDF,All epochs,kappa,82,0.02021969711805849
+Sleep-EDF,All epochs,Wake F1,03,0.05385413066021427
+Sleep-EDF,All epochs,Wake F1,04,0.024217207930989693
+Sleep-EDF,All epochs,Wake F1,05,0.06090009228931803
+Sleep-EDF,All epochs,Wake F1,06,0.029727206721294475
+Sleep-EDF,All epochs,Wake F1,07,0.014273903069609184
+Sleep-EDF,All epochs,Wake F1,08,0.01866775418301292
+Sleep-EDF,All epochs,Wake F1,09,0.08094656874092476
+Sleep-EDF,All epochs,Wake F1,10,0.047726792771593196
+Sleep-EDF,All epochs,Wake F1,11,0.01572397645813617
+Sleep-EDF,All epochs,Wake F1,12,0.04858177747740139
+Sleep-EDF,All epochs,Wake F1,13,0.04040263797292598
+Sleep-EDF,All epochs,Wake F1,14,-0.0016052749680670608
+Sleep-EDF,All epochs,Wake F1,15,0.020866474116862932
+Sleep-EDF,All epochs,Wake F1,16,-0.03294324224556777
+Sleep-EDF,All epochs,Wake F1,17,-0.0010975565214215166
+Sleep-EDF,All epochs,Wake F1,18,0.033939994222277226
+Sleep-EDF,All epochs,Wake F1,19,0.09378878016126024
+Sleep-EDF,All epochs,Wake F1,20,-0.046430432516935904
+Sleep-EDF,All epochs,Wake F1,21,0.015476442963187398
+Sleep-EDF,All epochs,Wake F1,22,0.027821198409433645
+Sleep-EDF,All epochs,Wake F1,23,0.017489388281745177
+Sleep-EDF,All epochs,Wake F1,24,0.02537469849999152
+Sleep-EDF,All epochs,Wake F1,25,0.029485784620794986
+Sleep-EDF,All epochs,Wake F1,26,0.01219196625821406
+Sleep-EDF,All epochs,Wake F1,27,-0.009607530114237095
+Sleep-EDF,All epochs,Wake F1,28,-0.022166531361406228
+Sleep-EDF,All epochs,Wake F1,29,0.049019344050488134
+Sleep-EDF,All epochs,Wake F1,30,0.02016295102515897
+Sleep-EDF,All epochs,Wake F1,31,0.0662137271481853
+Sleep-EDF,All epochs,Wake F1,32,0.024296738859845624
+Sleep-EDF,All epochs,Wake F1,33,0.025436855524496815
+Sleep-EDF,All epochs,Wake F1,34,0.06900925960114379
+Sleep-EDF,All epochs,Wake F1,35,0.05883765368285293
+Sleep-EDF,All epochs,Wake F1,36,0.07106381841028797
+Sleep-EDF,All epochs,Wake F1,37,0.06396746385818275
+Sleep-EDF,All epochs,Wake F1,38,0.07572883602942115
+Sleep-EDF,All epochs,Wake F1,40,0.00292377305951963
+Sleep-EDF,All epochs,Wake F1,41,0.02048735161805726
+Sleep-EDF,All epochs,Wake F1,42,-0.04074362279016608
+Sleep-EDF,All epochs,Wake F1,43,0.011667765326301871
+Sleep-EDF,All epochs,Wake F1,44,-0.015281786936267694
+Sleep-EDF,All epochs,Wake F1,45,0.02582880395531295
+Sleep-EDF,All epochs,Wake F1,46,0.03582829673869159
+Sleep-EDF,All epochs,Wake F1,47,0.0029791859575667434
+Sleep-EDF,All epochs,Wake F1,48,0.021701952620785447
+Sleep-EDF,All epochs,Wake F1,49,0.006235684906045091
+Sleep-EDF,All epochs,Wake F1,50,0.01473700212830642
+Sleep-EDF,All epochs,Wake F1,51,0.009151173292888726
+Sleep-EDF,All epochs,Wake F1,52,-0.022490714960922698
+Sleep-EDF,All epochs,Wake F1,53,0.06169777147806921
+Sleep-EDF,All epochs,Wake F1,54,0.0326604334891627
+Sleep-EDF,All epochs,Wake F1,55,0.03753498829899515
+Sleep-EDF,All epochs,Wake F1,56,0.03329557932232996
+Sleep-EDF,All epochs,Wake F1,57,0.0330405363461419
+Sleep-EDF,All epochs,Wake F1,58,0.008374163223819009
+Sleep-EDF,All epochs,Wake F1,59,0.05853361652194011
+Sleep-EDF,All epochs,Wake F1,60,0.013990586750322498
+Sleep-EDF,All epochs,Wake F1,61,0.025741239892183243
+Sleep-EDF,All epochs,Wake F1,62,0.04865648888211338
+Sleep-EDF,All epochs,Wake F1,63,0.0028488917204445574
+Sleep-EDF,All epochs,Wake F1,64,0.04870284483435172
+Sleep-EDF,All epochs,Wake F1,65,0.018645422412779555
+Sleep-EDF,All epochs,Wake F1,66,0.05000783365476735
+Sleep-EDF,All epochs,Wake F1,67,-0.01501769652888263
+Sleep-EDF,All epochs,Wake F1,70,0.0474331300065175
+Sleep-EDF,All epochs,Wake F1,71,0.016878200260156295
+Sleep-EDF,All epochs,Wake F1,72,-0.02024081463031724
+Sleep-EDF,All epochs,Wake F1,73,0.02538642492097376
+Sleep-EDF,All epochs,Wake F1,74,0.03194158385978629
+Sleep-EDF,All epochs,Wake F1,75,0.025320384023171827
+Sleep-EDF,All epochs,Wake F1,76,0.03579368982539555
+Sleep-EDF,All epochs,Wake F1,77,0.02847523583402234
+Sleep-EDF,All epochs,Wake F1,80,0.0021477042059653284
+Sleep-EDF,All epochs,Wake F1,81,0.013196905446432816
+Sleep-EDF,All epochs,Wake F1,82,0.02198429132065649
+Sleep-EDF,Light cleaning,kappa,03,0.011159781853647965
+Sleep-EDF,Light cleaning,kappa,04,0.01722087576661535
+Sleep-EDF,Light cleaning,kappa,05,0.033746086721493596
+Sleep-EDF,Light cleaning,kappa,06,0.017775824327080247
+Sleep-EDF,Light cleaning,kappa,07,0.013085009053025787
+Sleep-EDF,Light cleaning,kappa,08,0.0030574164530998704
+Sleep-EDF,Light cleaning,kappa,09,0.03180135111923987
+Sleep-EDF,Light cleaning,kappa,10,0.018038198074982525
+Sleep-EDF,Light cleaning,kappa,11,-0.0019774808713421965
+Sleep-EDF,Light cleaning,kappa,12,0.004097882697647548
+Sleep-EDF,Light cleaning,kappa,13,0.024011953970894506
+Sleep-EDF,Light cleaning,kappa,14,-0.009216567075334137
+Sleep-EDF,Light cleaning,kappa,15,0.015204543644338653
+Sleep-EDF,Light cleaning,kappa,16,-0.006137181328421337
+Sleep-EDF,Light cleaning,kappa,17,-0.02039063360803517
+Sleep-EDF,Light cleaning,kappa,18,0.006759280940381807
+Sleep-EDF,Light cleaning,kappa,19,0.04480492672086056
+Sleep-EDF,Light cleaning,kappa,20,-0.08615492573016115
+Sleep-EDF,Light cleaning,kappa,21,0.007902578695019091
+Sleep-EDF,Light cleaning,kappa,22,-0.005880448303519636
+Sleep-EDF,Light cleaning,kappa,23,0.01202580737564063
+Sleep-EDF,Light cleaning,kappa,24,0.03238041483180343
+Sleep-EDF,Light cleaning,kappa,25,0.020498553427690025
+Sleep-EDF,Light cleaning,kappa,26,-0.00958661584800835
+Sleep-EDF,Light cleaning,kappa,27,-0.008126818752636655
+Sleep-EDF,Light cleaning,kappa,28,-0.002433585211511602
+Sleep-EDF,Light cleaning,kappa,29,0.04124388981735572
+Sleep-EDF,Light cleaning,kappa,30,-0.003935478240261747
+Sleep-EDF,Light cleaning,kappa,31,0.052461996295447344
+Sleep-EDF,Light cleaning,kappa,32,-0.005335717573581533
+Sleep-EDF,Light cleaning,kappa,33,0.024192123070455263
+Sleep-EDF,Light cleaning,kappa,34,0.044933195738238174
+Sleep-EDF,Light cleaning,kappa,35,0.02462421610608867
+Sleep-EDF,Light cleaning,kappa,36,-0.019961829555994348
+Sleep-EDF,Light cleaning,kappa,37,0.03298684713370659
+Sleep-EDF,Light cleaning,kappa,38,0.062117930703120994
+Sleep-EDF,Light cleaning,kappa,40,-0.0013987435666426018
+Sleep-EDF,Light cleaning,kappa,41,0.0007476421489041041
+Sleep-EDF,Light cleaning,kappa,42,-0.007144239018507914
+Sleep-EDF,Light cleaning,kappa,43,-0.025092796095612213
+Sleep-EDF,Light cleaning,kappa,44,-0.005910528355371425
+Sleep-EDF,Light cleaning,kappa,45,-0.013942213428357886
+Sleep-EDF,Light cleaning,kappa,46,0.02831585509030554
+Sleep-EDF,Light cleaning,kappa,47,-0.01583769957755965
+Sleep-EDF,Light cleaning,kappa,48,0.03138732798766586
+Sleep-EDF,Light cleaning,kappa,49,-0.004477454678416648
+Sleep-EDF,Light cleaning,kappa,50,-0.02181603683652611
+Sleep-EDF,Light cleaning,kappa,51,0.008071239038760059
+Sleep-EDF,Light cleaning,kappa,52,0.0025628502349125393
+Sleep-EDF,Light cleaning,kappa,53,0.030455411216218753
+Sleep-EDF,Light cleaning,kappa,54,0.013963824210125098
+Sleep-EDF,Light cleaning,kappa,55,0.012046609401148434
+Sleep-EDF,Light cleaning,kappa,56,0.010304376724608044
+Sleep-EDF,Light cleaning,kappa,57,0.01904150315412456
+Sleep-EDF,Light cleaning,kappa,58,0.010277467161549536
+Sleep-EDF,Light cleaning,kappa,59,0.027908895772362774
+Sleep-EDF,Light cleaning,kappa,60,0.008622658813674078
+Sleep-EDF,Light cleaning,kappa,61,0.0033490338969578426
+Sleep-EDF,Light cleaning,kappa,62,0.01885349260911895
+Sleep-EDF,Light cleaning,kappa,63,0.015675583282273253
+Sleep-EDF,Light cleaning,kappa,64,0.05025241586821072
+Sleep-EDF,Light cleaning,kappa,65,0.036271992021698174
+Sleep-EDF,Light cleaning,kappa,66,0.04267256519700291
+Sleep-EDF,Light cleaning,kappa,67,-0.017522635109922913
+Sleep-EDF,Light cleaning,kappa,70,0.038447159836292766
+Sleep-EDF,Light cleaning,kappa,71,0.008768889356917886
+Sleep-EDF,Light cleaning,kappa,72,-0.022667717144694066
+Sleep-EDF,Light cleaning,kappa,73,0.025797199726689146
+Sleep-EDF,Light cleaning,kappa,74,-0.018432438545916363
+Sleep-EDF,Light cleaning,kappa,75,0.016004596148008088
+Sleep-EDF,Light cleaning,kappa,76,0.0024489467794843733
+Sleep-EDF,Light cleaning,kappa,77,0.009801348506155216
+Sleep-EDF,Light cleaning,kappa,80,-0.0032536403654810364
+Sleep-EDF,Light cleaning,kappa,81,0.014775819239511545
+Sleep-EDF,Light cleaning,kappa,82,0.014995038997421495
+Sleep-EDF,Light cleaning,Wake F1,03,0.06012865127069489
+Sleep-EDF,Light cleaning,Wake F1,04,0.020925711463756436
+Sleep-EDF,Light cleaning,Wake F1,05,0.10341538764572022
+Sleep-EDF,Light cleaning,Wake F1,06,0.043796849320559605
+Sleep-EDF,Light cleaning,Wake F1,07,0.008571553680769006
+Sleep-EDF,Light cleaning,Wake F1,08,0.01871397559697574
+Sleep-EDF,Light cleaning,Wake F1,09,0.09424749950092637
+Sleep-EDF,Light cleaning,Wake F1,10,0.03278714654595294
+Sleep-EDF,Light cleaning,Wake F1,11,0.012265679240916372
+Sleep-EDF,Light cleaning,Wake F1,12,0.04272700868692736
+Sleep-EDF,Light cleaning,Wake F1,13,0.05259811571585449
+Sleep-EDF,Light cleaning,Wake F1,14,0.0019018566640304213
+Sleep-EDF,Light cleaning,Wake F1,15,0.020310875157353192
+Sleep-EDF,Light cleaning,Wake F1,16,-0.025093940310110918
+Sleep-EDF,Light cleaning,Wake F1,17,-0.012865029348506862
+Sleep-EDF,Light cleaning,Wake F1,18,0.02613420925003307
+Sleep-EDF,Light cleaning,Wake F1,19,0.09967332735973766
+Sleep-EDF,Light cleaning,Wake F1,20,-0.007797270955165692
+Sleep-EDF,Light cleaning,Wake F1,21,0.01436912627422371
+Sleep-EDF,Light cleaning,Wake F1,22,0.044640205162383984
+Sleep-EDF,Light cleaning,Wake F1,23,0.025375952460823248
+Sleep-EDF,Light cleaning,Wake F1,24,0.028651047006534314
+Sleep-EDF,Light cleaning,Wake F1,25,0.03752444724367687
+Sleep-EDF,Light cleaning,Wake F1,26,-0.0016500561019073823
+Sleep-EDF,Light cleaning,Wake F1,27,-0.021957081225231656
+Sleep-EDF,Light cleaning,Wake F1,28,-0.0215504491789702
+Sleep-EDF,Light cleaning,Wake F1,29,0.05457082124649082
+Sleep-EDF,Light cleaning,Wake F1,30,0.023071045884288544
+Sleep-EDF,Light cleaning,Wake F1,31,0.06554236194984142
+Sleep-EDF,Light cleaning,Wake F1,32,0.0143370609691853
+Sleep-EDF,Light cleaning,Wake F1,33,0.029651818576185818
+Sleep-EDF,Light cleaning,Wake F1,34,0.061722965737140534
+Sleep-EDF,Light cleaning,Wake F1,35,0.06684086101779274
+Sleep-EDF,Light cleaning,Wake F1,36,-0.15384615384615385
+Sleep-EDF,Light cleaning,Wake F1,37,0.08423119854304972
+Sleep-EDF,Light cleaning,Wake F1,38,0.06989760850668125
+Sleep-EDF,Light cleaning,Wake F1,40,-0.022927606701389935
+Sleep-EDF,Light cleaning,Wake F1,41,0.01264277319458229
+Sleep-EDF,Light cleaning,Wake F1,42,-0.010075828799531394
+Sleep-EDF,Light cleaning,Wake F1,43,0.018667342713482915
+Sleep-EDF,Light cleaning,Wake F1,44,-0.010730905770758081
+Sleep-EDF,Light cleaning,Wake F1,45,0.018349369833310814
+Sleep-EDF,Light cleaning,Wake F1,46,0.03222516240436024
+Sleep-EDF,Light cleaning,Wake F1,47,0.004584165830379794
+Sleep-EDF,Light cleaning,Wake F1,48,0.025918336171081968
+Sleep-EDF,Light cleaning,Wake F1,49,0.03036489413962773
+Sleep-EDF,Light cleaning,Wake F1,50,-0.026678107055639888
+Sleep-EDF,Light cleaning,Wake F1,51,0.009724593571375562
+Sleep-EDF,Light cleaning,Wake F1,52,-0.007373622587761086
+Sleep-EDF,Light cleaning,Wake F1,53,0.07016070567472443
+Sleep-EDF,Light cleaning,Wake F1,54,0.027111834630472176
+Sleep-EDF,Light cleaning,Wake F1,55,0.030256407865515977
+Sleep-EDF,Light cleaning,Wake F1,56,0.038020205641550175
+Sleep-EDF,Light cleaning,Wake F1,57,0.034483410315918395
+Sleep-EDF,Light cleaning,Wake F1,58,0.004085656104489077
+Sleep-EDF,Light cleaning,Wake F1,59,0.05578742097932066
+Sleep-EDF,Light cleaning,Wake F1,60,0.008856697685800219
+Sleep-EDF,Light cleaning,Wake F1,61,0.02429651158649082
+Sleep-EDF,Light cleaning,Wake F1,62,0.04912981987021192
+Sleep-EDF,Light cleaning,Wake F1,63,-0.002503701709516748
+Sleep-EDF,Light cleaning,Wake F1,64,0.03534051144514205
+Sleep-EDF,Light cleaning,Wake F1,65,0.022173140791474366
+Sleep-EDF,Light cleaning,Wake F1,66,0.0462870833541571
+Sleep-EDF,Light cleaning,Wake F1,67,-0.012618503518338375
+Sleep-EDF,Light cleaning,Wake F1,70,0.051041812647499074
+Sleep-EDF,Light cleaning,Wake F1,71,0.02651682447164616
+Sleep-EDF,Light cleaning,Wake F1,72,-0.016273720529039637
+Sleep-EDF,Light cleaning,Wake F1,73,0.025968592963145576
+Sleep-EDF,Light cleaning,Wake F1,74,0.02809173636911233
+Sleep-EDF,Light cleaning,Wake F1,75,0.023860570438553164
+Sleep-EDF,Light cleaning,Wake F1,76,0.03777174851974552
+Sleep-EDF,Light cleaning,Wake F1,77,0.021683613711185323
+Sleep-EDF,Light cleaning,Wake F1,80,0.007498153682494624
+Sleep-EDF,Light cleaning,Wake F1,81,0.017565747175703472
+Sleep-EDF,Light cleaning,Wake F1,82,0.015221754151378497
+Sleep-EDF,Strict cleaning,kappa,03,0.017073252476606737
+Sleep-EDF,Strict cleaning,kappa,04,0.03206822141757204
+Sleep-EDF,Strict cleaning,kappa,05,0.03465535142102083
+Sleep-EDF,Strict cleaning,kappa,06,0.02352454487666522
+Sleep-EDF,Strict cleaning,kappa,07,0.019334373712791786
+Sleep-EDF,Strict cleaning,kappa,08,-0.013354559415073686
+Sleep-EDF,Strict cleaning,kappa,09,0.03015698170891712
+Sleep-EDF,Strict cleaning,kappa,10,0.007963263919062324
+Sleep-EDF,Strict cleaning,kappa,11,-0.005473510503436252
+Sleep-EDF,Strict cleaning,kappa,12,0.028365774688666745
+Sleep-EDF,Strict cleaning,kappa,13,0.012491779166681427
+Sleep-EDF,Strict cleaning,kappa,14,-0.01343895696527675
+Sleep-EDF,Strict cleaning,kappa,15,0.005572990166426539
+Sleep-EDF,Strict cleaning,kappa,16,-0.02215999542518854
+Sleep-EDF,Strict cleaning,kappa,17,-0.0055091636594016835
+Sleep-EDF,Strict cleaning,kappa,18,0.006274648204618649
+Sleep-EDF,Strict cleaning,kappa,19,0.01369901220217662
+Sleep-EDF,Strict cleaning,kappa,20,-0.05967640908931171
+Sleep-EDF,Strict cleaning,kappa,21,0.005846077234821445
+Sleep-EDF,Strict cleaning,kappa,22,0.006226169037044649
+Sleep-EDF,Strict cleaning,kappa,23,-0.014347182247751222
+Sleep-EDF,Strict cleaning,kappa,24,-0.00216062657605387
+Sleep-EDF,Strict cleaning,kappa,25,0.007885303056247128
+Sleep-EDF,Strict cleaning,kappa,26,-0.00482068104237221
+Sleep-EDF,Strict cleaning,kappa,27,-0.026327914749530668
+Sleep-EDF,Strict cleaning,kappa,28,0.00343877875196541
+Sleep-EDF,Strict cleaning,kappa,29,0.024611413258368242
+Sleep-EDF,Strict cleaning,kappa,30,-0.006620024375545874
+Sleep-EDF,Strict cleaning,kappa,31,0.057073135111261775
+Sleep-EDF,Strict cleaning,kappa,32,-0.02590802958469185
+Sleep-EDF,Strict cleaning,kappa,33,0.013250727741720203
+Sleep-EDF,Strict cleaning,kappa,34,-0.012573066031178581
+Sleep-EDF,Strict cleaning,kappa,35,0.02877784730024191
+Sleep-EDF,Strict cleaning,kappa,36,-0.02019330567229094
+Sleep-EDF,Strict cleaning,kappa,37,0.03819890744658194
+Sleep-EDF,Strict cleaning,kappa,38,0.08548661411061798
+Sleep-EDF,Strict cleaning,kappa,40,-0.0269259049827002
+Sleep-EDF,Strict cleaning,kappa,41,-0.020200295053242945
+Sleep-EDF,Strict cleaning,kappa,42,-0.0036925437682509
+Sleep-EDF,Strict cleaning,kappa,43,-0.02135933254376754
+Sleep-EDF,Strict cleaning,kappa,44,-0.02638983987806587
+Sleep-EDF,Strict cleaning,kappa,45,-0.01882203093715129
+Sleep-EDF,Strict cleaning,kappa,46,0.028713460623528086
+Sleep-EDF,Strict cleaning,kappa,47,0.00899916232970377
+Sleep-EDF,Strict cleaning,kappa,48,0.028825129666686378
+Sleep-EDF,Strict cleaning,kappa,49,-0.011891597856320657
+Sleep-EDF,Strict cleaning,kappa,50,-0.02441688542459075
+Sleep-EDF,Strict cleaning,kappa,51,0.009841138106282288
+Sleep-EDF,Strict cleaning,kappa,52,0.007999724534756947
+Sleep-EDF,Strict cleaning,kappa,53,-0.004722580153424527
+Sleep-EDF,Strict cleaning,kappa,54,0.018400964790090346
+Sleep-EDF,Strict cleaning,kappa,55,-0.0034311419499294393
+Sleep-EDF,Strict cleaning,kappa,56,0.0038923592956111586
+Sleep-EDF,Strict cleaning,kappa,57,0.015596924652637956
+Sleep-EDF,Strict cleaning,kappa,58,0.004736169313976801
+Sleep-EDF,Strict cleaning,kappa,59,0.04031240002981196
+Sleep-EDF,Strict cleaning,kappa,60,0.032826514028006626
+Sleep-EDF,Strict cleaning,kappa,61,-0.01084083216638787
+Sleep-EDF,Strict cleaning,kappa,62,0.05111124005464307
+Sleep-EDF,Strict cleaning,kappa,63,0.021144964113898435
+Sleep-EDF,Strict cleaning,kappa,64,0.02776221429302239
+Sleep-EDF,Strict cleaning,kappa,65,0.037321988593837285
+Sleep-EDF,Strict cleaning,kappa,66,0.05588921291233606
+Sleep-EDF,Strict cleaning,kappa,67,-0.02670719705829261
+Sleep-EDF,Strict cleaning,kappa,70,0.02402796891670933
+Sleep-EDF,Strict cleaning,kappa,71,0.009373709474278513
+Sleep-EDF,Strict cleaning,kappa,72,-0.019751948618664028
+Sleep-EDF,Strict cleaning,kappa,73,0.029543267318593802
+Sleep-EDF,Strict cleaning,kappa,74,-0.02597580438295688
+Sleep-EDF,Strict cleaning,kappa,75,0.0012940859001864258
+Sleep-EDF,Strict cleaning,kappa,76,-0.08329738262966324
+Sleep-EDF,Strict cleaning,kappa,77,-0.001590834487852688
+Sleep-EDF,Strict cleaning,kappa,80,-0.009847166427583431
+Sleep-EDF,Strict cleaning,kappa,81,0.0021885603509529394
+Sleep-EDF,Strict cleaning,kappa,82,0.011153389438939953
+Sleep-EDF,Strict cleaning,Wake F1,03,0.12727272727272726
+Sleep-EDF,Strict cleaning,Wake F1,04,0.08823529411764708
+Sleep-EDF,Strict cleaning,Wake F1,05,0.15042504665146184
+Sleep-EDF,Strict cleaning,Wake F1,06,0.2608695652173913
+Sleep-EDF,Strict cleaning,Wake F1,07,0.01166744050204438
+Sleep-EDF,Strict cleaning,Wake F1,08,0.024950495049504973
+Sleep-EDF,Strict cleaning,Wake F1,09,0.08781362007168458
+Sleep-EDF,Strict cleaning,Wake F1,10,0.11658841940532078
+Sleep-EDF,Strict cleaning,Wake F1,11,0.15853658536585363
+Sleep-EDF,Strict cleaning,Wake F1,12,0.1472291777322508
+Sleep-EDF,Strict cleaning,Wake F1,13,0.1333333333333333
+Sleep-EDF,Strict cleaning,Wake F1,14,-0.034755134281200695
+Sleep-EDF,Strict cleaning,Wake F1,15,0.042105263157894646
+Sleep-EDF,Strict cleaning,Wake F1,16,-0.0640348438513576
+Sleep-EDF,Strict cleaning,Wake F1,17,0.026658526658526638
+Sleep-EDF,Strict cleaning,Wake F1,18,0.0006307158625039611
+Sleep-EDF,Strict cleaning,Wake F1,19,0.05978190813251294
+Sleep-EDF,Strict cleaning,Wake F1,20,-0.029531812725090034
+Sleep-EDF,Strict cleaning,Wake F1,21,0.016786916786916795
+Sleep-EDF,Strict cleaning,Wake F1,22,0.03433796405305711
+Sleep-EDF,Strict cleaning,Wake F1,23,0.06876456876456877
+Sleep-EDF,Strict cleaning,Wake F1,24,0.028241058304752653
+Sleep-EDF,Strict cleaning,Wake F1,25,-0.11418653512377819
+Sleep-EDF,Strict cleaning,Wake F1,26,0.0008276424164638252
+Sleep-EDF,Strict cleaning,Wake F1,27,-0.05903689806128831
+Sleep-EDF,Strict cleaning,Wake F1,28,0.006373309094797608
+Sleep-EDF,Strict cleaning,Wake F1,29,0.02996703961972247
+Sleep-EDF,Strict cleaning,Wake F1,30,0.061846153846153884
+Sleep-EDF,Strict cleaning,Wake F1,31,0.08592402993298842
+Sleep-EDF,Strict cleaning,Wake F1,32,-0.006611570247933851
+Sleep-EDF,Strict cleaning,Wake F1,33,0.033201546131498394
+Sleep-EDF,Strict cleaning,Wake F1,34,-0.008849557522123908
+Sleep-EDF,Strict cleaning,Wake F1,35,0.11412689692106681
+Sleep-EDF,Strict cleaning,Wake F1,37,0.11963498820929497
+Sleep-EDF,Strict cleaning,Wake F1,38,0.1637392661982826
+Sleep-EDF,Strict cleaning,Wake F1,40,-0.08728953602588552
+Sleep-EDF,Strict cleaning,Wake F1,41,-0.021505376344086113
+Sleep-EDF,Strict cleaning,Wake F1,42,-0.046775215716862495
+Sleep-EDF,Strict cleaning,Wake F1,43,0.05105743961957204
+Sleep-EDF,Strict cleaning,Wake F1,44,-0.05163159194516198
+Sleep-EDF,Strict cleaning,Wake F1,45,0.033749759753988084
+Sleep-EDF,Strict cleaning,Wake F1,46,0.09372236958443858
+Sleep-EDF,Strict cleaning,Wake F1,47,0.0883524432147087
+Sleep-EDF,Strict cleaning,Wake F1,48,0.09886418393336549
+Sleep-EDF,Strict cleaning,Wake F1,49,0.0016576875259013413
+Sleep-EDF,Strict cleaning,Wake F1,50,-0.01965870635981548
+Sleep-EDF,Strict cleaning,Wake F1,51,-0.027239948631828548
+Sleep-EDF,Strict cleaning,Wake F1,52,-0.060112436583024786
+Sleep-EDF,Strict cleaning,Wake F1,53,0.0480950311458786
+Sleep-EDF,Strict cleaning,Wake F1,54,0.03552249438325383
+Sleep-EDF,Strict cleaning,Wake F1,55,0.011785589860145662
+Sleep-EDF,Strict cleaning,Wake F1,56,0.034765777604148174
+Sleep-EDF,Strict cleaning,Wake F1,57,0.032651846893333
+Sleep-EDF,Strict cleaning,Wake F1,58,0.020969104778277736
+Sleep-EDF,Strict cleaning,Wake F1,59,0.08995990209863036
+Sleep-EDF,Strict cleaning,Wake F1,60,0.12037289033555054
+Sleep-EDF,Strict cleaning,Wake F1,61,0.007390836026182734
+Sleep-EDF,Strict cleaning,Wake F1,62,0.15545060999606453
+Sleep-EDF,Strict cleaning,Wake F1,63,0.006897015552753238
+Sleep-EDF,Strict cleaning,Wake F1,64,0.01460715754252151
+Sleep-EDF,Strict cleaning,Wake F1,65,0.06624551857349925
+Sleep-EDF,Strict cleaning,Wake F1,66,0.09770894273202241
+Sleep-EDF,Strict cleaning,Wake F1,67,-0.06109861175245368
+Sleep-EDF,Strict cleaning,Wake F1,70,0.046701748265497556
+Sleep-EDF,Strict cleaning,Wake F1,71,0.008031646287364858
+Sleep-EDF,Strict cleaning,Wake F1,72,0.032104832104832115
+Sleep-EDF,Strict cleaning,Wake F1,73,0.0887703904094348
+Sleep-EDF,Strict cleaning,Wake F1,74,0.052289499439231446
+Sleep-EDF,Strict cleaning,Wake F1,75,0.006360698430292189
+Sleep-EDF,Strict cleaning,Wake F1,76,-0.03350746019987849
+Sleep-EDF,Strict cleaning,Wake F1,77,0.010121837834823677
+Sleep-EDF,Strict cleaning,Wake F1,80,-0.01830955929316591
+Sleep-EDF,Strict cleaning,Wake F1,81,0.008716705377395662
+Sleep-EDF,Strict cleaning,Wake F1,82,0.03138625189399802
+Sleep-EDF,Random removal,kappa,03,0.017098669258302057
+Sleep-EDF,Random removal,kappa,04,0.018363635877105544
+Sleep-EDF,Random removal,kappa,05,0.007907973867856355
+Sleep-EDF,Random removal,kappa,06,0.012412603807249845
+Sleep-EDF,Random removal,kappa,07,0.008271751451637499
+Sleep-EDF,Random removal,kappa,08,-0.0022974718125797766
+Sleep-EDF,Random removal,kappa,09,0.012869646165101334
+Sleep-EDF,Random removal,kappa,10,0.024542681718654813
+Sleep-EDF,Random removal,kappa,11,-0.006538917183161352
+Sleep-EDF,Random removal,kappa,12,0.010834031796638333
+Sleep-EDF,Random removal,kappa,13,0.016555498498102672
+Sleep-EDF,Random removal,kappa,14,-0.003906556062020061
+Sleep-EDF,Random removal,kappa,15,1.4253944472852886e-05
+Sleep-EDF,Random removal,kappa,16,-0.006772859804290432
+Sleep-EDF,Random removal,kappa,17,-0.007500371172193709
+Sleep-EDF,Random removal,kappa,18,0.00382770295582624
+Sleep-EDF,Random removal,kappa,19,0.03880925143486125
+Sleep-EDF,Random removal,kappa,20,-0.07458549905592049
+Sleep-EDF,Random removal,kappa,21,0.00573308433375419
+Sleep-EDF,Random removal,kappa,22,-0.002741457667394198
+Sleep-EDF,Random removal,kappa,23,-0.008165942547295968
+Sleep-EDF,Random removal,kappa,24,0.016946653954862723
+Sleep-EDF,Random removal,kappa,25,0.014543646957677847
+Sleep-EDF,Random removal,kappa,26,-0.00023584699966838762
+Sleep-EDF,Random removal,kappa,27,-0.021074947410038902
+Sleep-EDF,Random removal,kappa,28,0.01312544707741159
+Sleep-EDF,Random removal,kappa,29,0.016528842286496093
+Sleep-EDF,Random removal,kappa,30,-0.0027044511232282575
+Sleep-EDF,Random removal,kappa,31,0.05541263118223394
+Sleep-EDF,Random removal,kappa,32,-0.007386098983440559
+Sleep-EDF,Random removal,kappa,33,0.021401245040771122
+Sleep-EDF,Random removal,kappa,34,0.0010542816033753954
+Sleep-EDF,Random removal,kappa,35,0.02202267258420576
+Sleep-EDF,Random removal,kappa,36,-0.00806324761145838
+Sleep-EDF,Random removal,kappa,37,0.015972378043921043
+Sleep-EDF,Random removal,kappa,38,0.05059946524834369
+Sleep-EDF,Random removal,kappa,40,-0.003325436603706211
+Sleep-EDF,Random removal,kappa,41,0.0031762609871207603
+Sleep-EDF,Random removal,kappa,42,-0.009044694350014093
+Sleep-EDF,Random removal,kappa,43,-0.02402354588331268
+Sleep-EDF,Random removal,kappa,44,-0.02051203881136976
+Sleep-EDF,Random removal,kappa,45,-0.01857693875244526
+Sleep-EDF,Random removal,kappa,46,0.0563105492166972
+Sleep-EDF,Random removal,kappa,47,-0.022391790604132322
+Sleep-EDF,Random removal,kappa,48,0.02126411241724302
+Sleep-EDF,Random removal,kappa,49,-0.012301101652609336
+Sleep-EDF,Random removal,kappa,50,-0.01158455294396854
+Sleep-EDF,Random removal,kappa,51,0.018672474465116773
+Sleep-EDF,Random removal,kappa,52,-0.0013360540327835846
+Sleep-EDF,Random removal,kappa,53,0.02504139602607669
+Sleep-EDF,Random removal,kappa,54,0.023181412052004968
+Sleep-EDF,Random removal,kappa,55,0.02118846571349642
+Sleep-EDF,Random removal,kappa,56,-0.010219207519706397
+Sleep-EDF,Random removal,kappa,57,0.014649580770561665
+Sleep-EDF,Random removal,kappa,58,0.014613216066808321
+Sleep-EDF,Random removal,kappa,59,0.016493529750053026
+Sleep-EDF,Random removal,kappa,60,0.006725344708014669
+Sleep-EDF,Random removal,kappa,61,-0.003583679847508181
+Sleep-EDF,Random removal,kappa,62,0.022786314732438084
+Sleep-EDF,Random removal,kappa,63,0.022365758501701638
+Sleep-EDF,Random removal,kappa,64,0.041692294844307365
+Sleep-EDF,Random removal,kappa,65,0.03943778371563311
+Sleep-EDF,Random removal,kappa,66,0.03132211065847246
+Sleep-EDF,Random removal,kappa,67,-0.004415494297689948
+Sleep-EDF,Random removal,kappa,70,0.041880691924956026
+Sleep-EDF,Random removal,kappa,71,0.005404503110715941
+Sleep-EDF,Random removal,kappa,72,-0.023684739501760088
+Sleep-EDF,Random removal,kappa,73,0.026198072285002816
+Sleep-EDF,Random removal,kappa,74,-0.02228497670564422
+Sleep-EDF,Random removal,kappa,75,0.0019058346973603868
+Sleep-EDF,Random removal,kappa,76,-0.034535979562619556
+Sleep-EDF,Random removal,kappa,77,-0.0022938409747168542
+Sleep-EDF,Random removal,kappa,80,0.006282403369555434
+Sleep-EDF,Random removal,kappa,81,0.00921858956205357
+Sleep-EDF,Random removal,kappa,82,9.788720096826076e-05
+Sleep-EDF,Random removal,Wake F1,03,0.16352648418059007
+Sleep-EDF,Random removal,Wake F1,04,0.060278858625162135
+Sleep-EDF,Random removal,Wake F1,05,0.05475206611570249
+Sleep-EDF,Random removal,Wake F1,06,0.05392592592592593
+Sleep-EDF,Random removal,Wake F1,07,0.006161662947211766
+Sleep-EDF,Random removal,Wake F1,08,0.035650623885918
+Sleep-EDF,Random removal,Wake F1,09,0.06993970714900949
+Sleep-EDF,Random removal,Wake F1,10,0.05093632958801497
+Sleep-EDF,Random removal,Wake F1,11,0.055643879173290944
+Sleep-EDF,Random removal,Wake F1,12,0.0425287356321839
+Sleep-EDF,Random removal,Wake F1,13,0.07440476190476192
+Sleep-EDF,Random removal,Wake F1,14,0.014522740581690452
+Sleep-EDF,Random removal,Wake F1,15,0.028246291404186108
+Sleep-EDF,Random removal,Wake F1,16,-0.03542149776852466
+Sleep-EDF,Random removal,Wake F1,17,0.03282420314621004
+Sleep-EDF,Random removal,Wake F1,18,0.046111857916819377
+Sleep-EDF,Random removal,Wake F1,19,0.10211107886751736
+Sleep-EDF,Random removal,Wake F1,20,-0.04032039098560952
+Sleep-EDF,Random removal,Wake F1,21,0.03798674707765615
+Sleep-EDF,Random removal,Wake F1,22,0.029093820899506295
+Sleep-EDF,Random removal,Wake F1,23,0.050000000000000044
+Sleep-EDF,Random removal,Wake F1,24,0.048719958202716795
+Sleep-EDF,Random removal,Wake F1,25,0.06405201632427193
+Sleep-EDF,Random removal,Wake F1,26,-0.0025988482863442686
+Sleep-EDF,Random removal,Wake F1,27,-0.07551006261697357
+Sleep-EDF,Random removal,Wake F1,28,0.010214214782238606
+Sleep-EDF,Random removal,Wake F1,29,0.0572325302316995
+Sleep-EDF,Random removal,Wake F1,30,0.04554167876851589
+Sleep-EDF,Random removal,Wake F1,31,0.07339918889757047
+Sleep-EDF,Random removal,Wake F1,32,0.03185912084957654
+Sleep-EDF,Random removal,Wake F1,33,0.08711723279249839
+Sleep-EDF,Random removal,Wake F1,34,0.03494391716997414
+Sleep-EDF,Random removal,Wake F1,35,0.05743350952261095
+Sleep-EDF,Random removal,Wake F1,37,0.08798458740563386
+Sleep-EDF,Random removal,Wake F1,38,0.0833505260986177
+Sleep-EDF,Random removal,Wake F1,40,0.015429838182013489
+Sleep-EDF,Random removal,Wake F1,41,0.036154321868607564
+Sleep-EDF,Random removal,Wake F1,42,-0.02297846481066501
+Sleep-EDF,Random removal,Wake F1,43,0.04411764705882354
+Sleep-EDF,Random removal,Wake F1,44,-0.028560582530972822
+Sleep-EDF,Random removal,Wake F1,45,0.020318206624407087
+Sleep-EDF,Random removal,Wake F1,46,0.11641791044776117
+Sleep-EDF,Random removal,Wake F1,47,0.016957305923869903
+Sleep-EDF,Random removal,Wake F1,48,0.05974241168938765
+Sleep-EDF,Random removal,Wake F1,49,0.00013984318917059646
+Sleep-EDF,Random removal,Wake F1,50,-0.004572250885096829
+Sleep-EDF,Random removal,Wake F1,51,0.014215514215514258
+Sleep-EDF,Random removal,Wake F1,52,-0.05681645087585674
+Sleep-EDF,Random removal,Wake F1,53,0.16113763087167554
+Sleep-EDF,Random removal,Wake F1,54,0.03288612132109503
+Sleep-EDF,Random removal,Wake F1,55,0.05008653585503675
+Sleep-EDF,Random removal,Wake F1,56,0.009256648301592119
+Sleep-EDF,Random removal,Wake F1,57,0.04415991638359029
+Sleep-EDF,Random removal,Wake F1,58,0.03557595673632674
+Sleep-EDF,Random removal,Wake F1,59,0.0446209587513936
+Sleep-EDF,Random removal,Wake F1,60,0.023796473919795336
+Sleep-EDF,Random removal,Wake F1,61,0.048522123668894745
+Sleep-EDF,Random removal,Wake F1,62,0.08242734058127532
+Sleep-EDF,Random removal,Wake F1,63,0.006522117945781725
+Sleep-EDF,Random removal,Wake F1,64,0.03635667814772292
+Sleep-EDF,Random removal,Wake F1,65,0.03730488456288206
+Sleep-EDF,Random removal,Wake F1,66,0.05968125056555962
+Sleep-EDF,Random removal,Wake F1,67,-0.011361966707878701
+Sleep-EDF,Random removal,Wake F1,70,0.09047235756481764
+Sleep-EDF,Random removal,Wake F1,71,0.01010362694300515
+Sleep-EDF,Random removal,Wake F1,72,0.02062481043372766
+Sleep-EDF,Random removal,Wake F1,73,0.05475905296241923
+Sleep-EDF,Random removal,Wake F1,74,0.026139858269822125
+Sleep-EDF,Random removal,Wake F1,75,0.011885947243197026
+Sleep-EDF,Random removal,Wake F1,76,0.09734483361672541
+Sleep-EDF,Random removal,Wake F1,77,0.011808009619559745
+Sleep-EDF,Random removal,Wake F1,80,0.010058097312999337
+Sleep-EDF,Random removal,Wake F1,81,0.019710870627508426
+Sleep-EDF,Random removal,Wake F1,82,0.021068213344753395
+Sleep-EDF,Adjusted,kappa,03,0.0052735937706447356
+Sleep-EDF,Adjusted,kappa,04,0.01083539679535872
+Sleep-EDF,Adjusted,kappa,05,-0.0014533486905463633
+Sleep-EDF,Adjusted,kappa,06,0.02037163795973751
+Sleep-EDF,Adjusted,kappa,07,0.010996153873591097
+Sleep-EDF,Adjusted,kappa,08,0.005131157602757064
+Sleep-EDF,Adjusted,kappa,09,0.0005066473548445138
+Sleep-EDF,Adjusted,kappa,10,0.019935216006535805
+Sleep-EDF,Adjusted,kappa,11,0.004312478263772901
+Sleep-EDF,Adjusted,kappa,12,0.011152361463073412
+Sleep-EDF,Adjusted,kappa,13,0.017675830943011395
+Sleep-EDF,Adjusted,kappa,14,-0.010455491682450191
+Sleep-EDF,Adjusted,kappa,15,0.013999093880491142
+Sleep-EDF,Adjusted,kappa,16,-0.0023557654518598925
+Sleep-EDF,Adjusted,kappa,17,-0.013458874662939824
+Sleep-EDF,Adjusted,kappa,18,0.01851113706186991
+Sleep-EDF,Adjusted,kappa,19,0.02690428109388321
+Sleep-EDF,Adjusted,kappa,20,-0.053146504060945454
+Sleep-EDF,Adjusted,kappa,21,0.004919750718876292
+Sleep-EDF,Adjusted,kappa,22,-0.000397041238152096
+Sleep-EDF,Adjusted,kappa,23,0.0007656968991325286
+Sleep-EDF,Adjusted,kappa,24,0.020605032541893165
+Sleep-EDF,Adjusted,kappa,25,0.007610309507517288
+Sleep-EDF,Adjusted,kappa,26,0.0012905194662586883
+Sleep-EDF,Adjusted,kappa,27,0.0001890455155206805
+Sleep-EDF,Adjusted,kappa,28,0.0005193183457977701
+Sleep-EDF,Adjusted,kappa,29,0.02053103952486668
+Sleep-EDF,Adjusted,kappa,30,-0.0018438302260541661
+Sleep-EDF,Adjusted,kappa,31,0.024890591599387446
+Sleep-EDF,Adjusted,kappa,32,0.001332707219952045
+Sleep-EDF,Adjusted,kappa,33,0.01440772323214623
+Sleep-EDF,Adjusted,kappa,34,0.029283983880803555
+Sleep-EDF,Adjusted,kappa,35,0.016567802961589218
+Sleep-EDF,Adjusted,kappa,36,0.02736010107654785
+Sleep-EDF,Adjusted,kappa,37,0.004457188808214885
+Sleep-EDF,Adjusted,kappa,38,0.027544721481021495
+Sleep-EDF,Adjusted,kappa,40,-0.011047988892521565
+Sleep-EDF,Adjusted,kappa,41,0.0014241982830380806
+Sleep-EDF,Adjusted,kappa,42,-0.006447703828298623
+Sleep-EDF,Adjusted,kappa,43,-0.034686761908920616
+Sleep-EDF,Adjusted,kappa,44,-0.02746089328123691
+Sleep-EDF,Adjusted,kappa,45,-0.012736505504085671
+Sleep-EDF,Adjusted,kappa,46,0.0029859542208729994
+Sleep-EDF,Adjusted,kappa,47,-0.016039429549531192
+Sleep-EDF,Adjusted,kappa,48,0.006789225186664027
+Sleep-EDF,Adjusted,kappa,49,0.010423529935061904
+Sleep-EDF,Adjusted,kappa,50,-0.009338948245110612
+Sleep-EDF,Adjusted,kappa,51,0.0006693338503018786
+Sleep-EDF,Adjusted,kappa,52,0.012201601040077947
+Sleep-EDF,Adjusted,kappa,53,0.01823810290083805
+Sleep-EDF,Adjusted,kappa,54,0.0295169314366881
+Sleep-EDF,Adjusted,kappa,55,0.007625049268501605
+Sleep-EDF,Adjusted,kappa,56,-0.015864320652779984
+Sleep-EDF,Adjusted,kappa,57,0.013523018203695947
+Sleep-EDF,Adjusted,kappa,58,-0.004669780533820833
+Sleep-EDF,Adjusted,kappa,59,0.011291276505300818
+Sleep-EDF,Adjusted,kappa,60,-0.005186797665663656
+Sleep-EDF,Adjusted,kappa,61,0.0036959386829357177
+Sleep-EDF,Adjusted,kappa,62,0.018336680197109656
+Sleep-EDF,Adjusted,kappa,63,0.015058316794919313
+Sleep-EDF,Adjusted,kappa,64,0.030149683758888157
+Sleep-EDF,Adjusted,kappa,65,0.03302530842289231
+Sleep-EDF,Adjusted,kappa,66,0.02173529865297308
+Sleep-EDF,Adjusted,kappa,67,-0.00017000537753808498
+Sleep-EDF,Adjusted,kappa,70,0.05027835219762833
+Sleep-EDF,Adjusted,kappa,71,0.011643495025447592
+Sleep-EDF,Adjusted,kappa,72,-0.015832272099739808
+Sleep-EDF,Adjusted,kappa,73,0.028612399347269446
+Sleep-EDF,Adjusted,kappa,74,-0.007381341085997528
+Sleep-EDF,Adjusted,kappa,75,0.023792276929625156
+Sleep-EDF,Adjusted,kappa,76,-0.0189655634007162
+Sleep-EDF,Adjusted,kappa,77,-0.00801560482539132
+Sleep-EDF,Adjusted,kappa,80,-0.007258054377165868
+Sleep-EDF,Adjusted,kappa,81,0.01154790370957326
+Sleep-EDF,Adjusted,kappa,82,0.0230101040410855
+Sleep-EDF,Adjusted,Wake F1,03,0.019348787517392108
+Sleep-EDF,Adjusted,Wake F1,04,0.02173682180724712
+Sleep-EDF,Adjusted,Wake F1,05,0.004296743651370782
+Sleep-EDF,Adjusted,Wake F1,06,0.04601037119022733
+Sleep-EDF,Adjusted,Wake F1,07,0.01231315195182281
+Sleep-EDF,Adjusted,Wake F1,08,0.029464455879550266
+Sleep-EDF,Adjusted,Wake F1,09,0.027060275740784512
+Sleep-EDF,Adjusted,Wake F1,10,0.06739761464302363
+Sleep-EDF,Adjusted,Wake F1,11,0.02693390147031749
+Sleep-EDF,Adjusted,Wake F1,12,0.01537290364252919
+Sleep-EDF,Adjusted,Wake F1,13,0.03839265212399545
+Sleep-EDF,Adjusted,Wake F1,14,-0.00946723243752945
+Sleep-EDF,Adjusted,Wake F1,15,0.011966090052961675
+Sleep-EDF,Adjusted,Wake F1,16,-0.009461618718945797
+Sleep-EDF,Adjusted,Wake F1,17,-0.0033895182831352733
+Sleep-EDF,Adjusted,Wake F1,18,0.0402979738103495
+Sleep-EDF,Adjusted,Wake F1,19,0.061508523207666754
+Sleep-EDF,Adjusted,Wake F1,20,-0.009177368064578362
+Sleep-EDF,Adjusted,Wake F1,21,0.006390460802962905
+Sleep-EDF,Adjusted,Wake F1,22,0.015291586720158179
+Sleep-EDF,Adjusted,Wake F1,23,0.005462270303583816
+Sleep-EDF,Adjusted,Wake F1,24,0.01716082321846857
+Sleep-EDF,Adjusted,Wake F1,25,-0.006070895714359148
+Sleep-EDF,Adjusted,Wake F1,26,0.012399813360691847
+Sleep-EDF,Adjusted,Wake F1,27,-0.01455443173234583
+Sleep-EDF,Adjusted,Wake F1,28,-0.0200723978795313
+Sleep-EDF,Adjusted,Wake F1,29,0.026535609906634505
+Sleep-EDF,Adjusted,Wake F1,30,0.031082922245712963
+Sleep-EDF,Adjusted,Wake F1,31,0.029159572821544688
+Sleep-EDF,Adjusted,Wake F1,32,0.01610749372008402
+Sleep-EDF,Adjusted,Wake F1,33,0.014018466368762694
+Sleep-EDF,Adjusted,Wake F1,34,0.0676322686563704
+Sleep-EDF,Adjusted,Wake F1,35,0.043310392184403135
+Sleep-EDF,Adjusted,Wake F1,36,0.041741045994910575
+Sleep-EDF,Adjusted,Wake F1,37,0.048577148577148566
+Sleep-EDF,Adjusted,Wake F1,38,0.024859120395858136
+Sleep-EDF,Adjusted,Wake F1,40,-0.041519559025949726
+Sleep-EDF,Adjusted,Wake F1,41,0.016299255993386663
+Sleep-EDF,Adjusted,Wake F1,42,-0.00674595544812806
+Sleep-EDF,Adjusted,Wake F1,43,0.005477002179623325
+Sleep-EDF,Adjusted,Wake F1,44,-0.0017770316523083585
+Sleep-EDF,Adjusted,Wake F1,45,0.021461907164480376
+Sleep-EDF,Adjusted,Wake F1,46,0.006159849569989495
+Sleep-EDF,Adjusted,Wake F1,47,0.0107989490458823
+Sleep-EDF,Adjusted,Wake F1,48,0.0061305360796855
+Sleep-EDF,Adjusted,Wake F1,49,0.009631651432107313
+Sleep-EDF,Adjusted,Wake F1,50,-0.004271035923631317
+Sleep-EDF,Adjusted,Wake F1,51,0.017900063251106935
+Sleep-EDF,Adjusted,Wake F1,52,-0.00719712459376276
+Sleep-EDF,Adjusted,Wake F1,53,0.04813852813852815
+Sleep-EDF,Adjusted,Wake F1,54,0.03710696018579862
+Sleep-EDF,Adjusted,Wake F1,55,0.00634091021152805
+Sleep-EDF,Adjusted,Wake F1,56,-0.0067110917438230056
+Sleep-EDF,Adjusted,Wake F1,57,0.02013480815762192
+Sleep-EDF,Adjusted,Wake F1,58,0.012837025435006755
+Sleep-EDF,Adjusted,Wake F1,59,0.036546288847970176
+Sleep-EDF,Adjusted,Wake F1,60,0.004340327414632417
+Sleep-EDF,Adjusted,Wake F1,61,0.0223720534796924
+Sleep-EDF,Adjusted,Wake F1,62,0.03614035087719303
+Sleep-EDF,Adjusted,Wake F1,63,-0.014646275515840634
+Sleep-EDF,Adjusted,Wake F1,64,0.012459298705120747
+Sleep-EDF,Adjusted,Wake F1,65,0.014131315280426437
+Sleep-EDF,Adjusted,Wake F1,66,0.019819614767518146
+Sleep-EDF,Adjusted,Wake F1,67,-0.008011236614225425
+Sleep-EDF,Adjusted,Wake F1,70,0.10901001112347053
+Sleep-EDF,Adjusted,Wake F1,71,0.004294641210108807
+Sleep-EDF,Adjusted,Wake F1,72,-0.02146697720370727
+Sleep-EDF,Adjusted,Wake F1,73,0.022405958607061627
+Sleep-EDF,Adjusted,Wake F1,74,0.02522987309103153
+Sleep-EDF,Adjusted,Wake F1,75,0.0334925372605408
+Sleep-EDF,Adjusted,Wake F1,76,0.022867162026332766
+Sleep-EDF,Adjusted,Wake F1,77,0.02382409851893097
+Sleep-EDF,Adjusted,Wake F1,80,0.0048715575098357
+Sleep-EDF,Adjusted,Wake F1,81,0.02351879219427
+Sleep-EDF,Adjusted,Wake F1,82,0.014997949811497713
+HMC,All epochs,kappa,SN001,-0.012586788321292008
+HMC,All epochs,kappa,SN002,0.0004858484961122178
+HMC,All epochs,kappa,SN003,-0.011442731026171549
+HMC,All epochs,kappa,SN004,-0.007960988075503939
+HMC,All epochs,kappa,SN005,0.01282305091018443
+HMC,All epochs,kappa,SN006,0.037303811692065314
+HMC,All epochs,kappa,SN007,0.037360469671243735
+HMC,All epochs,kappa,SN008,0.03118777960640562
+HMC,All epochs,kappa,SN009,0.012565771577013551
+HMC,All epochs,kappa,SN010,0.0516840710928127
+HMC,All epochs,kappa,SN011,-0.09345795890860353
+HMC,All epochs,kappa,SN012,-0.0053800890702134785
+HMC,All epochs,kappa,SN013,-0.0061946661238418965
+HMC,All epochs,kappa,SN015,0.031119421410191195
+HMC,All epochs,kappa,SN016,-0.0014218677500227317
+HMC,All epochs,kappa,SN017,0.0066580232812490925
+HMC,All epochs,kappa,SN018,0.002276294257585909
+HMC,All epochs,kappa,SN019,-0.050813484480230486
+HMC,All epochs,kappa,SN020,-0.013239039964635824
+HMC,All epochs,kappa,SN021,-0.0037554963752332027
+HMC,All epochs,kappa,SN022,-0.01535381223741672
+HMC,All epochs,kappa,SN023,0.019339147271673185
+HMC,All epochs,kappa,SN024,0.002867248115418719
+HMC,All epochs,kappa,SN025,0.02314516124231425
+HMC,All epochs,kappa,SN026,-0.0021244311003867367
+HMC,All epochs,kappa,SN027,0.08581027631204807
+HMC,All epochs,kappa,SN028,-0.06047526863549846
+HMC,All epochs,kappa,SN029,-0.04627702684805779
+HMC,All epochs,kappa,SN030,0.009189188988787289
+HMC,All epochs,kappa,SN031,0.03100849684233775
+HMC,All epochs,kappa,SN032,0.01320852089784863
+HMC,All epochs,kappa,SN033,0.0382887177476392
+HMC,All epochs,kappa,SN034,-0.006834981624345482
+HMC,All epochs,kappa,SN035,0.019059801967621137
+HMC,All epochs,kappa,SN036,0.011361419946384066
+HMC,All epochs,kappa,SN037,0.019820315785285314
+HMC,All epochs,kappa,SN038,0.0526338051800902
+HMC,All epochs,kappa,SN039,0.07561878131418032
+HMC,All epochs,kappa,SN040,0.033618672996007626
+HMC,All epochs,kappa,SN041,-0.020220737644480624
+HMC,All epochs,kappa,SN042,-0.01682032382135279
+HMC,All epochs,kappa,SN043,0.010271777272430449
+HMC,All epochs,kappa,SN044,0.011327599373306407
+HMC,All epochs,kappa,SN045,-0.009077238338206506
+HMC,All epochs,kappa,SN046,-0.002324494319101311
+HMC,All epochs,kappa,SN047,0.02347057763183913
+HMC,All epochs,kappa,SN048,-0.027162785927240973
+HMC,All epochs,kappa,SN049,-0.07607958272387028
+HMC,All epochs,kappa,SN050,0.015712648497084092
+HMC,All epochs,kappa,SN051,0.009345289507061816
+HMC,All epochs,kappa,SN052,0.03622472644089436
+HMC,All epochs,kappa,SN053,0.06607531348507834
+HMC,All epochs,kappa,SN054,0.04808963268058908
+HMC,All epochs,kappa,SN055,0.11229637769114043
+HMC,All epochs,kappa,SN056,-0.0914314880222552
+HMC,All epochs,kappa,SN057,0.011382319656799256
+HMC,All epochs,kappa,SN058,-0.006952947628339867
+HMC,All epochs,kappa,SN059,0.029318563680954535
+HMC,All epochs,kappa,SN060,0.034386627768355105
+HMC,All epochs,kappa,SN061,0.005493012387475016
+HMC,All epochs,kappa,SN062,-0.01006033212484092
+HMC,All epochs,kappa,SN063,-0.012025517837720545
+HMC,All epochs,kappa,SN065,0.026388560583257226
+HMC,All epochs,kappa,SN066,0.011053669733686489
+HMC,All epochs,kappa,SN067,0.002525506159841151
+HMC,All epochs,kappa,SN068,0.025625334342550543
+HMC,All epochs,kappa,SN069,-0.13441390652211926
+HMC,All epochs,kappa,SN070,0.02742827290734917
+HMC,All epochs,kappa,SN071,0.04780922538526111
+HMC,All epochs,kappa,SN072,-0.025712877294723824
+HMC,All epochs,kappa,SN073,0.03929359404752775
+HMC,All epochs,kappa,SN074,-0.014868584984037314
+HMC,All epochs,kappa,SN075,0.007294136481558522
+HMC,All epochs,kappa,SN076,0.003680854491274088
+HMC,All epochs,kappa,SN077,-0.032806817346459405
+HMC,All epochs,kappa,SN078,0.023851952053049463
+HMC,All epochs,kappa,SN079,0.05749034865676217
+HMC,All epochs,kappa,SN080,0.014254038370360211
+HMC,All epochs,kappa,SN081,0.03280255331167636
+HMC,All epochs,kappa,SN082,0.02565679439950963
+HMC,All epochs,kappa,SN083,-0.00038199804737670817
+HMC,All epochs,kappa,SN084,0.05757446059711058
+HMC,All epochs,kappa,SN085,-0.04476780560372684
+HMC,All epochs,kappa,SN086,0.013797322502833165
+HMC,All epochs,kappa,SN087,0.03314071839238186
+HMC,All epochs,kappa,SN088,-0.027549207786115026
+HMC,All epochs,kappa,SN089,0.002449657577601627
+HMC,All epochs,kappa,SN090,-0.06231452893082212
+HMC,All epochs,kappa,SN091,0.018239986978100475
+HMC,All epochs,kappa,SN092,-0.011187368798181496
+HMC,All epochs,kappa,SN093,-0.04670158555515369
+HMC,All epochs,kappa,SN094,0.01336429801599659
+HMC,All epochs,kappa,SN095,-0.02190957443688568
+HMC,All epochs,kappa,SN096,0.04130563603626891
+HMC,All epochs,kappa,SN097,0.015482841046901119
+HMC,All epochs,kappa,SN098,-0.011092370023278009
+HMC,All epochs,kappa,SN099,0.01668713756242224
+HMC,All epochs,kappa,SN100,0.020523331983964277
+HMC,All epochs,kappa,SN101,0.02601739558222127
+HMC,All epochs,kappa,SN102,-0.02119098209835979
+HMC,All epochs,kappa,SN103,0.0441616751588404
+HMC,All epochs,kappa,SN104,0.01614341755782922
+HMC,All epochs,kappa,SN105,0.004116627570928455
+HMC,All epochs,kappa,SN106,0.03252645542036947
+HMC,All epochs,kappa,SN107,-0.009967745125662564
+HMC,All epochs,kappa,SN108,-0.05530311194897031
+HMC,All epochs,kappa,SN109,-0.02498999039433958
+HMC,All epochs,kappa,SN110,0.01960000926232397
+HMC,All epochs,kappa,SN111,-0.02655026162032348
+HMC,All epochs,kappa,SN112,0.014400078675725902
+HMC,All epochs,kappa,SN113,-0.013888091275891856
+HMC,All epochs,kappa,SN114,-0.04787741509980359
+HMC,All epochs,kappa,SN115,-0.040062614734099
+HMC,All epochs,kappa,SN116,0.011207830831760024
+HMC,All epochs,kappa,SN117,0.060081027427623224
+HMC,All epochs,kappa,SN118,-0.019734479567261265
+HMC,All epochs,kappa,SN119,0.015418466843602818
+HMC,All epochs,kappa,SN120,-0.054165753079865486
+HMC,All epochs,kappa,SN121,-0.050031272434598595
+HMC,All epochs,kappa,SN122,-0.053187260921393475
+HMC,All epochs,kappa,SN123,0.06337142354652325
+HMC,All epochs,kappa,SN124,-0.005419391922304007
+HMC,All epochs,kappa,SN125,0.05142314034971118
+HMC,All epochs,kappa,SN126,-0.012914996902649412
+HMC,All epochs,kappa,SN127,-0.0016806134457039157
+HMC,All epochs,kappa,SN128,-0.020105943661709036
+HMC,All epochs,kappa,SN129,0.015365211683482594
+HMC,All epochs,kappa,SN130,0.009341413856556069
+HMC,All epochs,kappa,SN131,-0.008855439872652027
+HMC,All epochs,kappa,SN132,-0.007210114484679453
+HMC,All epochs,kappa,SN133,0.024096716951027997
+HMC,All epochs,kappa,SN134,-0.0005568823285411195
+HMC,All epochs,kappa,SN136,0.03429544495890513
+HMC,All epochs,kappa,SN137,0.03467683253263121
+HMC,All epochs,kappa,SN138,0.004734641628670988
+HMC,All epochs,kappa,SN139,0.03584350447414619
+HMC,All epochs,kappa,SN140,0.013600699837222563
+HMC,All epochs,kappa,SN141,-0.011665726818745004
+HMC,All epochs,kappa,SN142,-0.014724455475145892
+HMC,All epochs,kappa,SN143,0.04714732693277279
+HMC,All epochs,kappa,SN144,0.009937611477118136
+HMC,All epochs,kappa,SN145,0.012709483012399603
+HMC,All epochs,kappa,SN146,-0.003639366877129069
+HMC,All epochs,kappa,SN147,0.025810214614122362
+HMC,All epochs,kappa,SN148,0.09890770542470984
+HMC,All epochs,kappa,SN149,0.055680734116145714
+HMC,All epochs,kappa,SN150,0.10020692002593867
+HMC,All epochs,kappa,SN151,0.010628765998069278
+HMC,All epochs,kappa,SN152,0.051371334936880064
+HMC,All epochs,kappa,SN153,-0.0038088575818260306
+HMC,All epochs,kappa,SN154,0.026286578150031548
+HMC,All epochs,Wake F1,SN001,0.0832562442183164
+HMC,All epochs,Wake F1,SN002,-0.027428571428571358
+HMC,All epochs,Wake F1,SN003,-0.024350911143363962
+HMC,All epochs,Wake F1,SN004,-0.07883026064844245
+HMC,All epochs,Wake F1,SN005,-0.011766334440753035
+HMC,All epochs,Wake F1,SN006,0.05528548279477652
+HMC,All epochs,Wake F1,SN007,0.05612774451097802
+HMC,All epochs,Wake F1,SN008,0.0
+HMC,All epochs,Wake F1,SN009,0.06825218125527721
+HMC,All epochs,Wake F1,SN010,0.04944724825763047
+HMC,All epochs,Wake F1,SN011,-0.17251772798352166
+HMC,All epochs,Wake F1,SN012,0.00847503012451467
+HMC,All epochs,Wake F1,SN013,0.031987242624642365
+HMC,All epochs,Wake F1,SN015,0.059763341956500904
+HMC,All epochs,Wake F1,SN016,0.08568548387096775
+HMC,All epochs,Wake F1,SN017,0.05476529160739685
+HMC,All epochs,Wake F1,SN018,0.023323615160349864
+HMC,All epochs,Wake F1,SN019,0.011381226949249368
+HMC,All epochs,Wake F1,SN020,0.004878048780487806
+HMC,All epochs,Wake F1,SN021,-0.006172839506172867
+HMC,All epochs,Wake F1,SN022,0.02800854892764182
+HMC,All epochs,Wake F1,SN023,0.005854027004060014
+HMC,All epochs,Wake F1,SN024,0.03410208884806254
+HMC,All epochs,Wake F1,SN025,0.005923810681086383
+HMC,All epochs,Wake F1,SN026,0.07790414122013856
+HMC,All epochs,Wake F1,SN027,0.09772070709931546
+HMC,All epochs,Wake F1,SN028,0.03386118598382748
+HMC,All epochs,Wake F1,SN029,-0.1045187582404411
+HMC,All epochs,Wake F1,SN030,0.049422803225976475
+HMC,All epochs,Wake F1,SN031,0.13487264064504306
+HMC,All epochs,Wake F1,SN032,0.1033424605797375
+HMC,All epochs,Wake F1,SN033,-0.03376623376623375
+HMC,All epochs,Wake F1,SN034,0.006930006930006893
+HMC,All epochs,Wake F1,SN035,-0.00475134621476081
+HMC,All epochs,Wake F1,SN036,0.1099146328504127
+HMC,All epochs,Wake F1,SN037,0.016937119675456414
+HMC,All epochs,Wake F1,SN038,0.033145533035779606
+HMC,All epochs,Wake F1,SN039,0.0434928694093929
+HMC,All epochs,Wake F1,SN040,0.04902390875191931
+HMC,All epochs,Wake F1,SN041,-0.02761205135489808
+HMC,All epochs,Wake F1,SN042,-0.010510461877307753
+HMC,All epochs,Wake F1,SN043,0.07423423423423425
+HMC,All epochs,Wake F1,SN044,0.05626947040498442
+HMC,All epochs,Wake F1,SN045,0.03506595272299862
+HMC,All epochs,Wake F1,SN046,-0.03280093494351388
+HMC,All epochs,Wake F1,SN047,0.003499798088571815
+HMC,All epochs,Wake F1,SN048,-0.04161149990542845
+HMC,All epochs,Wake F1,SN049,-0.026007686120296747
+HMC,All epochs,Wake F1,SN050,0.10150375939849623
+HMC,All epochs,Wake F1,SN051,-0.005050505050505083
+HMC,All epochs,Wake F1,SN052,0.014599406528189918
+HMC,All epochs,Wake F1,SN053,0.13781987371219673
+HMC,All epochs,Wake F1,SN054,0.16829745596868884
+HMC,All epochs,Wake F1,SN055,0.17325415764840812
+HMC,All epochs,Wake F1,SN056,-0.046463443677065897
+HMC,All epochs,Wake F1,SN057,-0.02395790056778846
+HMC,All epochs,Wake F1,SN058,0.0602380952380952
+HMC,All epochs,Wake F1,SN059,0.01209827985362566
+HMC,All epochs,Wake F1,SN060,-0.02268091702700492
+HMC,All epochs,Wake F1,SN061,-0.0008464794151596955
+HMC,All epochs,Wake F1,SN062,0.07563025210084029
+HMC,All epochs,Wake F1,SN063,-0.0016163208988321243
+HMC,All epochs,Wake F1,SN065,0.04566563467492257
+HMC,All epochs,Wake F1,SN066,0.08258471237194642
+HMC,All epochs,Wake F1,SN067,0.0010054697554696679
+HMC,All epochs,Wake F1,SN068,0.08632558139534885
+HMC,All epochs,Wake F1,SN069,-0.03351449275362317
+HMC,All epochs,Wake F1,SN070,-0.08617290903970715
+HMC,All epochs,Wake F1,SN071,0.037699163545730885
+HMC,All epochs,Wake F1,SN072,0.004671110139860157
+HMC,All epochs,Wake F1,SN073,0.059598384169545104
+HMC,All epochs,Wake F1,SN074,0.061224489795918435
+HMC,All epochs,Wake F1,SN075,-0.006582151554218485
+HMC,All epochs,Wake F1,SN076,-0.1012477718360072
+HMC,All epochs,Wake F1,SN077,0.0026634242371604833
+HMC,All epochs,Wake F1,SN078,0.08201058201058198
+HMC,All epochs,Wake F1,SN079,0.07099424984772928
+HMC,All epochs,Wake F1,SN080,0.005815954483366914
+HMC,All epochs,Wake F1,SN081,-0.009182169182169186
+HMC,All epochs,Wake F1,SN082,-0.033333333333333326
+HMC,All epochs,Wake F1,SN083,0.011246359695623487
+HMC,All epochs,Wake F1,SN084,0.0427927927927928
+HMC,All epochs,Wake F1,SN085,0.021293840259357544
+HMC,All epochs,Wake F1,SN086,0.05675146771037187
+HMC,All epochs,Wake F1,SN087,0.05514705882352944
+HMC,All epochs,Wake F1,SN088,0.023825218947170157
+HMC,All epochs,Wake F1,SN089,-0.008887600830797426
+HMC,All epochs,Wake F1,SN090,-0.040484606785703536
+HMC,All epochs,Wake F1,SN091,0.03294117647058825
+HMC,All epochs,Wake F1,SN092,-0.013864327650845332
+HMC,All epochs,Wake F1,SN093,-0.05763841774578926
+HMC,All epochs,Wake F1,SN094,-0.058453010833963204
+HMC,All epochs,Wake F1,SN095,-0.02361706950660969
+HMC,All epochs,Wake F1,SN096,0.03324190562762219
+HMC,All epochs,Wake F1,SN097,0.01513002364066196
+HMC,All epochs,Wake F1,SN098,0.22151954325867368
+HMC,All epochs,Wake F1,SN099,0.004968944099378869
+HMC,All epochs,Wake F1,SN100,0.012468542667581795
+HMC,All epochs,Wake F1,SN101,0.0032897089322749817
+HMC,All epochs,Wake F1,SN102,-0.06517033690946727
+HMC,All epochs,Wake F1,SN103,0.09848149786230287
+HMC,All epochs,Wake F1,SN104,0.03815436350114787
+HMC,All epochs,Wake F1,SN105,0.0724428894834328
+HMC,All epochs,Wake F1,SN106,0.10737900026448033
+HMC,All epochs,Wake F1,SN107,0.03830439223697646
+HMC,All epochs,Wake F1,SN108,-0.051398582481198996
+HMC,All epochs,Wake F1,SN109,-0.06302790548487114
+HMC,All epochs,Wake F1,SN110,0.025341785572952857
+HMC,All epochs,Wake F1,SN111,0.011776753712237631
+HMC,All epochs,Wake F1,SN112,0.008492551290046113
+HMC,All epochs,Wake F1,SN113,-0.059584859584859595
+HMC,All epochs,Wake F1,SN114,0.026548862344792146
+HMC,All epochs,Wake F1,SN115,0.0685375067458176
+HMC,All epochs,Wake F1,SN116,0.040062862669245636
+HMC,All epochs,Wake F1,SN117,0.14419302192227956
+HMC,All epochs,Wake F1,SN118,-0.011527457570623123
+HMC,All epochs,Wake F1,SN119,-0.0009065867010704665
+HMC,All epochs,Wake F1,SN120,0.04395604395604402
+HMC,All epochs,Wake F1,SN121,-0.07017543859649122
+HMC,All epochs,Wake F1,SN122,-0.017971939374032186
+HMC,All epochs,Wake F1,SN123,0.06132358106572444
+HMC,All epochs,Wake F1,SN124,0.04680851063829794
+HMC,All epochs,Wake F1,SN125,-0.01777777777777778
+HMC,All epochs,Wake F1,SN126,0.11281320508253179
+HMC,All epochs,Wake F1,SN127,-0.08129731281168155
+HMC,All epochs,Wake F1,SN128,0.23959012575687005
+HMC,All epochs,Wake F1,SN129,0.07935008501794821
+HMC,All epochs,Wake F1,SN130,0.09781576448243112
+HMC,All epochs,Wake F1,SN131,0.0007880220646178104
+HMC,All epochs,Wake F1,SN132,-0.0005543237250553723
+HMC,All epochs,Wake F1,SN133,0.015507236120448686
+HMC,All epochs,Wake F1,SN134,0.022447422905088832
+HMC,All epochs,Wake F1,SN136,0.17928692699490661
+HMC,All epochs,Wake F1,SN137,0.04136046730733001
+HMC,All epochs,Wake F1,SN138,-0.03686274509803922
+HMC,All epochs,Wake F1,SN139,0.0
+HMC,All epochs,Wake F1,SN140,0.07306874484947756
+HMC,All epochs,Wake F1,SN141,0.11735849056603775
+HMC,All epochs,Wake F1,SN142,-0.1759622238061297
+HMC,All epochs,Wake F1,SN143,0.03873792948573995
+HMC,All epochs,Wake F1,SN144,0.10675625233296004
+HMC,All epochs,Wake F1,SN145,-0.014853195164076016
+HMC,All epochs,Wake F1,SN146,0.002831449550367071
+HMC,All epochs,Wake F1,SN147,-0.008069792802617215
+HMC,All epochs,Wake F1,SN148,0.09090909090909088
+HMC,All epochs,Wake F1,SN149,0.029028774693514614
+HMC,All epochs,Wake F1,SN150,0.13875598086124402
+HMC,All epochs,Wake F1,SN151,0.00679895468839975
+HMC,All epochs,Wake F1,SN152,0.12313432835820892
+HMC,All epochs,Wake F1,SN153,0.04878048780487804
+HMC,All epochs,Wake F1,SN154,0.12735042735042734
+HMC,Light cleaning,kappa,SN001,-0.03277652888725513
+HMC,Light cleaning,kappa,SN002,-0.015577527562081417
+HMC,Light cleaning,kappa,SN003,0.0069954343076719105
+HMC,Light cleaning,kappa,SN004,0.025271539759400108
+HMC,Light cleaning,kappa,SN005,0.06607716686431342
+HMC,Light cleaning,kappa,SN006,0.03949832799090336
+HMC,Light cleaning,kappa,SN007,0.04149107498836724
+HMC,Light cleaning,kappa,SN008,0.04658887319551708
+HMC,Light cleaning,kappa,SN009,0.019973658810441552
+HMC,Light cleaning,kappa,SN010,0.024711288796520847
+HMC,Light cleaning,kappa,SN011,0.05247148758401288
+HMC,Light cleaning,kappa,SN012,-0.02081147406642181
+HMC,Light cleaning,kappa,SN013,0.04805918160324163
+HMC,Light cleaning,kappa,SN015,0.002630366282866725
+HMC,Light cleaning,kappa,SN016,0.008430022634774104
+HMC,Light cleaning,kappa,SN017,-0.018800266453226855
+HMC,Light cleaning,kappa,SN018,-0.0011400082064078054
+HMC,Light cleaning,kappa,SN019,-0.029801910203874016
+HMC,Light cleaning,kappa,SN020,-0.07912483854794672
+HMC,Light cleaning,kappa,SN021,-0.0002828645990082812
+HMC,Light cleaning,kappa,SN022,-0.010851842668357148
+HMC,Light cleaning,kappa,SN023,0.030926068272455143
+HMC,Light cleaning,kappa,SN024,-0.004941136117482925
+HMC,Light cleaning,kappa,SN025,0.01672967277945636
+HMC,Light cleaning,kappa,SN026,0.02308815413331755
+HMC,Light cleaning,kappa,SN027,0.021270979544462443
+HMC,Light cleaning,kappa,SN028,0.014579804666987273
+HMC,Light cleaning,kappa,SN029,-0.024002015390999
+HMC,Light cleaning,kappa,SN030,0.008735339267613496
+HMC,Light cleaning,kappa,SN031,0.018321427815038982
+HMC,Light cleaning,kappa,SN032,0.010771108095631976
+HMC,Light cleaning,kappa,SN033,0.05081157374735368
+HMC,Light cleaning,kappa,SN034,-0.0287928613157179
+HMC,Light cleaning,kappa,SN035,0.013374900393633538
+HMC,Light cleaning,kappa,SN036,0.0043541953605651385
+HMC,Light cleaning,kappa,SN037,0.01704544050345347
+HMC,Light cleaning,kappa,SN038,0.2038504592494793
+HMC,Light cleaning,kappa,SN039,-0.03586018415923531
+HMC,Light cleaning,kappa,SN040,-0.011200124669502487
+HMC,Light cleaning,kappa,SN041,0.00482898344739946
+HMC,Light cleaning,kappa,SN042,-0.006611158159291364
+HMC,Light cleaning,kappa,SN043,0.01480544075122614
+HMC,Light cleaning,kappa,SN044,-0.003289708204532227
+HMC,Light cleaning,kappa,SN045,0.00601389184306278
+HMC,Light cleaning,kappa,SN046,0.01304043283362255
+HMC,Light cleaning,kappa,SN047,0.042391942542715055
+HMC,Light cleaning,kappa,SN048,-0.019605930381373038
+HMC,Light cleaning,kappa,SN049,-0.014187070538083324
+HMC,Light cleaning,kappa,SN050,-0.031879865983649336
+HMC,Light cleaning,kappa,SN051,0.029592449159748013
+HMC,Light cleaning,kappa,SN052,-0.003396995512130241
+HMC,Light cleaning,kappa,SN053,0.0619672674031555
+HMC,Light cleaning,kappa,SN054,0.029633668660967727
+HMC,Light cleaning,kappa,SN055,0.053741584802826536
+HMC,Light cleaning,kappa,SN056,-0.10180902365622924
+HMC,Light cleaning,kappa,SN057,0.0217297577572535
+HMC,Light cleaning,kappa,SN058,0.02503385102338629
+HMC,Light cleaning,kappa,SN059,0.05076635758430803
+HMC,Light cleaning,kappa,SN060,0.027630678435998868
+HMC,Light cleaning,kappa,SN061,0.01702872706607539
+HMC,Light cleaning,kappa,SN062,0.003189983369563887
+HMC,Light cleaning,kappa,SN063,-0.04520056796821248
+HMC,Light cleaning,kappa,SN065,0.002447867356807132
+HMC,Light cleaning,kappa,SN066,0.03493333936337506
+HMC,Light cleaning,kappa,SN067,-0.012243903418073354
+HMC,Light cleaning,kappa,SN068,-0.004876760314349804
+HMC,Light cleaning,kappa,SN069,-0.07136119309119904
+HMC,Light cleaning,kappa,SN070,0.0005488307035919071
+HMC,Light cleaning,kappa,SN071,0.0053460468872919
+HMC,Light cleaning,kappa,SN072,0.010160540973325305
+HMC,Light cleaning,kappa,SN073,0.006622712909707507
+HMC,Light cleaning,kappa,SN074,-0.023570013123935696
+HMC,Light cleaning,kappa,SN075,0.012450069608952452
+HMC,Light cleaning,kappa,SN076,0.022361169142145587
+HMC,Light cleaning,kappa,SN077,-0.013838789040226174
+HMC,Light cleaning,kappa,SN078,0.011490449807128877
+HMC,Light cleaning,kappa,SN079,0.06219711686524576
+HMC,Light cleaning,kappa,SN080,-0.009245480974425457
+HMC,Light cleaning,kappa,SN081,-0.004259876859044831
+HMC,Light cleaning,kappa,SN082,0.008939809423084255
+HMC,Light cleaning,kappa,SN083,-0.0032754972362418755
+HMC,Light cleaning,kappa,SN084,0.035952971930127364
+HMC,Light cleaning,kappa,SN085,-0.09418779403004618
+HMC,Light cleaning,kappa,SN086,0.006403650135875627
+HMC,Light cleaning,kappa,SN087,0.035228227610166085
+HMC,Light cleaning,kappa,SN088,-0.020598392919839004
+HMC,Light cleaning,kappa,SN089,0.010022586377903098
+HMC,Light cleaning,kappa,SN090,-0.03512640354846841
+HMC,Light cleaning,kappa,SN091,0.005327087053251578
+HMC,Light cleaning,kappa,SN092,0.021766819260376047
+HMC,Light cleaning,kappa,SN093,0.08793398949805309
+HMC,Light cleaning,kappa,SN094,0.023635909366544805
+HMC,Light cleaning,kappa,SN095,0.0010462544444256316
+HMC,Light cleaning,kappa,SN096,-0.05704305360345119
+HMC,Light cleaning,kappa,SN097,0.0035606436399279184
+HMC,Light cleaning,kappa,SN098,0.0023766328120767843
+HMC,Light cleaning,kappa,SN099,0.0007028599865439578
+HMC,Light cleaning,kappa,SN100,0.025163866504180454
+HMC,Light cleaning,kappa,SN101,0.009554253526462997
+HMC,Light cleaning,kappa,SN102,0.011852406413480177
+HMC,Light cleaning,kappa,SN103,-0.012710596041574096
+HMC,Light cleaning,kappa,SN104,-0.04764243362597831
+HMC,Light cleaning,kappa,SN105,0.0157684641247271
+HMC,Light cleaning,kappa,SN106,0.027228440986666658
+HMC,Light cleaning,kappa,SN107,0.004035615441595697
+HMC,Light cleaning,kappa,SN108,-0.05159400254403135
+HMC,Light cleaning,kappa,SN109,-0.044372658413070476
+HMC,Light cleaning,kappa,SN110,-0.0020007665225015847
+HMC,Light cleaning,kappa,SN111,0.007636885788508629
+HMC,Light cleaning,kappa,SN112,0.04267915529476207
+HMC,Light cleaning,kappa,SN113,0.06301979489506915
+HMC,Light cleaning,kappa,SN114,0.04565667233212489
+HMC,Light cleaning,kappa,SN115,0.010806623069062327
+HMC,Light cleaning,kappa,SN116,0.06353870145558571
+HMC,Light cleaning,kappa,SN117,0.04556256398900038
+HMC,Light cleaning,kappa,SN118,-0.017404958885376853
+HMC,Light cleaning,kappa,SN119,-0.014608845521352443
+HMC,Light cleaning,kappa,SN120,0.005904705185463044
+HMC,Light cleaning,kappa,SN121,-0.02618805006767211
+HMC,Light cleaning,kappa,SN122,-0.04566101164918002
+HMC,Light cleaning,kappa,SN123,-0.027336685051310594
+HMC,Light cleaning,kappa,SN124,0.054541554369355594
+HMC,Light cleaning,kappa,SN125,0.016176015424561818
+HMC,Light cleaning,kappa,SN126,-0.06921849121512003
+HMC,Light cleaning,kappa,SN127,-0.05862091641235123
+HMC,Light cleaning,kappa,SN128,0.02502483439269476
+HMC,Light cleaning,kappa,SN129,0.02183077051247484
+HMC,Light cleaning,kappa,SN130,-0.030866794229167382
+HMC,Light cleaning,kappa,SN131,0.03543817067376942
+HMC,Light cleaning,kappa,SN132,0.012940057595750676
+HMC,Light cleaning,kappa,SN133,-0.01862733962824903
+HMC,Light cleaning,kappa,SN134,-0.002894867182073213
+HMC,Light cleaning,kappa,SN136,0.020015519832882522
+HMC,Light cleaning,kappa,SN137,0.025530970487670945
+HMC,Light cleaning,kappa,SN138,0.0018977413255025777
+HMC,Light cleaning,kappa,SN139,0.06727108208332999
+HMC,Light cleaning,kappa,SN140,0.053843155543136345
+HMC,Light cleaning,kappa,SN141,0.011728634539335592
+HMC,Light cleaning,kappa,SN142,0.00019492459090519887
+HMC,Light cleaning,kappa,SN143,0.0002382654283545893
+HMC,Light cleaning,kappa,SN144,-0.03027393579767912
+HMC,Light cleaning,kappa,SN145,0.02398131794308722
+HMC,Light cleaning,kappa,SN146,-0.004568513425069809
+HMC,Light cleaning,kappa,SN147,0.03212958710664171
+HMC,Light cleaning,kappa,SN148,0.06798836035004041
+HMC,Light cleaning,kappa,SN149,0.04761036382286454
+HMC,Light cleaning,kappa,SN150,0.1186950098619638
+HMC,Light cleaning,kappa,SN151,0.05055866918652818
+HMC,Light cleaning,kappa,SN152,0.03264879213853289
+HMC,Light cleaning,kappa,SN153,0.05231987389949788
+HMC,Light cleaning,kappa,SN154,-0.006467138428049357
+HMC,Light cleaning,Wake F1,SN001,0.08666666666666667
+HMC,Light cleaning,Wake F1,SN002,0.027482269503546153
+HMC,Light cleaning,Wake F1,SN003,-0.015596068936048979
+HMC,Light cleaning,Wake F1,SN004,0.03638059701492535
+HMC,Light cleaning,Wake F1,SN005,0.02844774273345707
+HMC,Light cleaning,Wake F1,SN006,-0.015832983046097815
+HMC,Light cleaning,Wake F1,SN007,-0.019468024900962
+HMC,Light cleaning,Wake F1,SN008,-0.05237711522965349
+HMC,Light cleaning,Wake F1,SN009,0.012519561815336533
+HMC,Light cleaning,Wake F1,SN010,-0.0008977466558937053
+HMC,Light cleaning,Wake F1,SN011,0.031459557910422986
+HMC,Light cleaning,Wake F1,SN012,-0.007575757575757569
+HMC,Light cleaning,Wake F1,SN013,0.03864077669902921
+HMC,Light cleaning,Wake F1,SN015,-0.005358580956904224
+HMC,Light cleaning,Wake F1,SN016,0.08708708708708712
+HMC,Light cleaning,Wake F1,SN017,0.013044393014937983
+HMC,Light cleaning,Wake F1,SN018,0.029239766081871288
+HMC,Light cleaning,Wake F1,SN019,0.006488240064882356
+HMC,Light cleaning,Wake F1,SN020,0.0
+HMC,Light cleaning,Wake F1,SN021,0.007099265163781232
+HMC,Light cleaning,Wake F1,SN022,0.026709401709401726
+HMC,Light cleaning,Wake F1,SN023,0.006035996488147455
+HMC,Light cleaning,Wake F1,SN024,0.010744964233336263
+HMC,Light cleaning,Wake F1,SN025,0.0
+HMC,Light cleaning,Wake F1,SN026,0.07482058329515962
+HMC,Light cleaning,Wake F1,SN027,0.031886572666412594
+HMC,Light cleaning,Wake F1,SN028,0.039638201649374816
+HMC,Light cleaning,Wake F1,SN029,-0.016042780748663055
+HMC,Light cleaning,Wake F1,SN030,0.02851973082318504
+HMC,Light cleaning,Wake F1,SN031,0.09090909090909088
+HMC,Light cleaning,Wake F1,SN032,0.0
+HMC,Light cleaning,Wake F1,SN033,0.0
+HMC,Light cleaning,Wake F1,SN034,0.030476190476190435
+HMC,Light cleaning,Wake F1,SN035,0.08038808038808032
+HMC,Light cleaning,Wake F1,SN036,0.002774190462524473
+HMC,Light cleaning,Wake F1,SN037,0.07407407407407407
+HMC,Light cleaning,Wake F1,SN038,-0.06290322580645163
+HMC,Light cleaning,Wake F1,SN039,0.020467836257309968
+HMC,Light cleaning,Wake F1,SN040,-0.049818370524130795
+HMC,Light cleaning,Wake F1,SN041,-0.006272401433691788
+HMC,Light cleaning,Wake F1,SN042,0.014748870581982376
+HMC,Light cleaning,Wake F1,SN043,0.02550724637681162
+HMC,Light cleaning,Wake F1,SN044,-0.04502164502164496
+HMC,Light cleaning,Wake F1,SN045,0.024957555178268254
+HMC,Light cleaning,Wake F1,SN046,0.056122448979591844
+HMC,Light cleaning,Wake F1,SN047,0.016380236305048368
+HMC,Light cleaning,Wake F1,SN048,-0.021393384940182947
+HMC,Light cleaning,Wake F1,SN049,0.016738816738816734
+HMC,Light cleaning,Wake F1,SN050,0.0
+HMC,Light cleaning,Wake F1,SN051,-0.02766798418972327
+HMC,Light cleaning,Wake F1,SN052,-0.019286229271809563
+HMC,Light cleaning,Wake F1,SN053,-0.0038955979742890667
+HMC,Light cleaning,Wake F1,SN054,0.02441150828247607
+HMC,Light cleaning,Wake F1,SN055,0.0607426099495314
+HMC,Light cleaning,Wake F1,SN056,-0.030675423341352204
+HMC,Light cleaning,Wake F1,SN057,0.02060375238035783
+HMC,Light cleaning,Wake F1,SN058,0.06633728590250332
+HMC,Light cleaning,Wake F1,SN059,0.014988439767200878
+HMC,Light cleaning,Wake F1,SN060,0.20238095238095244
+HMC,Light cleaning,Wake F1,SN061,0.06002522068095839
+HMC,Light cleaning,Wake F1,SN062,0.0
+HMC,Light cleaning,Wake F1,SN063,-0.004573170731707266
+HMC,Light cleaning,Wake F1,SN065,-0.030423280423280463
+HMC,Light cleaning,Wake F1,SN066,0.10952380952380952
+HMC,Light cleaning,Wake F1,SN067,0.016920845602777623
+HMC,Light cleaning,Wake F1,SN068,-0.013392857142857095
+HMC,Light cleaning,Wake F1,SN069,0.012928248222365935
+HMC,Light cleaning,Wake F1,SN070,0.0
+HMC,Light cleaning,Wake F1,SN071,-0.001195984011582163
+HMC,Light cleaning,Wake F1,SN072,0.022613693153423292
+HMC,Light cleaning,Wake F1,SN073,0.022073876279483762
+HMC,Light cleaning,Wake F1,SN074,0.0368421052631579
+HMC,Light cleaning,Wake F1,SN075,0.10967250571210974
+HMC,Light cleaning,Wake F1,SN076,-0.18445322793148883
+HMC,Light cleaning,Wake F1,SN077,-0.00329808904840434
+HMC,Light cleaning,Wake F1,SN078,0.06060606060606061
+HMC,Light cleaning,Wake F1,SN079,0.09526504433125826
+HMC,Light cleaning,Wake F1,SN080,0.0027877228313567537
+HMC,Light cleaning,Wake F1,SN081,-0.012412668014327721
+HMC,Light cleaning,Wake F1,SN082,0.0
+HMC,Light cleaning,Wake F1,SN083,0.014330990767534857
+HMC,Light cleaning,Wake F1,SN084,0.04878048780487798
+HMC,Light cleaning,Wake F1,SN085,-0.033250620347394566
+HMC,Light cleaning,Wake F1,SN086,0.0
+HMC,Light cleaning,Wake F1,SN087,0.0
+HMC,Light cleaning,Wake F1,SN088,0.00382592061214726
+HMC,Light cleaning,Wake F1,SN089,0.022739018087855334
+HMC,Light cleaning,Wake F1,SN090,0.051465119738212106
+HMC,Light cleaning,Wake F1,SN091,0.05031446540880502
+HMC,Light cleaning,Wake F1,SN092,0.0
+HMC,Light cleaning,Wake F1,SN093,0.10099923824886858
+HMC,Light cleaning,Wake F1,SN094,-0.001940719830628046
+HMC,Light cleaning,Wake F1,SN095,0.008189256850983706
+HMC,Light cleaning,Wake F1,SN096,-0.053152539878203675
+HMC,Light cleaning,Wake F1,SN097,-0.01568627450980392
+HMC,Light cleaning,Wake F1,SN098,0.09090909090909088
+HMC,Light cleaning,Wake F1,SN099,-0.07142857142857145
+HMC,Light cleaning,Wake F1,SN100,0.016801680168016864
+HMC,Light cleaning,Wake F1,SN101,-0.019704433497536922
+HMC,Light cleaning,Wake F1,SN102,0.00798122065727691
+HMC,Light cleaning,Wake F1,SN103,0.07608695652173914
+HMC,Light cleaning,Wake F1,SN104,-0.023687802169839678
+HMC,Light cleaning,Wake F1,SN105,0.022167487684729092
+HMC,Light cleaning,Wake F1,SN106,-0.04089735953940832
+HMC,Light cleaning,Wake F1,SN107,0.0250312891113893
+HMC,Light cleaning,Wake F1,SN108,-0.011612903225806437
+HMC,Light cleaning,Wake F1,SN109,-0.10653444239298027
+HMC,Light cleaning,Wake F1,SN110,0.0015368065160595856
+HMC,Light cleaning,Wake F1,SN111,0.014818514818514816
+HMC,Light cleaning,Wake F1,SN112,0.033418056625817205
+HMC,Light cleaning,Wake F1,SN113,0.07384615384615385
+HMC,Light cleaning,Wake F1,SN114,0.15200000000000002
+HMC,Light cleaning,Wake F1,SN115,-0.008695652173913049
+HMC,Light cleaning,Wake F1,SN116,-0.003968253968254065
+HMC,Light cleaning,Wake F1,SN117,0.10669975186104219
+HMC,Light cleaning,Wake F1,SN118,-0.022792022792022748
+HMC,Light cleaning,Wake F1,SN119,0.015128335883052846
+HMC,Light cleaning,Wake F1,SN120,-0.028491062517012944
+HMC,Light cleaning,Wake F1,SN121,0.0
+HMC,Light cleaning,Wake F1,SN122,0.020935960591133007
+HMC,Light cleaning,Wake F1,SN123,0.0
+HMC,Light cleaning,Wake F1,SN124,-0.024342624517093903
+HMC,Light cleaning,Wake F1,SN125,0.0
+HMC,Light cleaning,Wake F1,SN126,0.03961235614778924
+HMC,Light cleaning,Wake F1,SN127,0.0
+HMC,Light cleaning,Wake F1,SN128,0.0
+HMC,Light cleaning,Wake F1,SN129,0.021285653469561516
+HMC,Light cleaning,Wake F1,SN130,0.0
+HMC,Light cleaning,Wake F1,SN131,0.04359490274983224
+HMC,Light cleaning,Wake F1,SN132,-0.014605647517039966
+HMC,Light cleaning,Wake F1,SN133,-0.04761904761904767
+HMC,Light cleaning,Wake F1,SN134,-0.0065593321407274585
+HMC,Light cleaning,Wake F1,SN136,0.00735294117647059
+HMC,Light cleaning,Wake F1,SN137,0.0012079118224369578
+HMC,Light cleaning,Wake F1,SN138,0.02991452991452992
+HMC,Light cleaning,Wake F1,SN139,-0.010435626744327076
+HMC,Light cleaning,Wake F1,SN140,0.230575256107171
+HMC,Light cleaning,Wake F1,SN141,0.1222921034241789
+HMC,Light cleaning,Wake F1,SN142,-0.03145299145299152
+HMC,Light cleaning,Wake F1,SN143,-0.019774011299435013
+HMC,Light cleaning,Wake F1,SN144,0.0
+HMC,Light cleaning,Wake F1,SN145,0.0034592183881757554
+HMC,Light cleaning,Wake F1,SN146,0.00046981442330285006
+HMC,Light cleaning,Wake F1,SN147,-0.015686274509803977
+HMC,Light cleaning,Wake F1,SN148,-0.022058823529411742
+HMC,Light cleaning,Wake F1,SN149,0.015726179463459666
+HMC,Light cleaning,Wake F1,SN150,0.5
+HMC,Light cleaning,Wake F1,SN151,-0.005063700272039284
+HMC,Light cleaning,Wake F1,SN152,0.0935672514619883
+HMC,Light cleaning,Wake F1,SN153,0.06516290726817042
+HMC,Light cleaning,Wake F1,SN154,0.04783544606553458
+HMC,Strict cleaning,kappa,SN001,-0.03806654782162566
+HMC,Strict cleaning,kappa,SN002,-0.015500390292963684
+HMC,Strict cleaning,kappa,SN003,0.005059558085840354
+HMC,Strict cleaning,kappa,SN004,0.037976848410984365
+HMC,Strict cleaning,kappa,SN005,0.07045756238269352
+HMC,Strict cleaning,kappa,SN006,0.04269127226623459
+HMC,Strict cleaning,kappa,SN007,0.040608012162331675
+HMC,Strict cleaning,kappa,SN008,0.039304061675570434
+HMC,Strict cleaning,kappa,SN009,0.025472456545089117
+HMC,Strict cleaning,kappa,SN010,0.04781225230093589
+HMC,Strict cleaning,kappa,SN011,0.05381385607361455
+HMC,Strict cleaning,kappa,SN012,-0.005086829168996165
+HMC,Strict cleaning,kappa,SN013,0.05602153294046697
+HMC,Strict cleaning,kappa,SN015,0.029852866468982886
+HMC,Strict cleaning,kappa,SN016,-0.004943510393630168
+HMC,Strict cleaning,kappa,SN017,-0.012759168871441906
+HMC,Strict cleaning,kappa,SN018,0.007786172958510695
+HMC,Strict cleaning,kappa,SN019,-0.02348700917511415
+HMC,Strict cleaning,kappa,SN020,-0.08498504224154302
+HMC,Strict cleaning,kappa,SN021,-0.01014786337710416
+HMC,Strict cleaning,kappa,SN022,-0.010849574565922948
+HMC,Strict cleaning,kappa,SN023,0.015703325179969085
+HMC,Strict cleaning,kappa,SN024,-0.0070856711548508144
+HMC,Strict cleaning,kappa,SN025,0.029337295350988946
+HMC,Strict cleaning,kappa,SN026,0.0087426250102558
+HMC,Strict cleaning,kappa,SN027,0.00632789242269971
+HMC,Strict cleaning,kappa,SN028,-0.005299382386001694
+HMC,Strict cleaning,kappa,SN029,-0.038345179244593464
+HMC,Strict cleaning,kappa,SN030,0.011377610665892268
+HMC,Strict cleaning,kappa,SN031,0.029392337286532788
+HMC,Strict cleaning,kappa,SN032,0.05691584812546602
+HMC,Strict cleaning,kappa,SN033,0.15111111111111108
+HMC,Strict cleaning,kappa,SN034,0.014069379639968571
+HMC,Strict cleaning,kappa,SN035,0.003977761279602032
+HMC,Strict cleaning,kappa,SN036,0.0038157528301329124
+HMC,Strict cleaning,kappa,SN037,0.010887813790986245
+HMC,Strict cleaning,kappa,SN038,0.1561863059131232
+HMC,Strict cleaning,kappa,SN039,-0.02243663630093229
+HMC,Strict cleaning,kappa,SN040,0.015264567067043822
+HMC,Strict cleaning,kappa,SN041,-0.004888880335810031
+HMC,Strict cleaning,kappa,SN042,-0.03283246487389713
+HMC,Strict cleaning,kappa,SN043,0.028271572054583638
+HMC,Strict cleaning,kappa,SN044,-0.018483225228071
+HMC,Strict cleaning,kappa,SN045,0.004331064632353887
+HMC,Strict cleaning,kappa,SN046,0.018997608231854146
+HMC,Strict cleaning,kappa,SN047,0.0303437757977687
+HMC,Strict cleaning,kappa,SN048,-0.03412019990416659
+HMC,Strict cleaning,kappa,SN049,-0.02503064806938493
+HMC,Strict cleaning,kappa,SN050,-0.023874717821286584
+HMC,Strict cleaning,kappa,SN051,0.00793428723768419
+HMC,Strict cleaning,kappa,SN052,0.007850665471597518
+HMC,Strict cleaning,kappa,SN053,0.06335415789268994
+HMC,Strict cleaning,kappa,SN054,0.006204633270971316
+HMC,Strict cleaning,kappa,SN055,0.05795006104210432
+HMC,Strict cleaning,kappa,SN056,-0.08334323331693838
+HMC,Strict cleaning,kappa,SN057,0.028830377764424653
+HMC,Strict cleaning,kappa,SN058,0.04239684880263006
+HMC,Strict cleaning,kappa,SN059,0.051027422135086375
+HMC,Strict cleaning,kappa,SN060,0.09362038871724543
+HMC,Strict cleaning,kappa,SN061,0.008221235722031928
+HMC,Strict cleaning,kappa,SN062,0.0035071763441513193
+HMC,Strict cleaning,kappa,SN063,-0.0500850520203594
+HMC,Strict cleaning,kappa,SN065,0.014483129896679547
+HMC,Strict cleaning,kappa,SN066,0.024855459928209367
+HMC,Strict cleaning,kappa,SN067,-0.01987982166773361
+HMC,Strict cleaning,kappa,SN068,-0.007125299367550797
+HMC,Strict cleaning,kappa,SN069,-0.04989605096255101
+HMC,Strict cleaning,kappa,SN070,0.001840664548278248
+HMC,Strict cleaning,kappa,SN071,0.013998550135753796
+HMC,Strict cleaning,kappa,SN072,0.03063808908054788
+HMC,Strict cleaning,kappa,SN073,0.022702363273697013
+HMC,Strict cleaning,kappa,SN074,-0.014443380994483501
+HMC,Strict cleaning,kappa,SN075,0.016493184087006285
+HMC,Strict cleaning,kappa,SN076,0.01793653703393172
+HMC,Strict cleaning,kappa,SN077,0.004081309052251458
+HMC,Strict cleaning,kappa,SN078,0.0053588289370107844
+HMC,Strict cleaning,kappa,SN079,0.06673774518761222
+HMC,Strict cleaning,kappa,SN080,-0.0019573422264331786
+HMC,Strict cleaning,kappa,SN081,0.01746736109978342
+HMC,Strict cleaning,kappa,SN082,0.010994039834152591
+HMC,Strict cleaning,kappa,SN083,-0.018225540283316133
+HMC,Strict cleaning,kappa,SN084,0.039810730421294016
+HMC,Strict cleaning,kappa,SN085,-0.06552234457792372
+HMC,Strict cleaning,kappa,SN086,0.019894548170900306
+HMC,Strict cleaning,kappa,SN087,0.04613992385063714
+HMC,Strict cleaning,kappa,SN088,0.0015887845472762896
+HMC,Strict cleaning,kappa,SN089,-0.007061059816790838
+HMC,Strict cleaning,kappa,SN090,-0.06124353521322057
+HMC,Strict cleaning,kappa,SN091,0.015949448978053504
+HMC,Strict cleaning,kappa,SN092,0.04410981246287082
+HMC,Strict cleaning,kappa,SN093,0.15137008170633004
+HMC,Strict cleaning,kappa,SN094,0.015329649438458604
+HMC,Strict cleaning,kappa,SN095,-0.013219808718145876
+HMC,Strict cleaning,kappa,SN096,-0.046848146817350944
+HMC,Strict cleaning,kappa,SN097,-0.0012629177530749658
+HMC,Strict cleaning,kappa,SN098,-0.019010295096881458
+HMC,Strict cleaning,kappa,SN099,0.005077944759690145
+HMC,Strict cleaning,kappa,SN100,-0.0023025569898991183
+HMC,Strict cleaning,kappa,SN101,0.011167874398613553
+HMC,Strict cleaning,kappa,SN102,0.0020289649083167216
+HMC,Strict cleaning,kappa,SN103,-0.01309985210332465
+HMC,Strict cleaning,kappa,SN104,-0.055201769686742286
+HMC,Strict cleaning,kappa,SN105,0.00560574521166457
+HMC,Strict cleaning,kappa,SN106,0.017624294889102665
+HMC,Strict cleaning,kappa,SN107,-0.0019245736461146468
+HMC,Strict cleaning,kappa,SN108,-0.052443946148004184
+HMC,Strict cleaning,kappa,SN109,-0.0558820527652083
+HMC,Strict cleaning,kappa,SN110,-0.0039673037342011774
+HMC,Strict cleaning,kappa,SN111,-0.000700219323355955
+HMC,Strict cleaning,kappa,SN112,0.028801804781658613
+HMC,Strict cleaning,kappa,SN113,0.0711435698824846
+HMC,Strict cleaning,kappa,SN114,0.05892447339947138
+HMC,Strict cleaning,kappa,SN115,-0.039134930770593934
+HMC,Strict cleaning,kappa,SN116,0.07653036658953027
+HMC,Strict cleaning,kappa,SN117,0.02320746903088866
+HMC,Strict cleaning,kappa,SN118,-0.002716717205782815
+HMC,Strict cleaning,kappa,SN119,0.004998734795389259
+HMC,Strict cleaning,kappa,SN120,-0.00028195432742528226
+HMC,Strict cleaning,kappa,SN121,-0.03897447849078428
+HMC,Strict cleaning,kappa,SN122,-0.02187345487196235
+HMC,Strict cleaning,kappa,SN123,-0.058380202435757145
+HMC,Strict cleaning,kappa,SN124,0.02429314648394998
+HMC,Strict cleaning,kappa,SN125,0.024000712502912802
+HMC,Strict cleaning,kappa,SN126,-0.06331511257627243
+HMC,Strict cleaning,kappa,SN127,-0.08942863607831075
+HMC,Strict cleaning,kappa,SN128,0.02930374664181956
+HMC,Strict cleaning,kappa,SN129,0.036761571761776524
+HMC,Strict cleaning,kappa,SN130,-0.03693681280110961
+HMC,Strict cleaning,kappa,SN131,0.04062874626555313
+HMC,Strict cleaning,kappa,SN132,0.008632722566238704
+HMC,Strict cleaning,kappa,SN133,-0.015448078105591567
+HMC,Strict cleaning,kappa,SN134,0.011914098876751322
+HMC,Strict cleaning,kappa,SN136,0.006080186590677661
+HMC,Strict cleaning,kappa,SN137,0.0299220524394479
+HMC,Strict cleaning,kappa,SN138,-0.03160084349536818
+HMC,Strict cleaning,kappa,SN139,0.06998095609847854
+HMC,Strict cleaning,kappa,SN140,0.03629155149275043
+HMC,Strict cleaning,kappa,SN141,0.009948146473044095
+HMC,Strict cleaning,kappa,SN142,0.0038177567766581877
+HMC,Strict cleaning,kappa,SN143,0.010531149822942787
+HMC,Strict cleaning,kappa,SN144,-0.008662232684549576
+HMC,Strict cleaning,kappa,SN145,0.030650913105466526
+HMC,Strict cleaning,kappa,SN146,0.009920951365179675
+HMC,Strict cleaning,kappa,SN147,0.033810790477241004
+HMC,Strict cleaning,kappa,SN148,0.02928010138762316
+HMC,Strict cleaning,kappa,SN149,0.034880521202075854
+HMC,Strict cleaning,kappa,SN150,0.11999625893882737
+HMC,Strict cleaning,kappa,SN151,0.0716028920180325
+HMC,Strict cleaning,kappa,SN152,0.036091047396276554
+HMC,Strict cleaning,kappa,SN153,0.05253736566861167
+HMC,Strict cleaning,kappa,SN154,-0.05297909717675642
+HMC,Strict cleaning,Wake F1,SN001,0.05139263252470794
+HMC,Strict cleaning,Wake F1,SN002,0.0625
+HMC,Strict cleaning,Wake F1,SN003,-0.044679515046128576
+HMC,Strict cleaning,Wake F1,SN004,0.05208333333333337
+HMC,Strict cleaning,Wake F1,SN005,0.037735849056603876
+HMC,Strict cleaning,Wake F1,SN006,-0.009195402298850519
+HMC,Strict cleaning,Wake F1,SN007,-0.021670190274841516
+HMC,Strict cleaning,Wake F1,SN008,-0.05044136191677173
+HMC,Strict cleaning,Wake F1,SN009,0.013169446883230962
+HMC,Strict cleaning,Wake F1,SN010,-0.00767876012680524
+HMC,Strict cleaning,Wake F1,SN011,0.04710093056549758
+HMC,Strict cleaning,Wake F1,SN012,0.006617236705732221
+HMC,Strict cleaning,Wake F1,SN013,0.05128205128205121
+HMC,Strict cleaning,Wake F1,SN015,-0.0005518154729058367
+HMC,Strict cleaning,Wake F1,SN016,0.007722007722007818
+HMC,Strict cleaning,Wake F1,SN017,-0.017884322678843212
+HMC,Strict cleaning,Wake F1,SN018,0.035263003232442025
+HMC,Strict cleaning,Wake F1,SN019,0.008041562360687204
+HMC,Strict cleaning,Wake F1,SN020,0.04668748972546441
+HMC,Strict cleaning,Wake F1,SN021,0.007687190479710226
+HMC,Strict cleaning,Wake F1,SN022,0.08364153627311527
+HMC,Strict cleaning,Wake F1,SN023,-0.04213743791277769
+HMC,Strict cleaning,Wake F1,SN024,-0.012042569081403998
+HMC,Strict cleaning,Wake F1,SN025,0.0
+HMC,Strict cleaning,Wake F1,SN026,0.05805383022774335
+HMC,Strict cleaning,Wake F1,SN027,0.024237026481415458
+HMC,Strict cleaning,Wake F1,SN028,0.0444444444444444
+HMC,Strict cleaning,Wake F1,SN029,0.0
+HMC,Strict cleaning,Wake F1,SN030,0.03480770049831772
+HMC,Strict cleaning,Wake F1,SN031,0.12631578947368416
+HMC,Strict cleaning,Wake F1,SN032,0.0
+HMC,Strict cleaning,Wake F1,SN033,0.0
+HMC,Strict cleaning,Wake F1,SN034,0.05294117647058816
+HMC,Strict cleaning,Wake F1,SN035,0.05334815226451789
+HMC,Strict cleaning,Wake F1,SN036,-0.006901311249137343
+HMC,Strict cleaning,Wake F1,SN037,-0.036363636363636376
+HMC,Strict cleaning,Wake F1,SN038,0.0182103610675039
+HMC,Strict cleaning,Wake F1,SN039,0.09696969696969698
+HMC,Strict cleaning,Wake F1,SN040,-0.023209283713485407
+HMC,Strict cleaning,Wake F1,SN041,-0.0012605042016806678
+HMC,Strict cleaning,Wake F1,SN042,0.013269493844049296
+HMC,Strict cleaning,Wake F1,SN043,-0.016343825665859568
+HMC,Strict cleaning,Wake F1,SN044,-0.027586206896551668
+HMC,Strict cleaning,Wake F1,SN045,0.021438953488372103
+HMC,Strict cleaning,Wake F1,SN046,0.12857142857142856
+HMC,Strict cleaning,Wake F1,SN047,0.015962984384036982
+HMC,Strict cleaning,Wake F1,SN048,-0.025231146262671256
+HMC,Strict cleaning,Wake F1,SN049,0.011337868480725623
+HMC,Strict cleaning,Wake F1,SN050,0.0
+HMC,Strict cleaning,Wake F1,SN051,-0.05797101449275355
+HMC,Strict cleaning,Wake F1,SN052,-0.023309663476381526
+HMC,Strict cleaning,Wake F1,SN053,-0.014175257731958713
+HMC,Strict cleaning,Wake F1,SN054,-0.022058823529411742
+HMC,Strict cleaning,Wake F1,SN055,0.0884232047022745
+HMC,Strict cleaning,Wake F1,SN056,-0.017180205415499583
+HMC,Strict cleaning,Wake F1,SN057,0.0071424223363025785
+HMC,Strict cleaning,Wake F1,SN058,0.045853132807524566
+HMC,Strict cleaning,Wake F1,SN059,0.01412429378531066
+HMC,Strict cleaning,Wake F1,SN060,0.36363636363636365
+HMC,Strict cleaning,Wake F1,SN061,0.0006779661016950156
+HMC,Strict cleaning,Wake F1,SN063,-0.04446716074623058
+HMC,Strict cleaning,Wake F1,SN065,-0.03230769230769226
+HMC,Strict cleaning,Wake F1,SN066,0.0
+HMC,Strict cleaning,Wake F1,SN067,0.010542168674698815
+HMC,Strict cleaning,Wake F1,SN068,0.0
+HMC,Strict cleaning,Wake F1,SN069,0.024216524216524205
+HMC,Strict cleaning,Wake F1,SN070,0.0
+HMC,Strict cleaning,Wake F1,SN071,-0.001040316256141871
+HMC,Strict cleaning,Wake F1,SN072,0.00632411067193675
+HMC,Strict cleaning,Wake F1,SN073,0.05947788065843618
+HMC,Strict cleaning,Wake F1,SN074,-0.02766798418972327
+HMC,Strict cleaning,Wake F1,SN075,0.04895104895104896
+HMC,Strict cleaning,Wake F1,SN076,-0.16450216450216448
+HMC,Strict cleaning,Wake F1,SN077,0.0002614834829600676
+HMC,Strict cleaning,Wake F1,SN078,0.0
+HMC,Strict cleaning,Wake F1,SN079,0.06867335562987742
+HMC,Strict cleaning,Wake F1,SN080,0.00378930763691232
+HMC,Strict cleaning,Wake F1,SN081,-0.0017550017550017616
+HMC,Strict cleaning,Wake F1,SN082,0.1029411764705882
+HMC,Strict cleaning,Wake F1,SN083,-0.02777777777777779
+HMC,Strict cleaning,Wake F1,SN084,0.0763636363636363
+HMC,Strict cleaning,Wake F1,SN085,0.019652305366591127
+HMC,Strict cleaning,Wake F1,SN086,-0.012303485987696483
+HMC,Strict cleaning,Wake F1,SN087,0.0
+HMC,Strict cleaning,Wake F1,SN088,-0.015763546798029493
+HMC,Strict cleaning,Wake F1,SN089,0.0
+HMC,Strict cleaning,Wake F1,SN090,0.03409090909090906
+HMC,Strict cleaning,Wake F1,SN091,0.053333333333333344
+HMC,Strict cleaning,Wake F1,SN092,0.037735849056603765
+HMC,Strict cleaning,Wake F1,SN093,0.02279202279202286
+HMC,Strict cleaning,Wake F1,SN094,-0.014423076923076927
+HMC,Strict cleaning,Wake F1,SN095,0.00715763044047657
+HMC,Strict cleaning,Wake F1,SN096,-0.06780230692842415
+HMC,Strict cleaning,Wake F1,SN097,-0.012820512820512803
+HMC,Strict cleaning,Wake F1,SN098,-0.0444444444444444
+HMC,Strict cleaning,Wake F1,SN099,0.0
+HMC,Strict cleaning,Wake F1,SN100,0.02406417112299475
+HMC,Strict cleaning,Wake F1,SN101,0.0
+HMC,Strict cleaning,Wake F1,SN102,0.009489489489489467
+HMC,Strict cleaning,Wake F1,SN103,0.0
+HMC,Strict cleaning,Wake F1,SN104,-0.07797393862967628
+HMC,Strict cleaning,Wake F1,SN105,0.0
+HMC,Strict cleaning,Wake F1,SN106,-0.06923076923076932
+HMC,Strict cleaning,Wake F1,SN107,0.06145833333333328
+HMC,Strict cleaning,Wake F1,SN108,0.01125541125541124
+HMC,Strict cleaning,Wake F1,SN109,-0.12636727140543935
+HMC,Strict cleaning,Wake F1,SN110,0.00363666418712294
+HMC,Strict cleaning,Wake F1,SN111,0.04487179487179482
+HMC,Strict cleaning,Wake F1,SN112,0.023752287323741572
+HMC,Strict cleaning,Wake F1,SN113,0.0
+HMC,Strict cleaning,Wake F1,SN114,0.14918304522851056
+HMC,Strict cleaning,Wake F1,SN115,-0.125
+HMC,Strict cleaning,Wake F1,SN116,-0.0034684154922558497
+HMC,Strict cleaning,Wake F1,SN117,0.0
+HMC,Strict cleaning,Wake F1,SN118,-0.022187981510015387
+HMC,Strict cleaning,Wake F1,SN119,0.04761904761904767
+HMC,Strict cleaning,Wake F1,SN120,-0.08976034858387805
+HMC,Strict cleaning,Wake F1,SN121,-0.018181818181818188
+HMC,Strict cleaning,Wake F1,SN122,-0.02941176470588236
+HMC,Strict cleaning,Wake F1,SN123,0.0
+HMC,Strict cleaning,Wake F1,SN124,-0.09634551495016608
+HMC,Strict cleaning,Wake F1,SN125,0.0
+HMC,Strict cleaning,Wake F1,SN126,0.02867383512544802
+HMC,Strict cleaning,Wake F1,SN127,0.0
+HMC,Strict cleaning,Wake F1,SN128,0.0
+HMC,Strict cleaning,Wake F1,SN129,0.024730215827338142
+HMC,Strict cleaning,Wake F1,SN130,0.0
+HMC,Strict cleaning,Wake F1,SN131,0.0
+HMC,Strict cleaning,Wake F1,SN132,-0.02777777777777779
+HMC,Strict cleaning,Wake F1,SN133,0.0
+HMC,Strict cleaning,Wake F1,SN134,0.0
+HMC,Strict cleaning,Wake F1,SN136,-0.13333333333333333
+HMC,Strict cleaning,Wake F1,SN137,0.027107267329288698
+HMC,Strict cleaning,Wake F1,SN138,0.030188679245283012
+HMC,Strict cleaning,Wake F1,SN139,-0.0003810539953510439
+HMC,Strict cleaning,Wake F1,SN140,0.20704340704340707
+HMC,Strict cleaning,Wake F1,SN141,0.0641025641025641
+HMC,Strict cleaning,Wake F1,SN142,-0.020993827994774006
+HMC,Strict cleaning,Wake F1,SN143,-0.0048406615570795175
+HMC,Strict cleaning,Wake F1,SN145,0.0036414565826330403
+HMC,Strict cleaning,Wake F1,SN146,0.0032947537382782555
+HMC,Strict cleaning,Wake F1,SN147,0.0
+HMC,Strict cleaning,Wake F1,SN148,-0.07142857142857145
+HMC,Strict cleaning,Wake F1,SN149,0.01978021978021982
+HMC,Strict cleaning,Wake F1,SN150,0.5
+HMC,Strict cleaning,Wake F1,SN151,0.014501331754957048
+HMC,Strict cleaning,Wake F1,SN152,0.0
+HMC,Strict cleaning,Wake F1,SN153,0.09790209790209792
+HMC,Strict cleaning,Wake F1,SN154,-0.03573200992555825
+HMC,Random removal,kappa,SN001,-0.04427472523795928
+HMC,Random removal,kappa,SN002,-0.0048045528442467456
+HMC,Random removal,kappa,SN003,0.006768386820471317
+HMC,Random removal,kappa,SN004,0.033091293620147066
+HMC,Random removal,kappa,SN005,0.06239568857921651
+HMC,Random removal,kappa,SN006,0.0648532941157709
+HMC,Random removal,kappa,SN007,0.05539091897239934
+HMC,Random removal,kappa,SN008,0.033312487287726844
+HMC,Random removal,kappa,SN009,-0.0019287399679004391
+HMC,Random removal,kappa,SN010,0.06338493841042703
+HMC,Random removal,kappa,SN011,-0.046531530841690594
+HMC,Random removal,kappa,SN012,-0.01512288709850107
+HMC,Random removal,kappa,SN013,-0.012504906100556545
+HMC,Random removal,kappa,SN015,0.019238167917120852
+HMC,Random removal,kappa,SN016,0.012952150983626454
+HMC,Random removal,kappa,SN017,-0.021540439196784944
+HMC,Random removal,kappa,SN018,0.010247054018490576
+HMC,Random removal,kappa,SN019,-0.03359373254149589
+HMC,Random removal,kappa,SN020,-0.05809128576219447
+HMC,Random removal,kappa,SN021,-0.0024725568969931055
+HMC,Random removal,kappa,SN022,-0.023596725144627517
+HMC,Random removal,kappa,SN023,0.02080000228477974
+HMC,Random removal,kappa,SN024,0.0074810448581363875
+HMC,Random removal,kappa,SN025,0.03046595407444397
+HMC,Random removal,kappa,SN026,0.011856719707836083
+HMC,Random removal,kappa,SN027,0.1168165386693637
+HMC,Random removal,kappa,SN028,-0.0593603661799873
+HMC,Random removal,kappa,SN029,-0.013873982443434407
+HMC,Random removal,kappa,SN030,0.040760627980353514
+HMC,Random removal,kappa,SN031,0.02896544446779259
+HMC,Random removal,kappa,SN032,0.027319212545554694
+HMC,Random removal,kappa,SN033,0.0616632592494889
+HMC,Random removal,kappa,SN034,0.026264636177713685
+HMC,Random removal,kappa,SN035,-0.0118941931123977
+HMC,Random removal,kappa,SN036,-0.0026202392908506456
+HMC,Random removal,kappa,SN037,0.006729330401280098
+HMC,Random removal,kappa,SN038,0.0758815597719209
+HMC,Random removal,kappa,SN039,0.04303681897226652
+HMC,Random removal,kappa,SN040,0.015838363227096752
+HMC,Random removal,kappa,SN041,0.019163068664075356
+HMC,Random removal,kappa,SN042,-0.0045734135762087735
+HMC,Random removal,kappa,SN043,0.022656875320854697
+HMC,Random removal,kappa,SN044,-0.0030236359439932414
+HMC,Random removal,kappa,SN045,0.01988034020720375
+HMC,Random removal,kappa,SN046,-0.0008605009675372033
+HMC,Random removal,kappa,SN047,0.04639242124217635
+HMC,Random removal,kappa,SN048,-0.015243790821842795
+HMC,Random removal,kappa,SN049,-0.09338570192133866
+HMC,Random removal,kappa,SN050,0.0010887891791119264
+HMC,Random removal,kappa,SN051,-0.00010613714089635629
+HMC,Random removal,kappa,SN052,0.04250202844960438
+HMC,Random removal,kappa,SN053,0.06291359359012605
+HMC,Random removal,kappa,SN054,0.026788244540165262
+HMC,Random removal,kappa,SN055,0.06776417254444733
+HMC,Random removal,kappa,SN056,-0.07970757494756686
+HMC,Random removal,kappa,SN057,0.03015628151782923
+HMC,Random removal,kappa,SN058,-0.014576982961248541
+HMC,Random removal,kappa,SN059,0.05465523906415881
+HMC,Random removal,kappa,SN060,0.07039074938080558
+HMC,Random removal,kappa,SN061,0.012543183963109605
+HMC,Random removal,kappa,SN062,0.019858984825442016
+HMC,Random removal,kappa,SN063,-0.023939958034789433
+HMC,Random removal,kappa,SN065,0.032309853145267686
+HMC,Random removal,kappa,SN066,0.0364178127864111
+HMC,Random removal,kappa,SN067,0.008290235957196801
+HMC,Random removal,kappa,SN068,0.0013835161436621668
+HMC,Random removal,kappa,SN069,-0.07934638167729757
+HMC,Random removal,kappa,SN070,0.05539631901547304
+HMC,Random removal,kappa,SN071,0.0605552656181757
+HMC,Random removal,kappa,SN072,0.00836318422521276
+HMC,Random removal,kappa,SN073,0.004818713413369369
+HMC,Random removal,kappa,SN074,-0.004036044064823052
+HMC,Random removal,kappa,SN075,0.024918312826541666
+HMC,Random removal,kappa,SN076,0.016440362608517778
+HMC,Random removal,kappa,SN077,-0.033727937425383936
+HMC,Random removal,kappa,SN078,0.026668950837727357
+HMC,Random removal,kappa,SN079,0.05555257464821395
+HMC,Random removal,kappa,SN080,0.0008841519068274462
+HMC,Random removal,kappa,SN081,0.02167263497188332
+HMC,Random removal,kappa,SN082,0.01573080119777881
+HMC,Random removal,kappa,SN083,-0.013732841817367003
+HMC,Random removal,kappa,SN084,0.02168126312055041
+HMC,Random removal,kappa,SN085,-0.06840424863188543
+HMC,Random removal,kappa,SN086,0.008069817820728908
+HMC,Random removal,kappa,SN087,0.03508903770769689
+HMC,Random removal,kappa,SN088,-0.004227917888740329
+HMC,Random removal,kappa,SN089,0.005404963511003946
+HMC,Random removal,kappa,SN090,-0.0352733450216689
+HMC,Random removal,kappa,SN091,0.024863428558406064
+HMC,Random removal,kappa,SN092,0.013370774400413454
+HMC,Random removal,kappa,SN093,0.0033651957847951053
+HMC,Random removal,kappa,SN094,0.020622011405055485
+HMC,Random removal,kappa,SN095,-0.04012389437580077
+HMC,Random removal,kappa,SN096,-0.017008576761046612
+HMC,Random removal,kappa,SN097,0.021786486772965907
+HMC,Random removal,kappa,SN098,-0.021394613436315657
+HMC,Random removal,kappa,SN099,0.011657879398194515
+HMC,Random removal,kappa,SN100,0.03313820688820024
+HMC,Random removal,kappa,SN101,0.021684092999330606
+HMC,Random removal,kappa,SN102,-0.022150587753163364
+HMC,Random removal,kappa,SN103,0.027110424690280577
+HMC,Random removal,kappa,SN104,0.012747248914409814
+HMC,Random removal,kappa,SN105,0.014308582398754544
+HMC,Random removal,kappa,SN106,0.017538978230921987
+HMC,Random removal,kappa,SN107,-0.009962459545609814
+HMC,Random removal,kappa,SN108,-0.043202543616533085
+HMC,Random removal,kappa,SN109,-0.028382818152088096
+HMC,Random removal,kappa,SN110,-0.01843805598532333
+HMC,Random removal,kappa,SN111,-0.006207730706712544
+HMC,Random removal,kappa,SN112,0.018306400024522773
+HMC,Random removal,kappa,SN113,0.06360902069600494
+HMC,Random removal,kappa,SN114,-0.027241300251709344
+HMC,Random removal,kappa,SN115,-0.022272406809279333
+HMC,Random removal,kappa,SN116,0.02374586695876535
+HMC,Random removal,kappa,SN117,0.012286412416557813
+HMC,Random removal,kappa,SN118,-0.011070569990450307
+HMC,Random removal,kappa,SN119,0.030801939814551704
+HMC,Random removal,kappa,SN120,-0.041374302491445025
+HMC,Random removal,kappa,SN121,-0.05167749927244103
+HMC,Random removal,kappa,SN122,-0.04695930961363881
+HMC,Random removal,kappa,SN123,0.03828312322717009
+HMC,Random removal,kappa,SN124,0.039849065248883875
+HMC,Random removal,kappa,SN125,0.04099466789204398
+HMC,Random removal,kappa,SN126,-0.07407127162283511
+HMC,Random removal,kappa,SN127,0.0024878544414483894
+HMC,Random removal,kappa,SN128,0.003683191670689201
+HMC,Random removal,kappa,SN129,0.026374365251288112
+HMC,Random removal,kappa,SN130,-0.027687947779891253
+HMC,Random removal,kappa,SN131,0.0009627263871727632
+HMC,Random removal,kappa,SN132,-0.02781240360496673
+HMC,Random removal,kappa,SN133,-0.00011886295157259585
+HMC,Random removal,kappa,SN134,0.009311036451132959
+HMC,Random removal,kappa,SN136,0.012841704372589802
+HMC,Random removal,kappa,SN137,0.01715891677244963
+HMC,Random removal,kappa,SN138,0.007026864913016628
+HMC,Random removal,kappa,SN139,0.03665503951279425
+HMC,Random removal,kappa,SN140,0.03229801631428564
+HMC,Random removal,kappa,SN141,-0.010789886276012517
+HMC,Random removal,kappa,SN142,-0.004406442802225241
+HMC,Random removal,kappa,SN143,0.06600063412091794
+HMC,Random removal,kappa,SN144,0.04605013725649343
+HMC,Random removal,kappa,SN145,0.014836543607222752
+HMC,Random removal,kappa,SN146,-0.025759198720742504
+HMC,Random removal,kappa,SN147,0.009755340273228552
+HMC,Random removal,kappa,SN148,0.0699849517135902
+HMC,Random removal,kappa,SN149,0.05306080132466606
+HMC,Random removal,kappa,SN150,0.12830379058646468
+HMC,Random removal,kappa,SN151,0.016814033171064335
+HMC,Random removal,kappa,SN152,0.044990791012836984
+HMC,Random removal,kappa,SN153,0.052373838032400255
+HMC,Random removal,kappa,SN154,0.04663050121681489
+HMC,Random removal,Wake F1,SN001,0.05587477709530414
+HMC,Random removal,Wake F1,SN002,-0.10678531701890986
+HMC,Random removal,Wake F1,SN003,-0.001214863223157836
+HMC,Random removal,Wake F1,SN004,-0.07750000000000001
+HMC,Random removal,Wake F1,SN005,0.03389830508474578
+HMC,Random removal,Wake F1,SN006,0.09282700421940937
+HMC,Random removal,Wake F1,SN007,0.08362753751103269
+HMC,Random removal,Wake F1,SN008,-0.007911392405063333
+HMC,Random removal,Wake F1,SN009,0.05659697188175916
+HMC,Random removal,Wake F1,SN010,0.07285397529299964
+HMC,Random removal,Wake F1,SN011,-0.13859002702038814
+HMC,Random removal,Wake F1,SN012,0.010268711992088009
+HMC,Random removal,Wake F1,SN013,0.03706115682908062
+HMC,Random removal,Wake F1,SN015,-0.005978725056293266
+HMC,Random removal,Wake F1,SN016,0.08333333333333337
+HMC,Random removal,Wake F1,SN017,-0.007619047619047525
+HMC,Random removal,Wake F1,SN018,0.02179487179487183
+HMC,Random removal,Wake F1,SN019,-0.007898396217669412
+HMC,Random removal,Wake F1,SN020,0.027777777777777776
+HMC,Random removal,Wake F1,SN021,0.016387868897048796
+HMC,Random removal,Wake F1,SN022,-0.026936026936026924
+HMC,Random removal,Wake F1,SN023,0.0
+HMC,Random removal,Wake F1,SN024,0.05307393910896907
+HMC,Random removal,Wake F1,SN025,0.018054532056005934
+HMC,Random removal,Wake F1,SN026,0.057936338389233066
+HMC,Random removal,Wake F1,SN027,0.11807196092548988
+HMC,Random removal,Wake F1,SN028,0.03356643356643363
+HMC,Random removal,Wake F1,SN029,-0.07004608294930875
+HMC,Random removal,Wake F1,SN030,0.11061552185548618
+HMC,Random removal,Wake F1,SN031,-0.06818181818181818
+HMC,Random removal,Wake F1,SN032,0.06349206349206349
+HMC,Random removal,Wake F1,SN033,0.0
+HMC,Random removal,Wake F1,SN034,0.04888888888888887
+HMC,Random removal,Wake F1,SN035,-0.07165304839723441
+HMC,Random removal,Wake F1,SN036,0.11168831168831173
+HMC,Random removal,Wake F1,SN037,-0.01680672268907568
+HMC,Random removal,Wake F1,SN038,-0.06661591168633418
+HMC,Random removal,Wake F1,SN039,0.2222222222222222
+HMC,Random removal,Wake F1,SN040,0.02396514161220048
+HMC,Random removal,Wake F1,SN041,-0.025546218487395023
+HMC,Random removal,Wake F1,SN042,0.002872421695951144
+HMC,Random removal,Wake F1,SN043,0.1064516129032258
+HMC,Random removal,Wake F1,SN044,0.07483870967741935
+HMC,Random removal,Wake F1,SN045,0.037677419354838704
+HMC,Random removal,Wake F1,SN046,-0.03665881120712228
+HMC,Random removal,Wake F1,SN047,0.03099327856609413
+HMC,Random removal,Wake F1,SN048,-0.01225172711571676
+HMC,Random removal,Wake F1,SN049,-0.004576659038901601
+HMC,Random removal,Wake F1,SN050,-0.019305019305019322
+HMC,Random removal,Wake F1,SN051,-0.009216589861751223
+HMC,Random removal,Wake F1,SN052,-0.005703944655701676
+HMC,Random removal,Wake F1,SN053,0.08119843682153716
+HMC,Random removal,Wake F1,SN054,0.02777777777777779
+HMC,Random removal,Wake F1,SN055,0.12794117647058822
+HMC,Random removal,Wake F1,SN056,-0.041595087539749276
+HMC,Random removal,Wake F1,SN057,-0.005460951262478031
+HMC,Random removal,Wake F1,SN058,0.055057222394061245
+HMC,Random removal,Wake F1,SN059,-0.005961251862891204
+HMC,Random removal,Wake F1,SN060,0.08797653958944279
+HMC,Random removal,Wake F1,SN061,-0.004561746497230401
+HMC,Random removal,Wake F1,SN063,0.009423704240666853
+HMC,Random removal,Wake F1,SN065,0.09890109890109888
+HMC,Random removal,Wake F1,SN066,0.2153846153846154
+HMC,Random removal,Wake F1,SN067,-0.004324239326991108
+HMC,Random removal,Wake F1,SN068,0.02321611471491969
+HMC,Random removal,Wake F1,SN069,0.0
+HMC,Random removal,Wake F1,SN070,0.20779220779220775
+HMC,Random removal,Wake F1,SN071,0.050378264400404604
+HMC,Random removal,Wake F1,SN072,-0.007520754389517215
+HMC,Random removal,Wake F1,SN073,0.06772297469971889
+HMC,Random removal,Wake F1,SN074,0.055555555555555525
+HMC,Random removal,Wake F1,SN075,-0.010937708416700054
+HMC,Random removal,Wake F1,SN076,-0.12260536398467436
+HMC,Random removal,Wake F1,SN077,0.01341681574239717
+HMC,Random removal,Wake F1,SN078,0.17582417582417587
+HMC,Random removal,Wake F1,SN079,0.06762061542357867
+HMC,Random removal,Wake F1,SN080,-0.008205684711381944
+HMC,Random removal,Wake F1,SN081,0.011469534050179198
+HMC,Random removal,Wake F1,SN082,-0.0028571428571428914
+HMC,Random removal,Wake F1,SN083,-0.004743833017077814
+HMC,Random removal,Wake F1,SN084,-0.09583333333333333
+HMC,Random removal,Wake F1,SN085,0.031746031746031744
+HMC,Random removal,Wake F1,SN086,0.0
+HMC,Random removal,Wake F1,SN087,0.12380952380952381
+HMC,Random removal,Wake F1,SN088,0.05490033795434168
+HMC,Random removal,Wake F1,SN089,-0.010389610389610393
+HMC,Random removal,Wake F1,SN090,-0.023835920177383674
+HMC,Random removal,Wake F1,SN091,-0.011104617182933985
+HMC,Random removal,Wake F1,SN092,0.016799292661361653
+HMC,Random removal,Wake F1,SN093,-0.19471153846153844
+HMC,Random removal,Wake F1,SN094,-0.04749426793318051
+HMC,Random removal,Wake F1,SN095,-0.03037232743500362
+HMC,Random removal,Wake F1,SN096,-0.007407407407407418
+HMC,Random removal,Wake F1,SN097,0.019115890083632014
+HMC,Random removal,Wake F1,SN098,0.13875598086124402
+HMC,Random removal,Wake F1,SN099,0.0
+HMC,Random removal,Wake F1,SN100,0.0024154589371980784
+HMC,Random removal,Wake F1,SN101,0.07058823529411762
+HMC,Random removal,Wake F1,SN102,-0.07540931489429337
+HMC,Random removal,Wake F1,SN103,0.13257575757575757
+HMC,Random removal,Wake F1,SN104,0.03260869565217395
+HMC,Random removal,Wake F1,SN105,0.038961038961038974
+HMC,Random removal,Wake F1,SN106,0.11866028708133969
+HMC,Random removal,Wake F1,SN107,-0.013614703880190593
+HMC,Random removal,Wake F1,SN108,-0.0329059829059829
+HMC,Random removal,Wake F1,SN109,-0.05510617260699657
+HMC,Random removal,Wake F1,SN110,-0.03540036704336902
+HMC,Random removal,Wake F1,SN111,0.042920634920634915
+HMC,Random removal,Wake F1,SN112,0.008818447918897743
+HMC,Random removal,Wake F1,SN113,0.25
+HMC,Random removal,Wake F1,SN114,0.06758448060075095
+HMC,Random removal,Wake F1,SN115,-0.0535714285714286
+HMC,Random removal,Wake F1,SN116,0.03816672624012074
+HMC,Random removal,Wake F1,SN117,-0.05594405594405594
+HMC,Random removal,Wake F1,SN118,-0.018536908308507127
+HMC,Random removal,Wake F1,SN119,0.011285946825827509
+HMC,Random removal,Wake F1,SN120,-0.033641715727502075
+HMC,Random removal,Wake F1,SN121,-0.07954545454545453
+HMC,Random removal,Wake F1,SN122,-0.03823178016726403
+HMC,Random removal,Wake F1,SN123,0.021370207416719078
+HMC,Random removal,Wake F1,SN124,0.048222222222222166
+HMC,Random removal,Wake F1,SN125,0.16666666666666663
+HMC,Random removal,Wake F1,SN126,-0.013888888888888895
+HMC,Random removal,Wake F1,SN127,-0.08078231292517007
+HMC,Random removal,Wake F1,SN128,0.0
+HMC,Random removal,Wake F1,SN129,0.044827586206896586
+HMC,Random removal,Wake F1,SN130,-0.13636363636363635
+HMC,Random removal,Wake F1,SN131,-0.03612982241273732
+HMC,Random removal,Wake F1,SN132,-0.13685636856368566
+HMC,Random removal,Wake F1,SN133,0.0037707390648566985
+HMC,Random removal,Wake F1,SN134,0.008803428703811012
+HMC,Random removal,Wake F1,SN136,0.18846153846153846
+HMC,Random removal,Wake F1,SN137,-0.006344851238960891
+HMC,Random removal,Wake F1,SN138,0.02021857923497261
+HMC,Random removal,Wake F1,SN139,-0.005188834154351452
+HMC,Random removal,Wake F1,SN140,0.13456829553923133
+HMC,Random removal,Wake F1,SN141,0.07206208425720623
+HMC,Random removal,Wake F1,SN142,-0.12162386081193044
+HMC,Random removal,Wake F1,SN143,0.05085271317829454
+HMC,Random removal,Wake F1,SN145,-0.0015240030480061506
+HMC,Random removal,Wake F1,SN146,-0.017332487846121403
+HMC,Random removal,Wake F1,SN147,-0.06666666666666665
+HMC,Random removal,Wake F1,SN148,0.08544027898866607
+HMC,Random removal,Wake F1,SN149,0.01904761904761909
+HMC,Random removal,Wake F1,SN150,0.0
+HMC,Random removal,Wake F1,SN151,-0.00591251885369537
+HMC,Random removal,Wake F1,SN152,0.07602339181286544
+HMC,Random removal,Wake F1,SN153,-0.0935672514619883
+HMC,Random removal,Wake F1,SN154,0.12878787878787878
+HMC,Adjusted,kappa,SN001,-0.013766628405277648
+HMC,Adjusted,kappa,SN002,0.004106183393067786
+HMC,Adjusted,kappa,SN003,0.00026215051428313263
+HMC,Adjusted,kappa,SN004,-0.022637877991669275
+HMC,Adjusted,kappa,SN005,0.008989925738539961
+HMC,Adjusted,kappa,SN006,-0.010248502385095226
+HMC,Adjusted,kappa,SN007,0.027657027546043378
+HMC,Adjusted,kappa,SN008,0.021134404533060702
+HMC,Adjusted,kappa,SN009,0.004986443741466395
+HMC,Adjusted,kappa,SN010,0.06917362613172862
+HMC,Adjusted,kappa,SN011,-0.11498670215747164
+HMC,Adjusted,kappa,SN012,-0.05084370774641722
+HMC,Adjusted,kappa,SN013,0.009063416401244306
+HMC,Adjusted,kappa,SN015,-0.01709827645814621
+HMC,Adjusted,kappa,SN016,0.0019516063384094062
+HMC,Adjusted,kappa,SN017,0.0063269421438942874
+HMC,Adjusted,kappa,SN018,0.0013615094111568693
+HMC,Adjusted,kappa,SN019,-0.042145894050503174
+HMC,Adjusted,kappa,SN020,-0.020020811413959727
+HMC,Adjusted,kappa,SN021,-0.002552361671690262
+HMC,Adjusted,kappa,SN022,-0.05788314786110649
+HMC,Adjusted,kappa,SN023,0.030056671935650536
+HMC,Adjusted,kappa,SN024,-0.0013224214306920556
+HMC,Adjusted,kappa,SN025,0.02182811067578938
+HMC,Adjusted,kappa,SN026,0.025730444112811224
+HMC,Adjusted,kappa,SN027,0.06303752223787995
+HMC,Adjusted,kappa,SN028,-0.060290964116052725
+HMC,Adjusted,kappa,SN029,-0.016930370180780585
+HMC,Adjusted,kappa,SN030,0.009456835855369716
+HMC,Adjusted,kappa,SN031,0.018086598686747446
+HMC,Adjusted,kappa,SN032,0.008992238858514967
+HMC,Adjusted,kappa,SN033,-0.0041016046375165205
+HMC,Adjusted,kappa,SN034,0.0033199166647032152
+HMC,Adjusted,kappa,SN035,0.02619255837289236
+HMC,Adjusted,kappa,SN036,0.01606575323398418
+HMC,Adjusted,kappa,SN037,0.014637080126501223
+HMC,Adjusted,kappa,SN038,-0.02900910524086009
+HMC,Adjusted,kappa,SN039,0.07161303772580285
+HMC,Adjusted,kappa,SN040,0.048676324799150295
+HMC,Adjusted,kappa,SN041,0.017836761759624453
+HMC,Adjusted,kappa,SN042,-0.018026998127711136
+HMC,Adjusted,kappa,SN043,0.025345869037937674
+HMC,Adjusted,kappa,SN044,0.014868459523191158
+HMC,Adjusted,kappa,SN045,-0.02403375508796468
+HMC,Adjusted,kappa,SN046,-0.01825845493066025
+HMC,Adjusted,kappa,SN047,0.015824327640721503
+HMC,Adjusted,kappa,SN048,-0.03234914761211183
+HMC,Adjusted,kappa,SN049,-0.09252763636557637
+HMC,Adjusted,kappa,SN050,0.008033024204412098
+HMC,Adjusted,kappa,SN051,0.018964108190059892
+HMC,Adjusted,kappa,SN052,0.01762223195769297
+HMC,Adjusted,kappa,SN053,0.04532523845287606
+HMC,Adjusted,kappa,SN054,0.016488604134888396
+HMC,Adjusted,kappa,SN055,0.10555216873539541
+HMC,Adjusted,kappa,SN056,-0.06587146135258548
+HMC,Adjusted,kappa,SN057,-0.02265809929936624
+HMC,Adjusted,kappa,SN058,0.008094682744117065
+HMC,Adjusted,kappa,SN059,-0.007831613597123699
+HMC,Adjusted,kappa,SN060,0.05530171917786686
+HMC,Adjusted,kappa,SN061,-0.027663806902261112
+HMC,Adjusted,kappa,SN062,0.003638258037968911
+HMC,Adjusted,kappa,SN063,0.0009162515771673485
+HMC,Adjusted,kappa,SN065,0.031909051619096296
+HMC,Adjusted,kappa,SN066,0.010975960406614527
+HMC,Adjusted,kappa,SN067,0.00010496323381070649
+HMC,Adjusted,kappa,SN068,0.03847728235754866
+HMC,Adjusted,kappa,SN069,-0.08490284690051841
+HMC,Adjusted,kappa,SN070,0.01966569077447411
+HMC,Adjusted,kappa,SN071,0.04169842132120627
+HMC,Adjusted,kappa,SN072,-0.01806602463173712
+HMC,Adjusted,kappa,SN073,0.041301482335067474
+HMC,Adjusted,kappa,SN074,-0.006060536228984281
+HMC,Adjusted,kappa,SN075,0.01913373321717049
+HMC,Adjusted,kappa,SN076,0.00468626412354034
+HMC,Adjusted,kappa,SN077,0.0074117061956920915
+HMC,Adjusted,kappa,SN078,0.015945095613224214
+HMC,Adjusted,kappa,SN079,0.057810124245789574
+HMC,Adjusted,kappa,SN080,0.01363995438644916
+HMC,Adjusted,kappa,SN081,0.010927923495782643
+HMC,Adjusted,kappa,SN082,0.021129214146220265
+HMC,Adjusted,kappa,SN083,0.0020335040840445684
+HMC,Adjusted,kappa,SN084,0.0008632458275726895
+HMC,Adjusted,kappa,SN085,-0.02452116516398284
+HMC,Adjusted,kappa,SN086,-0.003529015376567246
+HMC,Adjusted,kappa,SN087,0.03822666993568713
+HMC,Adjusted,kappa,SN088,-0.003695169463736492
+HMC,Adjusted,kappa,SN089,-0.013708254440355172
+HMC,Adjusted,kappa,SN090,-0.0207291844405616
+HMC,Adjusted,kappa,SN091,-0.0009306321820928831
+HMC,Adjusted,kappa,SN092,0.02228177636971429
+HMC,Adjusted,kappa,SN093,0.021086931064195236
+HMC,Adjusted,kappa,SN094,0.008534516365907852
+HMC,Adjusted,kappa,SN095,0.0022006277199174695
+HMC,Adjusted,kappa,SN096,0.007813481196625394
+HMC,Adjusted,kappa,SN097,-0.0036986313169886653
+HMC,Adjusted,kappa,SN098,0.05692559515050499
+HMC,Adjusted,kappa,SN099,0.02488342443614655
+HMC,Adjusted,kappa,SN100,0.042724129596837246
+HMC,Adjusted,kappa,SN101,0.04311017232421299
+HMC,Adjusted,kappa,SN102,-0.05421098521816747
+HMC,Adjusted,kappa,SN103,0.03624784849729945
+HMC,Adjusted,kappa,SN104,0.0007068604537013856
+HMC,Adjusted,kappa,SN105,0.015929588597384026
+HMC,Adjusted,kappa,SN106,0.07264357462695636
+HMC,Adjusted,kappa,SN107,-0.029361299535013097
+HMC,Adjusted,kappa,SN108,-0.06837173083207837
+HMC,Adjusted,kappa,SN109,-0.02685458915729777
+HMC,Adjusted,kappa,SN110,0.01892863376579501
+HMC,Adjusted,kappa,SN111,-0.01899438490224059
+HMC,Adjusted,kappa,SN112,0.0064281718956294975
+HMC,Adjusted,kappa,SN113,0.025822353049141822
+HMC,Adjusted,kappa,SN114,-0.018016039428835784
+HMC,Adjusted,kappa,SN115,-0.07021099771482398
+HMC,Adjusted,kappa,SN116,6.812724988680685e-05
+HMC,Adjusted,kappa,SN117,0.06205392901961515
+HMC,Adjusted,kappa,SN118,-0.0054864141725669
+HMC,Adjusted,kappa,SN119,0.011902816246131986
+HMC,Adjusted,kappa,SN120,-0.02145446639478421
+HMC,Adjusted,kappa,SN121,-0.029884146051121996
+HMC,Adjusted,kappa,SN122,-0.05038933777758503
+HMC,Adjusted,kappa,SN123,0.052807716754029954
+HMC,Adjusted,kappa,SN124,-0.02057235666624113
+HMC,Adjusted,kappa,SN125,0.015801808160849418
+HMC,Adjusted,kappa,SN126,0.018835980132820618
+HMC,Adjusted,kappa,SN127,0.008103345967066078
+HMC,Adjusted,kappa,SN128,-0.018093081668815514
+HMC,Adjusted,kappa,SN129,0.028406235622134512
+HMC,Adjusted,kappa,SN130,-0.0025334681519870728
+HMC,Adjusted,kappa,SN131,0.0001639275748714919
+HMC,Adjusted,kappa,SN132,-0.0036002885480296287
+HMC,Adjusted,kappa,SN133,0.005407150221133472
+HMC,Adjusted,kappa,SN134,-0.009269796046532885
+HMC,Adjusted,kappa,SN136,0.032705862140723685
+HMC,Adjusted,kappa,SN137,0.041454096895790604
+HMC,Adjusted,kappa,SN138,-0.0007538854334402378
+HMC,Adjusted,kappa,SN139,0.025952843666020686
+HMC,Adjusted,kappa,SN140,0.01307756978130692
+HMC,Adjusted,kappa,SN141,-0.009371241313497647
+HMC,Adjusted,kappa,SN142,0.020491249918962784
+HMC,Adjusted,kappa,SN143,0.05100196712197702
+HMC,Adjusted,kappa,SN144,0.00912496817728159
+HMC,Adjusted,kappa,SN145,0.020531834985731745
+HMC,Adjusted,kappa,SN146,0.013080872712188718
+HMC,Adjusted,kappa,SN147,0.017838387423164237
+HMC,Adjusted,kappa,SN148,0.09581159298257302
+HMC,Adjusted,kappa,SN149,0.0226919343638754
+HMC,Adjusted,kappa,SN150,0.06942512931852196
+HMC,Adjusted,kappa,SN151,0.02141607412666169
+HMC,Adjusted,kappa,SN152,0.04541212247681925
+HMC,Adjusted,kappa,SN153,0.021314393656962416
+HMC,Adjusted,kappa,SN154,0.014493592442594516
+HMC,Adjusted,Wake F1,SN001,0.019921250633503584
+HMC,Adjusted,Wake F1,SN002,0.044188861985472117
+HMC,Adjusted,Wake F1,SN003,-0.01850248456557746
+HMC,Adjusted,Wake F1,SN004,-0.11068111455108359
+HMC,Adjusted,Wake F1,SN005,0.003103524717357531
+HMC,Adjusted,Wake F1,SN006,0.029166021971220757
+HMC,Adjusted,Wake F1,SN007,0.014054997817546933
+HMC,Adjusted,Wake F1,SN008,0.018422991893883522
+HMC,Adjusted,Wake F1,SN009,0.05525606469002686
+HMC,Adjusted,Wake F1,SN010,0.034008577562584574
+HMC,Adjusted,Wake F1,SN011,-0.16186995162617063
+HMC,Adjusted,Wake F1,SN012,0.010362694300518172
+HMC,Adjusted,Wake F1,SN013,0.014385653758991035
+HMC,Adjusted,Wake F1,SN015,-0.020292994356723493
+HMC,Adjusted,Wake F1,SN016,0.11995104039167681
+HMC,Adjusted,Wake F1,SN017,0.01727755152412691
+HMC,Adjusted,Wake F1,SN018,0.013910903089861537
+HMC,Adjusted,Wake F1,SN019,0.0008771929824561431
+HMC,Adjusted,Wake F1,SN020,0.004925926835859764
+HMC,Adjusted,Wake F1,SN021,0.003653715609152175
+HMC,Adjusted,Wake F1,SN022,-0.015589372554580039
+HMC,Adjusted,Wake F1,SN023,0.017403996414491196
+HMC,Adjusted,Wake F1,SN024,0.03345466054755497
+HMC,Adjusted,Wake F1,SN025,0.0011261261261261701
+HMC,Adjusted,Wake F1,SN026,0.07496682883679784
+HMC,Adjusted,Wake F1,SN027,0.11939152913641404
+HMC,Adjusted,Wake F1,SN028,0.018989427022493843
+HMC,Adjusted,Wake F1,SN029,-0.10998877665544338
+HMC,Adjusted,Wake F1,SN030,0.030929308813168133
+HMC,Adjusted,Wake F1,SN031,0.12543689320388351
+HMC,Adjusted,Wake F1,SN032,0.11056242335863187
+HMC,Adjusted,Wake F1,SN033,-0.06536388140161725
+HMC,Adjusted,Wake F1,SN034,0.052236953175430756
+HMC,Adjusted,Wake F1,SN035,0.009429407253827127
+HMC,Adjusted,Wake F1,SN036,0.14633605674836914
+HMC,Adjusted,Wake F1,SN037,0.09700794763908371
+HMC,Adjusted,Wake F1,SN038,-0.025803424818203136
+HMC,Adjusted,Wake F1,SN039,0.05131709467651269
+HMC,Adjusted,Wake F1,SN040,-0.01571566731141205
+HMC,Adjusted,Wake F1,SN041,-0.015245329083449222
+HMC,Adjusted,Wake F1,SN042,0.004706533776301147
+HMC,Adjusted,Wake F1,SN043,0.07299270072992697
+HMC,Adjusted,Wake F1,SN044,0.02813852813852813
+HMC,Adjusted,Wake F1,SN045,0.026978883275035614
+HMC,Adjusted,Wake F1,SN046,-0.008269258668214152
+HMC,Adjusted,Wake F1,SN047,0.006925429310750464
+HMC,Adjusted,Wake F1,SN048,-0.036075000000000024
+HMC,Adjusted,Wake F1,SN049,-0.03707962058062664
+HMC,Adjusted,Wake F1,SN050,0.04077731761707551
+HMC,Adjusted,Wake F1,SN051,-0.012650099531239967
+HMC,Adjusted,Wake F1,SN052,0.02845249161378971
+HMC,Adjusted,Wake F1,SN053,0.09104384459354031
+HMC,Adjusted,Wake F1,SN054,0.13025641025641022
+HMC,Adjusted,Wake F1,SN055,0.19392889299144267
+HMC,Adjusted,Wake F1,SN056,-0.023988161894096915
+HMC,Adjusted,Wake F1,SN057,-0.036897240780735974
+HMC,Adjusted,Wake F1,SN058,0.09054047371804375
+HMC,Adjusted,Wake F1,SN059,0.027582797825012273
+HMC,Adjusted,Wake F1,SN060,0.004901960784313708
+HMC,Adjusted,Wake F1,SN061,-0.03158823802666416
+HMC,Adjusted,Wake F1,SN062,0.047058823529411764
+HMC,Adjusted,Wake F1,SN063,0.0008301404853129357
+HMC,Adjusted,Wake F1,SN065,0.0709867995938337
+HMC,Adjusted,Wake F1,SN066,0.015578318395219837
+HMC,Adjusted,Wake F1,SN067,0.004444444444444473
+HMC,Adjusted,Wake F1,SN068,0.13693467336683418
+HMC,Adjusted,Wake F1,SN069,-0.014398473414866886
+HMC,Adjusted,Wake F1,SN070,-0.002629107981220624
+HMC,Adjusted,Wake F1,SN071,0.04387780241438777
+HMC,Adjusted,Wake F1,SN072,-0.016901730143322136
+HMC,Adjusted,Wake F1,SN073,0.04699603196780866
+HMC,Adjusted,Wake F1,SN074,0.09523809523809523
+HMC,Adjusted,Wake F1,SN075,-0.0012820512820512775
+HMC,Adjusted,Wake F1,SN076,-0.07604938271604933
+HMC,Adjusted,Wake F1,SN077,0.06351344609090448
+HMC,Adjusted,Wake F1,SN078,0.10953177257525082
+HMC,Adjusted,Wake F1,SN079,0.03597154724974283
+HMC,Adjusted,Wake F1,SN080,0.007544445741051842
+HMC,Adjusted,Wake F1,SN081,-0.04232392080493341
+HMC,Adjusted,Wake F1,SN082,0.03241758241758241
+HMC,Adjusted,Wake F1,SN083,0.016459330143540618
+HMC,Adjusted,Wake F1,SN084,0.03552123552123554
+HMC,Adjusted,Wake F1,SN085,0.08592390893275847
+HMC,Adjusted,Wake F1,SN086,0.039047414717871654
+HMC,Adjusted,Wake F1,SN087,0.0444444444444444
+HMC,Adjusted,Wake F1,SN088,0.016544117647058876
+HMC,Adjusted,Wake F1,SN089,0.0013613159387407814
+HMC,Adjusted,Wake F1,SN090,-0.004155844155844135
+HMC,Adjusted,Wake F1,SN091,0.027210884353741527
+HMC,Adjusted,Wake F1,SN092,0.055484421681604834
+HMC,Adjusted,Wake F1,SN093,0.18140814922406545
+HMC,Adjusted,Wake F1,SN094,-0.1035007610350076
+HMC,Adjusted,Wake F1,SN095,0.0036334849521663104
+HMC,Adjusted,Wake F1,SN096,0.016588483824584555
+HMC,Adjusted,Wake F1,SN097,-0.03775949862906386
+HMC,Adjusted,Wake F1,SN098,0.167059748427673
+HMC,Adjusted,Wake F1,SN099,0.02034084661902147
+HMC,Adjusted,Wake F1,SN100,0.01891664664905124
+HMC,Adjusted,Wake F1,SN101,0.04166666666666674
+HMC,Adjusted,Wake F1,SN102,-0.0331262939958592
+HMC,Adjusted,Wake F1,SN103,0.09999999999999998
+HMC,Adjusted,Wake F1,SN104,0.013025160218371745
+HMC,Adjusted,Wake F1,SN105,0.06864006864006866
+HMC,Adjusted,Wake F1,SN106,0.09561816585521588
+HMC,Adjusted,Wake F1,SN107,0.016471158171562972
+HMC,Adjusted,Wake F1,SN108,-0.03011210696009703
+HMC,Adjusted,Wake F1,SN109,-0.05354715955422673
+HMC,Adjusted,Wake F1,SN110,0.013081064108862006
+HMC,Adjusted,Wake F1,SN111,0.005147771317829508
+HMC,Adjusted,Wake F1,SN112,0.007007698184168798
+HMC,Adjusted,Wake F1,SN113,0.03648664975232574
+HMC,Adjusted,Wake F1,SN114,0.04272844272844267
+HMC,Adjusted,Wake F1,SN115,0.03822174030902681
+HMC,Adjusted,Wake F1,SN116,0.030773994340612565
+HMC,Adjusted,Wake F1,SN117,0.17893597278069906
+HMC,Adjusted,Wake F1,SN118,0.005384079832907895
+HMC,Adjusted,Wake F1,SN119,-0.0013213213213212338
+HMC,Adjusted,Wake F1,SN120,0.07132696606380817
+HMC,Adjusted,Wake F1,SN121,-0.05254615540677621
+HMC,Adjusted,Wake F1,SN122,-0.027002371829958016
+HMC,Adjusted,Wake F1,SN123,0.07063894617542688
+HMC,Adjusted,Wake F1,SN124,0.03604932710175124
+HMC,Adjusted,Wake F1,SN125,0.03076923076923077
+HMC,Adjusted,Wake F1,SN126,0.12198830265948968
+HMC,Adjusted,Wake F1,SN127,-0.09306803594351733
+HMC,Adjusted,Wake F1,SN128,0.23163737280296026
+HMC,Adjusted,Wake F1,SN129,0.07563025210084029
+HMC,Adjusted,Wake F1,SN130,0.03076923076923077
+HMC,Adjusted,Wake F1,SN131,-0.016872986922270905
+HMC,Adjusted,Wake F1,SN132,0.007738095238095211
+HMC,Adjusted,Wake F1,SN133,0.01485208180144515
+HMC,Adjusted,Wake F1,SN134,0.014566853173837546
+HMC,Adjusted,Wake F1,SN136,0.22878138395590936
+HMC,Adjusted,Wake F1,SN137,0.0865584685809404
+HMC,Adjusted,Wake F1,SN138,-0.02553450197588414
+HMC,Adjusted,Wake F1,SN139,0.005362486533934563
+HMC,Adjusted,Wake F1,SN140,0.0722151450813871
+HMC,Adjusted,Wake F1,SN141,0.14646464646464646
+HMC,Adjusted,Wake F1,SN142,-0.18171899624196874
+HMC,Adjusted,Wake F1,SN143,0.05929015506904933
+HMC,Adjusted,Wake F1,SN144,0.1383604289173297
+HMC,Adjusted,Wake F1,SN145,-0.01779966183472348
+HMC,Adjusted,Wake F1,SN146,0.016398795955912093
+HMC,Adjusted,Wake F1,SN147,-0.01867413632119508
+HMC,Adjusted,Wake F1,SN148,0.1335297005400098
+HMC,Adjusted,Wake F1,SN149,-0.002555137170521693
+HMC,Adjusted,Wake F1,SN150,0.15131578947368418
+HMC,Adjusted,Wake F1,SN151,0.017857142857142905
+HMC,Adjusted,Wake F1,SN152,0.14069264069264065
+HMC,Adjusted,Wake F1,SN153,0.1078305519897304
+HMC,Adjusted,Wake F1,SN154,0.09614614614614614

@@ -20,4 +20,6 @@ $F --dataset hmc --data data/hmc --out results/hmc/features
 python evaluate.py --features results/hmc/features --out results/hmc
 python hmc_sensitivity.py
 python transfer.py
+python artifact_measures.py sleep-edf && python artifact_measures.py hmc   # exploratory addendum
+python artifact_check.py
 python report.py
