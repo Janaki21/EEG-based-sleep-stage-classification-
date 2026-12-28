@@ -25,6 +25,9 @@ Everything else is secondary. This was fixed before any run beyond the 3-subject
 We did not find a study using spectrum-matched surrogates to measure the added value of
 complexity features in subject-independent staging. Recheck this before submission.
 
+## Results
+The confirmatory results are in `RESULTS.md`, generated from `results/` by `report.py`.
+
 ## Pilot (3 people, 1 night each, 2,969 epochs; no inference possible)
 | Logistic regression | Kappa | Macro F1 |
 |---|---|---|
@@ -34,7 +37,7 @@ complexity features in subject-independent staging. Recheck this before submissi
 
 ## Run
 ```bash
-./run_all.sh 78        # number of subjects; the full Cassette set is about 8 GB
+./run_all.sh 78        # whole study: about 24 GB of downloads and several hours
 ```
 The confirmatory analysis and its exclusions are fixed in `PROTOCOL.md`. Interrupted runs resume. All reported numbers are written to `results/`.
 

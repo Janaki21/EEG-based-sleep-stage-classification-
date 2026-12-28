@@ -93,6 +93,10 @@ def main():
     forest(axes[2], feat, list(feat.label), "One feature added at a time", "Mean kappa difference with 95% interval")
     save(fig, figs / "stages_and_features.png")
 
+    flag = rd("hmc/without_flagged.csv").iloc[0] if (R / "hmc/without_flagged.csv").exists() else None
+    if qc_flagged := int(rd("hmc/recordings.csv").flagged.sum()):
+        assert flag is not None, "run hmc_sensitivity.py first"
+
     # text
     v, h = verdict(main_r), verdict(hmc_r)
     headline = {"positive": "Complexity features added information beyond the power spectrum in Sleep-EDF.",
@@ -128,12 +132,18 @@ def main():
     lv = pd.DataFrame([{"Test data": "Sleep-EDF", **levels("full")}, {"Test data": "HMC", **levels("hmc")},
                        {"Test data": "HMC, trained on Sleep-EDF", **{f: f"{ts['mean'][f]:.3f} ({ts['std'][f]:.3f})" for f in ("spectral", "spectral+surrogate", "spectral+complexity")}}])
     head = pd.DataFrame([main_r, hmc_r, tr]); head["label"] = ["Sleep-EDF (primary)", "Within HMC", "Train Sleep-EDF, test HMC"]
+    flag_text = "" if flag is None else (
+        f"\n- Without the {qc_flagged} recordings flagged for spectrum error ({flag.removed}): {signed(flag.mean_diff)}, 95% CI "
+        f"{signed(flag.ci_low)} to {signed(flag.ci_high)}, p {p_text(flag.p)}, {int(flag.subjects_improved)} of {int(flag.n_subjects)} improved.")
     sm = sim.assign(kind=sim.surrogate.map({"iaaft": "IAAFT", "windowed": "Windowed"}))
     sim_t = pd.DataFrame({"Signal": sm.signal, "Surrogate": sm.kind, "Late/early amplitude": sm.late_early_ratio.map("{:.2f}".format),
                           "Same, original signal": sm.signal_ratio.map("{:.2f}".format), "Spectrum error (0.25 Hz)": sm.welch_error.map("{:.3f}".format),
                           "Sample entropy gap": sm.gap_sampen.map("{:+.3f}".format)})
     f_ok = feat[(feat.p_holm < ALPHA) & (feat.mean_diff > 0)].label.tolist(); best = feat.loc[feat.mean_diff.idxmax()]
     st = stage[stage.contrast == "real - surrogate"]; s_ok = st[(st.p_holm < ALPHA) & (st.mean_diff > 0)].stage.tolist()
+    wake = "" if s_ok != ["W"] else (
+        "- After correction, the gain over IAAFT is significant only for Wake. Blinks, movement and muscle activity are also brief events that\n"
+        "  surrogates remove, so the gain may partly reflect artifacts and not brain activity. This study did not test that.\n")
     listing = lambda x: ", ".join(x) if x else "none"
 
     Path(a.out).write_text(f"""# Results
@@ -199,7 +209,7 @@ Largest mean difference: {best.label}.
 ![All contrasts]({figs}/all_contrasts.png)
 
 ## HMC repeat
-- Within HMC: mean kappa difference {signed(hmc_r.mean_diff)}, 95% CI {signed(hmc_r.ci_low)} to {signed(hmc_r.ci_high)}, p {p_text(hmc_r.p)}, {int(hmc_r.subjects_improved)} of {int(hmc_r.n_subjects)} people improved. {repeat}
+- Within HMC: mean kappa difference {signed(hmc_r.mean_diff)}, 95% CI {signed(hmc_r.ci_low)} to {signed(hmc_r.ci_high)}, p {p_text(hmc_r.p)}, {int(hmc_r.subjects_improved)} of {int(hmc_r.n_subjects)} people improved. {repeat}{flag_text}
 - Trained on {int(tr.train_people)} Sleep-EDF people, tested on HMC without adaptation: {signed(tr.mean_diff)}, 95% CI {signed(tr.ci_low)} to {signed(tr.ci_high)}, p {p_text(tr.p)}, {int(tr.subjects_improved)} of {int(tr.n_subjects)} improved.
 
 HMC differs from Sleep-EDF in channel (C4-M1), recording equipment, scoring rules and people (clinic patients), so the
@@ -211,7 +221,9 @@ transfer test mixes all of these.
   as already explained, not as a gain.
 - Surrogate features carry their own random noise. Robustness covers this with five draws, not an average over many.
 - People within cross-validation share training data, so their values are not fully independent.
-- One channel at a time, no use of neighbouring epochs, and simple models. Kappa is not comparable with full sleep-staging systems.
+{wake}- One channel at a time, no use of neighbouring epochs, and simple models. Kappa is not comparable with full sleep-staging systems.
+- Bootstrap intervals use random resampling, so the interval for the primary contrast can differ in the last digits between tables.
+- The Wilcoxon test and the interval for the mean answer slightly different questions and can disagree when differences are skewed.
 - Each HMC recording is treated as a different person.
 - The windowed surrogate's correction step was changed after simulations and before use on real data (`PROTOCOL.md`, Deviations).
 """)
