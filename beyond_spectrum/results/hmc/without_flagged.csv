@@ -1,0 +1,2 @@
+check,removed,n_subjects,mean_diff,ci_low,ci_high,p,subjects_improved
+HMC without flagged recordings,SN020 SN033,149,0.007532094592783927,0.0019155977554377944,0.01325913373462186,0.0025931430170273687,91

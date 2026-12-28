@@ -1,0 +1,2 @@
+contrast,train_people,n_subjects,mean_diff,ci_low,ci_high,p,subjects_improved
+spectral+complexity - spectral+surrogate,75,151,0.023796577304014698,0.018186195126340843,0.029416190240982406,1.4489565543583896e-13,122
