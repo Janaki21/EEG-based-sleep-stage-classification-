@@ -7,3 +7,4 @@ results/features/
 results/full/features/
 results/**/features*/
 *.tmp
+logs/

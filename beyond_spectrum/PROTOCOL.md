@@ -80,4 +80,16 @@ original code on the same machine, so the difference comes from the software or 
 the pilot. Package versions for this study are in `results/environment.txt`.
 
 ## Deviations
-None so far.
+1. **Windowed surrogate, correction step.** Changed while testing on simulated signals, before any
+   surrogate of this kind was made from real data and before any confirmatory result was seen.
+   The planned IAAFT-style correction met the planned spectrum criterion (error below 0.02 over every
+   line of the 30-s spectrum) but erased much of the slow change, so it failed criterion (i).
+   That spectrum criterion cannot separate good from bad here: independent noise with the correct
+   spectrum and slow change also fails it, because single spectral lines are random.
+   The correction now matches amplitude values and the 0.25-Hz spectrum used by the spectral features,
+   and criterion (ii) is an error below 0.02 at that resolution. A third criterion was added:
+   (iii) when a signal contains only slow change, the sample entropy gap between signal and surrogate
+   must be much smaller than with IAAFT. Evidence: `results/simulation/`.
+   The primary test and its IAAFT surrogate are unchanged.
+2. **Download source.** physionet.org was too slow, so files come from PhysioNet's own S3 mirror
+   (`fetch.py`). Every file is checked against the SHA-256 list on physionet.org.
