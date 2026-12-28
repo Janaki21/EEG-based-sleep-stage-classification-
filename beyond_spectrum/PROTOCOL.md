@@ -93,3 +93,26 @@ the pilot. Package versions for this study are in `results/environment.txt`.
    The primary test and its IAAFT surrogate are unchanged.
 2. **Download source.** physionet.org was too slow, so files come from PhysioNet's own S3 mirror
    (`fetch.py`). Every file is checked against the SHA-256 list on physionet.org.
+
+## Exploratory addendum: artifacts
+Added after the confirmatory results were known, because the gain was found mainly in Wake.
+**This is exploratory, not confirmatory.** The rules below were pushed before any classification
+result with them was computed. Only the share of epochs removed per stage had been looked at.
+
+Measures per epoch come from the EEG channel, one eye channel (EOG) and chin muscle (EMG)
+(`artifact_measures.py`); they use no stage labels. "EMG burst" is the highest 1-s EMG level
+divided by that recording's median EMG level.
+
+The primary contrast (kappa) and Wake F1, logistic regression, in Sleep-EDF and HMC:
+- **All epochs:** the reference.
+- **Light cleaning:** drop epochs with EEG peak > 150 uV or EMG burst > 5.
+- **Strict cleaning:** drop epochs with EEG peak > 150 uV, EOG peak > 150 uV or EMG burst > 3.
+- **Random removal:** drop as many random epochs per person and stage as strict cleaning does.
+  Strict cleaning removes much of Wake, which could shrink the gain by itself; this is its control.
+- **Adjusted:** all epochs, with the artifact measures added as features to both arms.
+
+Epochs are dropped from training and test. Reading, fixed in advance:
+- The gain "survives" in a dataset if kappa is positive with p < 0.05 under both strict cleaning and adjustment.
+- Artifacts "contribute" if the gain is smaller under strict cleaning than under random removal
+  (paired over people, p < 0.05), in kappa or Wake F1.
+- p-values are not corrected for the number of checks.
