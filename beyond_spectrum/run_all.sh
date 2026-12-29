@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 python3 -m venv .venv && source .venv/bin/activate
 pip install -q -r requirements.txt
-python -m pytest -q test_study.py
+python -m pytest -q
 python data.py --subjects "${1:-78}" --folder data/sleep-edf
 python -W ignore features.py --data data/sleep-edf --out results/full/features
 python evaluate.py --features results/full/features --out results/full --exclude 00 01 02
@@ -22,4 +22,8 @@ python hmc_sensitivity.py
 python transfer.py
 python artifact_measures.py sleep-edf && python artifact_measures.py hmc   # exploratory addendum
 python artifact_check.py
+python simulate_blinks.py
+python -W ignore blink_features.py sleep-edf && python -W ignore blink_features.py hmc   # second addendum
+python blink_check.py
 python report.py
+python verify.py

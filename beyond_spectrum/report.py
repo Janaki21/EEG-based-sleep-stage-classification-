@@ -11,6 +11,7 @@ PRIMARY = "PRIMARY: beyond the spectrum"
 FEATURE = {"sampen": "Sample entropy", "apen": "Approximate entropy", "permen": "Permutation entropy",
            "higuchi": "Higuchi fractal dimension", "lzc": "Lempel-Ziv complexity"}
 ALPHA = 0.05
+TEXT_ONLY = False
 
 
 def p_text(p): return "<0.001" if p < .001 else f"{p:.3f}"
@@ -86,6 +87,79 @@ Cleaning uses simple thresholds on one eye and one muscle channel, so smaller ar
     return text, ok
 
 
+def blink_section(R, figs):
+    """Second exploratory addendum. The reading rules are those fixed in PROTOCOL.md."""
+    if not (R / "blinks/contrasts.csv").exists(): return "", ""
+    c, con, null, ev, reg = (pd.read_csv(R / f"blinks/{f}.csv") for f in ("contrasts", "contribution", "null", "events", "regression"))
+    sim = pd.read_csv(R / "simulation/blink_summary.csv").set_index("signal")
+    lines, head = [], []
+    says = {"positive": "survives", "null": "**does not survive**", "negative": "**reverses**"}
+    for d in c.dataset.unique():
+        k = c[(c.dataset == d) & (c.metric == "kappa")].set_index("check"); w = con[con.dataset == d]
+        v = {n: verdict(k.loc[n]) for n in k.index}
+        hit = lambda x: [q.metric for q in w[w.contrast == x].itertuples() if verdict(q) == "positive"]
+        eye, high = hit("sham patches - eye-confirmed removal"), hit("random drop - high-error drop")
+        e, a_, h = v["Eye-confirmed events removed"], v["All brief events removed"], v["High-error epochs dropped"]
+        lines.append(f"- **{d}:** the kappa gain {says[e]} removal of eye-confirmed events, {says[a_]} removal of all brief events "
+                     f"and {says[h]} dropping high-error epochs. Eye-confirmed events "
+                     + (f"contribute to the gain in {' and '.join(eye)}" if eye else "do not measurably contribute") + "; high-error epochs "
+                     + (f"contribute in {' and '.join(high)}." if high else "do not measurably contribute.")
+                     + (" The gain therefore depends on brief events of unproven origin." if e == "positive" and a_ != "positive" else ""))
+        head.append(f"in {d} it {says[e]} removal of eye-confirmed events and {says[a_]} removal of all brief events")
+    odd = [f"{q.dataset}, {q.contrast}" for q in null.itertuples() if q.p < ALPHA]
+    null_text = (f"None of the {len(null)} surrogate-against-surrogate comparisons is significant, as expected if the method is sound."
+                 if not odd else f"{len(odd)} of {len(null)} surrogate-against-surrogate comparisons have p < 0.05 ({'; '.join(odd)}).")
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+    for ax, m in zip(axes, ("kappa", "Wake F1")):
+        t = c[c.metric == m]; forest(ax, t, [f"{x}, {y[0].lower() + y[1:]}" for x, y in zip(t.dataset, t.check)],
+                                     f"{m}: real minus surrogate", "Mean difference with 95% interval")
+    save(fig, figs / "blink_check.png")
+    tab = lambda m: stats_rows(c[c.metric == m].assign(label=c.dataset + ", " + c.check.str[0].str.lower() + c.check.str[1:]), "label", "Dataset and check")
+    evt = pd.DataFrame({"Dataset": ev.dataset, "Stage": ev.stage, "Events per epoch": ev.events.map("{:.2f}".format),
+                        "Eye-confirmed": ev.eye_confirmed.map("{:.2f}".format), "Expected by chance": ev.chance_confirmed.map("{:.2f}".format)})
+    g = lambda n: f"{sim.gap_higuchi[n]:+.3f}"
+    changed = c[(c.metric == "kappa") & c.check.isin(["Eye-confirmed events removed", "All brief events removed", "High-error epochs dropped"])]
+    ch = pd.DataFrame({"Dataset": changed.dataset, "Check": changed.check, "Epochs changed or dropped": changed.epochs_changed.map("{:,}".format)})
+    text = f"""## Exploratory: blinks and spectrum error per epoch
+Added after an outside review, so **not confirmatory**. Rules were fixed in `PROTOCOL.md` before running.
+
+{chr(10).join(lines)}
+- **Null calibration:** {null_text}
+
+**Why not EOG regression.** It removes only eye signal that reaches the EEG as a fixed scaled copy. The share of Wake EEG variance it
+would remove, median over recordings, is {'; '.join(f"{100 * q.median_variance_removed:.1f}% in {q.dataset}" for q in reg.itertuples())}. A gain that passes a correction\nthis weak would prove little, so it is reported here and not used as a check.
+
+**Proof on simulated blinks.** Higuchi gap between signal and surrogate: noise only {g("noise only")}, blinks added {g("with blinks")},
+events removed {g("events removed")}, sham patches {g("sham patches")}. Blinks alone can create a gap, and event removal closes most of it.
+
+**Kappa**
+
+{tab("kappa")}
+
+**Wake F1**
+
+{tab("Wake F1")}
+
+**Paired differences between gains** (positive: the removed part contributes)
+
+{stats_rows(con.assign(label=con.dataset + ", " + con.contrast + ", " + con.metric), "label", "Contrast")}
+
+**Null calibration** (kappa, surrogate against surrogate)
+
+{stats_rows(null.assign(label=null.dataset + ", " + null.contrast), "label", "Contrast")}
+
+**Events found**, mean per epoch. "Expected by chance" pairs the same events with eye signals shifted by half an epoch:
+
+{table(evt)}
+
+{table(ch)}
+
+![Blink check]({figs}/blink_check.png)
+
+"""
+    return text, "\n- Exploratory, blinks: " + "; ".join(head) + "."
+
+
 def style(ax):
     ax.spines[["top", "right", "left"]].set_visible(False); ax.spines["bottom"].set_color(AXIS)
     ax.tick_params(colors=MUTED, length=0, labelsize=9); ax.set_axisbelow(True)
@@ -102,12 +176,14 @@ def forest(ax, df, labels, title, xlabel):
 
 
 def save(fig, path):
+    if TEXT_ONLY: return plt.close(fig)
     fig.tight_layout(); fig.savefig(path, dpi=160, facecolor="white"); plt.close(fig)
 
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("--results", default="results"); a.add_argument("--out", default="RESULTS.md")
-    a = a.parse_args(); R, figs = Path(a.results), Path(a.results) / "figures"; figs.mkdir(exist_ok=True)
+    global TEXT_ONLY
+    a = argparse.ArgumentParser(); a.add_argument("--text-only", action="store_true"); a.add_argument("--results", default="results"); a.add_argument("--out", default="RESULTS.md")
+    a = a.parse_args(); TEXT_ONLY = a.text_only; R, figs = Path(a.results), Path(a.results) / "figures"; figs.mkdir(exist_ok=True)
     rd = lambda f, **k: pd.read_csv(R / f, **k)
     contrasts = {k: rd(f"{k}/contrasts.csv") for k in ("full", "hmc")}
     pick = lambda d, c: d[(d.model == "logreg") & (d.metric == "kappa") & (d.contrast == c)].iloc[0]
@@ -189,10 +265,16 @@ def main():
     sim_t = pd.DataFrame({"Signal": sm.signal, "Surrogate": sm.kind, "Late/early amplitude": sm.late_early_ratio.map("{:.2f}".format),
                           "Same, original signal": sm.signal_ratio.map("{:.2f}".format), "Spectrum error (0.25 Hz)": sm.welch_error.map("{:.3f}".format),
                           "Sample entropy gap": sm.gap_sampen.map("{:+.3f}".format)})
+    k_lo, k_hi = (kappa["full"][f"spectral+{x}"].mean() for x in ("surrogate", "complexity"))
+    h_lo, h_hi = (kappa["hmc"][f"spectral+{x}"].mean() for x in ("surrogate", "complexity"))
+    sw = stage[stage.contrast == "real - windowed"]; w_ok = sw[(sw.p_holm < ALPHA) & (sw.mean_diff > 0)]
+    shaky = w_ok[w_ok.ci_low <= 0]
+    w_note = "" if shaky.empty else " For " + ", ".join(f"{q.stage} (Holm p {p_text(q.p_holm)})" for q in shaky.itertuples()) + " the interval for the mean includes zero, so this is weak evidence."
     f_ok = feat[(feat.p_holm < ALPHA) & (feat.mean_diff > 0)].label.tolist(); best = feat.loc[feat.mean_diff.idxmax()]
     st = stage[stage.contrast == "real - surrogate"]; s_ok = st[(st.p_holm < ALPHA) & (st.mean_diff > 0)].stage.tolist()
     artifacts, survives = artifact_section(R, figs)
-    tested = "This study did not test that." if not artifacts else "See the exploratory artifact section for how far this holds."
+    tested = "This study did not test that." if not artifacts else "See the exploratory sections for how far this holds."
+    blinks, blink_head = blink_section(R, figs)
     wake = "" if s_ok != ["W"] else (
         "- After correction, the gain over IAAFT is significant only for Wake. Blinks, movement and muscle activity are also brief events that\n"
         "  surrogates remove, so the gain may partly reflect artifacts and not brain activity. " + tested + "\n")
@@ -207,8 +289,9 @@ Generated by `report.py` from the files in `{R}/`. Do not edit by hand. Plan and
 **Question:** do complexity features add information beyond the power spectrum in sleep staging?
 
 - {headline}
+- **The gain is small:** kappa rises from {k_lo:.3f} to {k_hi:.3f} in Sleep-EDF ({signed(main_r.mean_diff)}) and from {h_lo:.3f} to {h_hi:.3f} in HMC ({signed(hmc_r.mean_diff)}).
 - {repeat}
-- Trained on Sleep-EDF and tested on HMC, the same contrast is {t_v}.{art_head}
+- Trained on Sleep-EDF and tested on HMC, the same contrast is {t_v}.{art_head}{blink_head}
 
 Each row compares spectral + real complexity with spectral + surrogate complexity: Cohen's kappa, logistic
 regression, one value per held-out person, two-sided Wilcoxon test.
@@ -240,7 +323,8 @@ The windowed surrogate keeps slow change within the epoch and removes structure 
 - The windowed surrogate also removes spindles, K-complexes and other brief events, so this step cannot
   show nonlinear dynamics. The supported wording is "beyond the power spectrum".
 
-**By stage** (one-vs-rest F1 per person). Stages with a significant gain over IAAFT after Holm correction: {listing(s_ok)}.
+**By stage** (one-vs-rest F1 per person). Stages with a significant gain after Holm correction:
+over IAAFT, {listing(s_ok)}; over the windowed surrogate, {listing(w_ok.stage.tolist())}.{w_note}
 
 {stats_rows(stage.assign(label=stage.contrast.str.replace("surrogate", "IAAFT") + ", " + stage.stage), "label", "Contrast and stage")}
 
@@ -269,7 +353,7 @@ Largest mean difference: {best.label}.
 HMC differs from Sleep-EDF in channel (C4-M1), recording equipment, scoring rules and people (clinic patients), so the
 transfer test mixes all of these.
 
-{artifacts}## Limits
+{artifacts}{blinks}## Limits
 - IAAFT surrogates also remove brief events and within-epoch change. A gain means "beyond the power spectrum" only.
 - IAAFT keeps each epoch's amplitude values as well as its spectrum, so information in the amplitude distribution counts
   as already explained, not as a gain.

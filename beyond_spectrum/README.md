@@ -20,6 +20,7 @@ Everything else is secondary. This was fixed before any run beyond the 3-subject
 - Miskovic et al. (2019), *Human Brain Mapping*: entropy and spectral slope overlap across sleep; group level, not classification.
 - Höhn et al. (2024), *eNeuro*: broadband slope and Lempel-Ziv complexity are largely redundant; no surrogate control found.
 - van der Donckt et al. (arXiv 2207.07753): strong feature-based staging with complexity features; no ablation of them.
+- Montoya et al. (2026, arXiv 2610.23231): Lempel-Ziv complexity closely follows the autocorrelation function in simulated and resting EEG; no sleep staging and no surrogate control in the abstract. Our result agrees for this feature: added alone, Lempel-Ziv gave no significant gain over its surrogate.
 - arXiv 2606.08583: aperiodic reliance of deep EEG models; no complexity features.
 
 We did not find a study using spectrum-matched surrogates to measure the added value of

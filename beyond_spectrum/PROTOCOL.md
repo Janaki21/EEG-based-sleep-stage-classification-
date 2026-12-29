@@ -152,4 +152,4 @@ Reading, fixed in advance:
 Git shows that this protocol came before the full data and the primary result, and that each addendum came before its
 results. It does not show the order of steps 4 to 6: those analyses ran one after another on 28 December 2026 and their
 results were committed together at 18:01, although the task was to commit after each step. Their code was committed at 11:12 that
-day, before any of the results.
+day, before any of the results, except `hmc_sensitivity.py`, which was added at 18:01 with the results it produced.
