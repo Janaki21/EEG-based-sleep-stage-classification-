@@ -116,3 +116,40 @@ Epochs are dropped from training and test. Reading, fixed in advance:
 - Artifacts "contribute" if the gain is smaller under strict cleaning than under random removal
   (paired over people, p < 0.05), in kappa or Wake F1.
 - p-values are not corrected for the number of checks.
+
+## Second exploratory addendum: blinks, per-epoch spectrum error, null calibration
+Written after an outside review of the results and pushed before any staging result below was computed.
+**Exploratory, not confirmatory.** Seen beforehand: simulations, event rates per stage and the share of
+epochs with high spectrum error. All use the primary contrast (kappa) and Wake F1, logistic regression, both datasets.
+
+**Why not EOG regression alone.** The review suggested it. Regression only removes eye signal that reaches the
+EEG as a fixed scaled copy. In sample recordings the EEG and eye channels were almost linearly unrelated, so it
+removed next to nothing, while a known injected eye signal was recovered. A gain "surviving" it would mean nothing.
+What it would remove is measured in every recording (`results/blinks/regression.csv`), but it is not used as a check.
+
+**Event removal** (`blinks.py`). A brief slow deflection (50-400 ms wide) that exceeds 40 uV and 6 robust SDs of its own epoch is an event.
+Its slow part is replaced by a straight line within 300 ms either side; EEG above 8 Hz is kept. No stage labels are used.
+Real features, surrogates and spectral features are all recomputed from the cleaned epoch.
+- *Eye-confirmed events removed:* only events with an eye-channel swing within 200 ms, of any size ratio or sign.
+- *Sham patches:* as many patches of the same length at random places in the same epochs. Control for patching itself.
+- *All brief events removed:* whatever their origin, brain events such as K-complexes included.
+
+**Spectrum error per epoch.** The 0.02 limit was a recording average. *High-error epochs dropped* removes every epoch
+at or above 0.02; *random epochs dropped* removes as many per person and stage, as its control.
+
+**Null calibration.** Surrogate draws 2-5 minus draw 1, each added to the spectral features. Both arms are surrogates,
+so any consistent gain would show a fault in the method.
+
+Reading, fixed in advance:
+- The gain survives a check in a dataset if the kappa difference is positive with p < 0.05.
+- Eye-confirmed events contribute if the gain after sham patches exceeds the gain after their removal (paired, p < 0.05).
+- If the gain survives removal of eye-confirmed events but not of all brief events, it depends on brief events of unproven origin.
+- High-error epochs contribute if the gain after the random drop exceeds the gain after dropping them (paired, p < 0.05).
+- p-values are not corrected. Sleep-EDF has only a horizontal eye channel, so vertical blinks can go unconfirmed there;
+  "all brief events removed" covers them.
+
+## Timeline of commits
+Git shows that this protocol came before the full data and the primary result, and that each addendum came before its
+results. It does not show the order of steps 4 to 6: those analyses ran one after another on 28 December 2026 and their
+results were committed together at 18:01, although the task was to commit after each step. Their code was committed at 11:12 that
+day, before any of the results.
