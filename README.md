@@ -5,7 +5,17 @@
 
 This repository implements an end-to-end, subject-independent pipeline for automatic sleep stage classification from single-channel EEG signals. The core contribution is a systematic comparison of **statistical**, **spectral**, and **nonlinear complexity** feature families — and their combinations — evaluated under a rigorous inter-subject generalization protocol.
 
-**Central finding:** Nonlinear complexity features (Kappa = 0.744) outperform spectral features alone (Kappa = 0.643), and their fusion with spectral features achieves the best overall performance (Macro F1 = 0.731, Kappa = 0.806).
+> **Correction (December 2026).** An earlier version of this README stated that complexity features outperform
+> spectral features (kappa 0.744 vs 0.643). That claim is withdrawn. The results on this branch come from
+> **3 people, one night each** (8,256 epochs, 70% of them Wake), and the two numbers came from different models
+> (Random Forest vs Logistic Regression). They are a pilot and support no general conclusion.
+>
+> A larger study with a protocol fixed in advance, on 75 people, found the reverse for each family on its own:
+> **complexity 0.409, spectral 0.550** (kappa, logistic regression). Adding complexity to spectral features gives only
+> a small gain beyond the power spectrum: **+0.0115** against spectrum-matched surrogates, repeated in a second dataset
+> of 151 recordings (+0.0071). See
+> [`beyond_spectrum/RESULTS.md`](https://github.com/Janaki21/EEG-based-sleep-stage-classification-/blob/beyond-spectrum/beyond_spectrum/RESULTS.md)
+> on the `beyond-spectrum` branch, including its limits.
 
 ---
 
@@ -14,6 +24,8 @@ This repository implements an end-to-end, subject-independent pipeline for autom
 1. Do nonlinear complexity features improve inter-subject generalization over traditional spectral features?
 2. Does combining multiple feature families produce better performance than any single family?
 3. Can interpretable classical ML models remain competitive with deep learning baselines under strict subject-independent evaluation?
+
+The 3-person pilot on this branch cannot answer these questions. Questions 1 and 2 are taken up in the larger study linked above.
 
 ---
 
@@ -53,6 +65,7 @@ Raw EEG (Sleep-EDF)
 
 | Property | Value |
 |---|---|
+| People used here | 3 (SC4001, SC4011, SC4021), one night each |
 | Channel used | Fpz-Cz (single-channel EEG) |
 | Epoch length | 30 seconds |
 | Sleep stages | Wake, N1, N2, N3, REM |
@@ -75,7 +88,7 @@ Raw EEG (Sleep-EDF)
 
 ## Results
 
-### Classification Performance (Mean ± Std across folds)
+### Classification Performance (pilot: 3 people, mean ± std across 3 folds)
 
 | Feature Set | Model | Macro F1 | Cohen's Kappa |
 |---|---|---|---|
@@ -86,7 +99,7 @@ Raw EEG (Sleep-EDF)
 | Spectral + Complexity | LR | 0.720 ± 0.050 | 0.796 ± 0.059 |
 | **All Features** | **LR** | **0.731 ± 0.040** | **0.806 ± 0.056** |
 
-> Complexity-only model achieves higher Kappa than spectral-only despite lower variance — indicating more consistent predictions across subjects.
+> Do not read this table as evidence that one feature family is better: there are only 3 people, the best model differs between rows, and most epochs are Wake.
 
 ### Per-Class F1 (Best Model — All Features, LR)
 
@@ -100,7 +113,7 @@ Raw EEG (Sleep-EDF)
 
 ### Statistical Testing
 
-Wilcoxon signed-rank tests were applied on fold-level metrics to compare feature set pairs. Performance gains from adding complexity features are directionally consistent across all folds. Formal significance is limited by fold count; effect sizes are reported in the paper.
+Wilcoxon signed-rank tests were applied on fold-level metrics to compare feature set pairs. With 3 people and 3 folds these tests cannot support a conclusion. For a test with adequate numbers, see the larger study linked at the top.
 
 ---
 
@@ -185,6 +198,8 @@ EEG-based-sleep-stage-classification/
 
 ## Limitations
 
+- Only 3 people and one night each; the results do not generalise
+- Whole recordings are used, so about 70% of epochs are Wake, which makes kappa hard to compare with studies that trim it
 - Single-channel EEG (Fpz-Cz) — no spatial cortical information
 - No explicit temporal sequence modeling; sleep stage transitions not captured
 - Classical ML baseline; deep learning comparison is a planned extension
